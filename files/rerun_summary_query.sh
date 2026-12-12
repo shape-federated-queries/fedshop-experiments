@@ -7,6 +7,9 @@
 #      its staged sources, shapes and inputs are kept (step files), only the benchmark runs, under a new stamp;
 #   3. runs run_experiments.sh on these pairs with the engines fedup and sass, its log in
 #      <fedshop>/logs/experiments-rerun.log and its markers in <fedshop>/status/experiments-rerun/.
+# Before them, the pairs of SHEXJ_FIRST (9:publisher by default) are rerun whole by rerun_shexj.sh (run name
+# shexj-first): the ASK reach of 9:publisher was OOM-killed before shex-to-summary 245c9ca, and this script was the
+# next step of the chain already running on the client.
 # Usage: rerun_summary_query.sh <experiments.env> <pairs>
 set -uo pipefail
 env_file=$1
@@ -17,6 +20,12 @@ source "$env_file"
 
 until [ -f "$MARKERS/DONE" ] || [ -f "$MARKERS/FAILED" ]; do sleep 300; done
 echo "experiments ended $(date -Is): $(ls "$MARKERS")"
+
+first=${SHEXJ_FIRST-9:publisher}
+if [ -n "$first" ]; then
+  echo "rerun of $first first $(date -Is)"
+  "$FEDSHOP/bin/rerun_shexj.sh" "$env_file" "$first" shexj-first > "$FEDSHOP/logs/shexj-first-chain.log" 2>&1
+fi
 
 kept=()
 for pair in $pairs; do

@@ -17,7 +17,7 @@ HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 WORK="${WORK:-$HERE/work/laptop}"
 TOOL="${SHEX_TO_SUMMARY:-$HERE/../coding/comunica/external/shex-to-summary}"
 # shex_to_summary_commit of large_rdf_bench_setup/group_vars/all.yml.
-SHEX_TO_SUMMARY_COMMIT="${SHEX_TO_SUMMARY_COMMIT:-b1f6e710768b0d7f26298675b14d21d7087f773c}"
+SHEX_TO_SUMMARY_COMMIT="${SHEX_TO_SUMMARY_COMMIT:-245c9ca7ff93dee13de8545d42254807b01f32c7}"
 # reach_timeout_ms and reach_concurrency of the wall.
 REACH_TIMEOUT_MS="${REACH_TIMEOUT_MS:-600000}"
 REACH_CONCURRENCY="${REACH_CONCURRENCY:-16}"

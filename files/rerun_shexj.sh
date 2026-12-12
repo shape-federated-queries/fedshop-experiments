@@ -6,11 +6,13 @@
 #   2. sets the shapes step of each pair aside (steps/shapes.before-shexj), so that run_experiments.sh generates its
 #      shapes again, with their ShExJ; its staged sources are kept;
 #   3. runs run_experiments.sh on these pairs with the engines of the experiments, its log in
-#      <fedshop>/logs/experiments-shexj.log and its markers in <fedshop>/status/experiments-shexj/.
-# Usage: rerun_shexj.sh <experiments.env> <pairs>
+#      <fedshop>/logs/experiments-<name>.log and its markers in <fedshop>/status/experiments-<name>/ (name: shexj by
+#      default, another for a later rerun, so that each keeps its own).
+# Usage: rerun_shexj.sh <experiments.env> <pairs> [name]
 set -uo pipefail
 env_file=$1
 pairs=$2
+name=${3:-shexj}
 # shellcheck source=/dev/null
 source "$env_file"
 : "${FEDSHOP:?}" "${MARKERS:?}"
@@ -26,9 +28,9 @@ for pair in $pairs; do
   kept+=("$pair")
 done
 
-rerun=$FEDSHOP/experiments-shexj.env
-sed -e "s|^MARKERS=.*|MARKERS=$FEDSHOP/status/experiments-shexj|" -e "s|^PAIRS=.*|PAIRS=\"${kept[*]}\"|" \
+rerun=$FEDSHOP/experiments-$name.env
+sed -e "s|^MARKERS=.*|MARKERS=$FEDSHOP/status/experiments-$name|" -e "s|^PAIRS=.*|PAIRS=\"${kept[*]}\"|" \
   "$env_file" > "$rerun"
 echo "rerun of ${kept[*]} $(date -Is)"
-"$FEDSHOP/bin/run_experiments.sh" "$rerun" > "$FEDSHOP/logs/experiments-shexj.log" 2>&1
-echo "rerun ended $(date -Is): $(ls "$FEDSHOP/status/experiments-shexj")"
+"$FEDSHOP/bin/run_experiments.sh" "$rerun" > "$FEDSHOP/logs/experiments-$name.log" 2>&1
+echo "rerun ended $(date -Is): $(ls "$FEDSHOP/status/experiments-$name")"
