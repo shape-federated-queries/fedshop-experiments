@@ -31,5 +31,5 @@
         mode: pull
         src: "{{ fedshop_dir }}/{{ item }}"
         dest: "{{ playbook_dir }}/results/experiments/"
-      loop: [logs, experiments.env, experiments-rerun.env]
+      loop: [logs, experiments.env, experiments-rerun.env, experiments-shexj.env]
       failed_when: false

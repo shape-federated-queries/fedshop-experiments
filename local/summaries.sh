@@ -17,7 +17,7 @@ HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 WORK="${WORK:-$HERE/work/laptop}"
 TOOL="${SHEX_TO_SUMMARY:-$HERE/../coding/comunica/external/shex-to-summary}"
 # shex_to_summary_commit of large_rdf_bench_setup/group_vars/all.yml.
-SHEX_TO_SUMMARY_COMMIT="${SHEX_TO_SUMMARY_COMMIT:-2f9251576d468cfa6bf118540456369f54da282d}"
+SHEX_TO_SUMMARY_COMMIT="${SHEX_TO_SUMMARY_COMMIT:-b1f6e710768b0d7f26298675b14d21d7087f773c}"
 # reach_timeout_ms and reach_concurrency of the wall.
 REACH_TIMEOUT_MS="${REACH_TIMEOUT_MS:-600000}"
 REACH_CONCURRENCY="${REACH_CONCURRENCY:-16}"
@@ -49,10 +49,15 @@ awk -F'\t' -v p="$PLACEHOLDER" '{ print "s|<" $2 ">|<" p $1 ">|g" }' "$dir/endpo
 # 2. The shape index (shape-index.yml).
 manifest=$dir/shape-index-manifest.json
 python3 - "$dir/endpoints.tsv" "$shapes" "$EXPERIMENT" "$PLACEHOLDER" > "$manifest" <<'EOF'
-import json, sys
+import json, os, sys
 endpoints, shapes, experiment, placeholder = sys.argv[1:]
 sources = [line.split('\t')[0] for line in open(endpoints) if line.strip()]
-print(json.dumps({'datasets': [{'name': s, 'endpoint': placeholder + s, 'shex': f'{shapes}/{s}/{experiment}.shex',
+# The ShExJ of the shapes when the generation wrote it (fedshop_node.sh), since the ShExC parser of shex-to-summary
+# does not finish on the largest documents; the ShExC otherwise.
+def shapes_of(s):
+    shexj = f'{shapes}/{s}/{experiment}.shexj'
+    return shexj if os.path.exists(shexj) else f'{shapes}/{s}/{experiment}.shex'
+print(json.dumps({'datasets': [{'name': s, 'endpoint': placeholder + s, 'shex': shapes_of(s),
                                 'targets': f'{shapes}/{s}/{experiment}.targets.json'} for s in sources]}, indent=2))
 EOF
 rm -rf "${index:?}/$EXPERIMENT"

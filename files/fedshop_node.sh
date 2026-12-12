@@ -139,6 +139,27 @@ shapes_one() {
     --dataset "$source" --endpoint "http://127.0.0.1:$port/sparql" --config "$out/shapes.json" --out "$out" \
     --families authority "${verify[@]}" > "$out/$source.log" 2>&1
   status=$?
+  # The ShExJ of the shapes, next to the ShExC, read by the shape index (local/summaries.sh): the ShExC parser of
+  # shex-to-summary does not finish on the 12 MB shapes of the producer sources. rudof (the generator's) reads the
+  # ShExC; its ShExJ is written in the form of shex.js, without its @context, its base and "abstract": false.
+  if [ "$status" -eq 0 ]; then
+    docker run --rm -i --memory 10g -u "$(id -u):$(id -g)" -v "$out:$out" \
+      --entrypoint /shape-gen/.venv/bin/python "$SHAPES_IMAGE" - "$out/$source/authority/$profile.shex" \
+      "$out/$source/authority/$profile.shexj" >> "$out/$source.log" 2>&1 <<'SHEXJ'
+import json, sys
+from pyrudof import ReaderMode, Rudof, RudofConfig, ShExFormat
+shexc, shexj = sys.argv[1:]
+rudof = Rudof(RudofConfig())
+rudof.read_shex(open(shexc).read(), format=ShExFormat.ShExC, base='http://example.org/', reader_mode=ReaderMode.Strict)
+def plain(value):
+    if isinstance(value, dict):
+        return {k: plain(v) for k, v in value.items() if not (k == 'abstract' and v is False)}
+    return [plain(v) for v in value] if isinstance(value, list) else value
+schema = json.loads(rudof.serialize_current_shex(format=ShExFormat.ShExJ))
+json.dump({k: plain(v) for k, v in schema.items() if k not in ('@context', 'base')}, open(shexj, 'w'))
+SHEXJ
+    status=$?
+  fi
   python3 - "$out/$source/manifest.json" "$source" "$status" authority "$profile" <<'EOF'
 import json, sys
 path, source, status, family, profile = sys.argv[1:]
