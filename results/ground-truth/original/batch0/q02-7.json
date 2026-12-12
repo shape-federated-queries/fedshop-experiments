@@ -1,0 +1,315 @@
+{
+  "query": "q02-7",
+  "source": "queries/q02-7.sparql",
+  "constants": {},
+  "endpoints": {
+    "ratingsite0": "urn:dataset:ratingsite0",
+    "ratingsite1": "urn:dataset:ratingsite1",
+    "ratingsite2": "urn:dataset:ratingsite2",
+    "ratingsite3": "urn:dataset:ratingsite3",
+    "ratingsite4": "urn:dataset:ratingsite4",
+    "ratingsite5": "urn:dataset:ratingsite5",
+    "ratingsite6": "urn:dataset:ratingsite6",
+    "ratingsite7": "urn:dataset:ratingsite7",
+    "ratingsite8": "urn:dataset:ratingsite8",
+    "ratingsite9": "urn:dataset:ratingsite9",
+    "vendor0": "urn:dataset:vendor0",
+    "vendor1": "urn:dataset:vendor1",
+    "vendor2": "urn:dataset:vendor2",
+    "vendor3": "urn:dataset:vendor3",
+    "vendor4": "urn:dataset:vendor4",
+    "vendor5": "urn:dataset:vendor5",
+    "vendor6": "urn:dataset:vendor6",
+    "vendor7": "urn:dataset:vendor7",
+    "vendor8": "urn:dataset:vendor8",
+    "vendor9": "urn:dataset:vendor9"
+  },
+  "answers": [
+    {
+      "label": "\"format's\"",
+      "comment": "\"mountaintop's anytime unmentionables priors powerful smoulder's ineligible grommets Malians lewdest paleontologist deices felting reincarnation stumpiest sluice clipping pesetas documentaries hairdresser Meyer Northeast's preference supporter's aforethought relent Forrest's Mauryan's Carranza's sixpences inhaler's Burgess Estes's accumulation's felon's restrains Crookes Aeneas voyeur's shrilled lifespan nix allusion preciser Mulroney regret's bookends Mort's gambler's nonsmoking methinks cabin fricassee\"",
+      "producer": "\"periphrasis's\"",
+      "ProductFeatureLabel": "\"Amati\"",
+      "propertyTextual1": "\"bubbly's Kiowa disclaims Dallas's Terrell assert j\"",
+      "propertyTextual2": "\"Helga pigpens ignorance Polynesian sprinklers halls\"",
+      "propertyTextual3": "\"superlatives jeweling cupsful ground's borderland's\"",
+      "propertyNumeric1": "\"1239\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"859\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"hydroplane appendage projectionist excuses services promenade's she'll\"",
+      "propertyTextual5": "\"fig's nonetheless secretive discourteously\""
+    },
+    {
+      "label": "\"format's\"",
+      "comment": "\"mountaintop's anytime unmentionables priors powerful smoulder's ineligible grommets Malians lewdest paleontologist deices felting reincarnation stumpiest sluice clipping pesetas documentaries hairdresser Meyer Northeast's preference supporter's aforethought relent Forrest's Mauryan's Carranza's sixpences inhaler's Burgess Estes's accumulation's felon's restrains Crookes Aeneas voyeur's shrilled lifespan nix allusion preciser Mulroney regret's bookends Mort's gambler's nonsmoking methinks cabin fricassee\"",
+      "producer": "\"periphrasis's\"",
+      "ProductFeatureLabel": "\"Karin's\"",
+      "propertyTextual1": "\"bubbly's Kiowa disclaims Dallas's Terrell assert j\"",
+      "propertyTextual2": "\"Helga pigpens ignorance Polynesian sprinklers halls\"",
+      "propertyTextual3": "\"superlatives jeweling cupsful ground's borderland's\"",
+      "propertyNumeric1": "\"1239\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"859\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"hydroplane appendage projectionist excuses services promenade's she'll\"",
+      "propertyTextual5": "\"fig's nonetheless secretive discourteously\""
+    },
+    {
+      "label": "\"format's\"",
+      "comment": "\"mountaintop's anytime unmentionables priors powerful smoulder's ineligible grommets Malians lewdest paleontologist deices felting reincarnation stumpiest sluice clipping pesetas documentaries hairdresser Meyer Northeast's preference supporter's aforethought relent Forrest's Mauryan's Carranza's sixpences inhaler's Burgess Estes's accumulation's felon's restrains Crookes Aeneas voyeur's shrilled lifespan nix allusion preciser Mulroney regret's bookends Mort's gambler's nonsmoking methinks cabin fricassee\"",
+      "producer": "\"periphrasis's\"",
+      "ProductFeatureLabel": "\"cannonballs\"",
+      "propertyTextual1": "\"bubbly's Kiowa disclaims Dallas's Terrell assert j\"",
+      "propertyTextual2": "\"Helga pigpens ignorance Polynesian sprinklers halls\"",
+      "propertyTextual3": "\"superlatives jeweling cupsful ground's borderland's\"",
+      "propertyNumeric1": "\"1239\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"859\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"hydroplane appendage projectionist excuses services promenade's she'll\"",
+      "propertyTextual5": "\"fig's nonetheless secretive discourteously\""
+    },
+    {
+      "label": "\"format's\"",
+      "comment": "\"mountaintop's anytime unmentionables priors powerful smoulder's ineligible grommets Malians lewdest paleontologist deices felting reincarnation stumpiest sluice clipping pesetas documentaries hairdresser Meyer Northeast's preference supporter's aforethought relent Forrest's Mauryan's Carranza's sixpences inhaler's Burgess Estes's accumulation's felon's restrains Crookes Aeneas voyeur's shrilled lifespan nix allusion preciser Mulroney regret's bookends Mort's gambler's nonsmoking methinks cabin fricassee\"",
+      "producer": "\"periphrasis's\"",
+      "ProductFeatureLabel": "\"index\"",
+      "propertyTextual1": "\"bubbly's Kiowa disclaims Dallas's Terrell assert j\"",
+      "propertyTextual2": "\"Helga pigpens ignorance Polynesian sprinklers halls\"",
+      "propertyTextual3": "\"superlatives jeweling cupsful ground's borderland's\"",
+      "propertyNumeric1": "\"1239\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"859\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"hydroplane appendage projectionist excuses services promenade's she'll\"",
+      "propertyTextual5": "\"fig's nonetheless secretive discourteously\""
+    },
+    {
+      "label": "\"format's\"",
+      "comment": "\"mountaintop's anytime unmentionables priors powerful smoulder's ineligible grommets Malians lewdest paleontologist deices felting reincarnation stumpiest sluice clipping pesetas documentaries hairdresser Meyer Northeast's preference supporter's aforethought relent Forrest's Mauryan's Carranza's sixpences inhaler's Burgess Estes's accumulation's felon's restrains Crookes Aeneas voyeur's shrilled lifespan nix allusion preciser Mulroney regret's bookends Mort's gambler's nonsmoking methinks cabin fricassee\"",
+      "producer": "\"periphrasis's\"",
+      "ProductFeatureLabel": "\"inflection\"",
+      "propertyTextual1": "\"bubbly's Kiowa disclaims Dallas's Terrell assert j\"",
+      "propertyTextual2": "\"Helga pigpens ignorance Polynesian sprinklers halls\"",
+      "propertyTextual3": "\"superlatives jeweling cupsful ground's borderland's\"",
+      "propertyNumeric1": "\"1239\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"859\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"hydroplane appendage projectionist excuses services promenade's she'll\"",
+      "propertyTextual5": "\"fig's nonetheless secretive discourteously\""
+    },
+    {
+      "label": "\"format's\"",
+      "comment": "\"mountaintop's anytime unmentionables priors powerful smoulder's ineligible grommets Malians lewdest paleontologist deices felting reincarnation stumpiest sluice clipping pesetas documentaries hairdresser Meyer Northeast's preference supporter's aforethought relent Forrest's Mauryan's Carranza's sixpences inhaler's Burgess Estes's accumulation's felon's restrains Crookes Aeneas voyeur's shrilled lifespan nix allusion preciser Mulroney regret's bookends Mort's gambler's nonsmoking methinks cabin fricassee\"",
+      "producer": "\"periphrasis's\"",
+      "ProductFeatureLabel": "\"maced\"",
+      "propertyTextual1": "\"bubbly's Kiowa disclaims Dallas's Terrell assert j\"",
+      "propertyTextual2": "\"Helga pigpens ignorance Polynesian sprinklers halls\"",
+      "propertyTextual3": "\"superlatives jeweling cupsful ground's borderland's\"",
+      "propertyNumeric1": "\"1239\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"859\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"hydroplane appendage projectionist excuses services promenade's she'll\"",
+      "propertyTextual5": "\"fig's nonetheless secretive discourteously\""
+    },
+    {
+      "label": "\"format's\"",
+      "comment": "\"mountaintop's anytime unmentionables priors powerful smoulder's ineligible grommets Malians lewdest paleontologist deices felting reincarnation stumpiest sluice clipping pesetas documentaries hairdresser Meyer Northeast's preference supporter's aforethought relent Forrest's Mauryan's Carranza's sixpences inhaler's Burgess Estes's accumulation's felon's restrains Crookes Aeneas voyeur's shrilled lifespan nix allusion preciser Mulroney regret's bookends Mort's gambler's nonsmoking methinks cabin fricassee\"",
+      "producer": "\"periphrasis's\"",
+      "ProductFeatureLabel": "\"numerators\"",
+      "propertyTextual1": "\"bubbly's Kiowa disclaims Dallas's Terrell assert j\"",
+      "propertyTextual2": "\"Helga pigpens ignorance Polynesian sprinklers halls\"",
+      "propertyTextual3": "\"superlatives jeweling cupsful ground's borderland's\"",
+      "propertyNumeric1": "\"1239\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"859\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"hydroplane appendage projectionist excuses services promenade's she'll\"",
+      "propertyTextual5": "\"fig's nonetheless secretive discourteously\""
+    },
+    {
+      "label": "\"format's\"",
+      "comment": "\"mountaintop's anytime unmentionables priors powerful smoulder's ineligible grommets Malians lewdest paleontologist deices felting reincarnation stumpiest sluice clipping pesetas documentaries hairdresser Meyer Northeast's preference supporter's aforethought relent Forrest's Mauryan's Carranza's sixpences inhaler's Burgess Estes's accumulation's felon's restrains Crookes Aeneas voyeur's shrilled lifespan nix allusion preciser Mulroney regret's bookends Mort's gambler's nonsmoking methinks cabin fricassee\"",
+      "producer": "\"periphrasis's\"",
+      "ProductFeatureLabel": "\"rhino\"",
+      "propertyTextual1": "\"bubbly's Kiowa disclaims Dallas's Terrell assert j\"",
+      "propertyTextual2": "\"Helga pigpens ignorance Polynesian sprinklers halls\"",
+      "propertyTextual3": "\"superlatives jeweling cupsful ground's borderland's\"",
+      "propertyNumeric1": "\"1239\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"859\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"hydroplane appendage projectionist excuses services promenade's she'll\"",
+      "propertyTextual5": "\"fig's nonetheless secretive discourteously\""
+    },
+    {
+      "label": "\"format's\"",
+      "comment": "\"mountaintop's anytime unmentionables priors powerful smoulder's ineligible grommets Malians lewdest paleontologist deices felting reincarnation stumpiest sluice clipping pesetas documentaries hairdresser Meyer Northeast's preference supporter's aforethought relent Forrest's Mauryan's Carranza's sixpences inhaler's Burgess Estes's accumulation's felon's restrains Crookes Aeneas voyeur's shrilled lifespan nix allusion preciser Mulroney regret's bookends Mort's gambler's nonsmoking methinks cabin fricassee\"",
+      "producer": "\"periphrasis's\"",
+      "ProductFeatureLabel": "\"strontium\"",
+      "propertyTextual1": "\"bubbly's Kiowa disclaims Dallas's Terrell assert j\"",
+      "propertyTextual2": "\"Helga pigpens ignorance Polynesian sprinklers halls\"",
+      "propertyTextual3": "\"superlatives jeweling cupsful ground's borderland's\"",
+      "propertyNumeric1": "\"1239\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"859\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"hydroplane appendage projectionist excuses services promenade's she'll\"",
+      "propertyTextual5": "\"fig's nonetheless secretive discourteously\""
+    }
+  ],
+  "has_limit": false,
+  "answers_without_limit": [
+    {
+      "label": "\"format's\"",
+      "comment": "\"mountaintop's anytime unmentionables priors powerful smoulder's ineligible grommets Malians lewdest paleontologist deices felting reincarnation stumpiest sluice clipping pesetas documentaries hairdresser Meyer Northeast's preference supporter's aforethought relent Forrest's Mauryan's Carranza's sixpences inhaler's Burgess Estes's accumulation's felon's restrains Crookes Aeneas voyeur's shrilled lifespan nix allusion preciser Mulroney regret's bookends Mort's gambler's nonsmoking methinks cabin fricassee\"",
+      "producer": "\"periphrasis's\"",
+      "ProductFeatureLabel": "\"Amati\"",
+      "propertyTextual1": "\"bubbly's Kiowa disclaims Dallas's Terrell assert j\"",
+      "propertyTextual2": "\"Helga pigpens ignorance Polynesian sprinklers halls\"",
+      "propertyTextual3": "\"superlatives jeweling cupsful ground's borderland's\"",
+      "propertyNumeric1": "\"1239\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"859\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"hydroplane appendage projectionist excuses services promenade's she'll\"",
+      "propertyTextual5": "\"fig's nonetheless secretive discourteously\""
+    },
+    {
+      "label": "\"format's\"",
+      "comment": "\"mountaintop's anytime unmentionables priors powerful smoulder's ineligible grommets Malians lewdest paleontologist deices felting reincarnation stumpiest sluice clipping pesetas documentaries hairdresser Meyer Northeast's preference supporter's aforethought relent Forrest's Mauryan's Carranza's sixpences inhaler's Burgess Estes's accumulation's felon's restrains Crookes Aeneas voyeur's shrilled lifespan nix allusion preciser Mulroney regret's bookends Mort's gambler's nonsmoking methinks cabin fricassee\"",
+      "producer": "\"periphrasis's\"",
+      "ProductFeatureLabel": "\"Karin's\"",
+      "propertyTextual1": "\"bubbly's Kiowa disclaims Dallas's Terrell assert j\"",
+      "propertyTextual2": "\"Helga pigpens ignorance Polynesian sprinklers halls\"",
+      "propertyTextual3": "\"superlatives jeweling cupsful ground's borderland's\"",
+      "propertyNumeric1": "\"1239\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"859\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"hydroplane appendage projectionist excuses services promenade's she'll\"",
+      "propertyTextual5": "\"fig's nonetheless secretive discourteously\""
+    },
+    {
+      "label": "\"format's\"",
+      "comment": "\"mountaintop's anytime unmentionables priors powerful smoulder's ineligible grommets Malians lewdest paleontologist deices felting reincarnation stumpiest sluice clipping pesetas documentaries hairdresser Meyer Northeast's preference supporter's aforethought relent Forrest's Mauryan's Carranza's sixpences inhaler's Burgess Estes's accumulation's felon's restrains Crookes Aeneas voyeur's shrilled lifespan nix allusion preciser Mulroney regret's bookends Mort's gambler's nonsmoking methinks cabin fricassee\"",
+      "producer": "\"periphrasis's\"",
+      "ProductFeatureLabel": "\"cannonballs\"",
+      "propertyTextual1": "\"bubbly's Kiowa disclaims Dallas's Terrell assert j\"",
+      "propertyTextual2": "\"Helga pigpens ignorance Polynesian sprinklers halls\"",
+      "propertyTextual3": "\"superlatives jeweling cupsful ground's borderland's\"",
+      "propertyNumeric1": "\"1239\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"859\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"hydroplane appendage projectionist excuses services promenade's she'll\"",
+      "propertyTextual5": "\"fig's nonetheless secretive discourteously\""
+    },
+    {
+      "label": "\"format's\"",
+      "comment": "\"mountaintop's anytime unmentionables priors powerful smoulder's ineligible grommets Malians lewdest paleontologist deices felting reincarnation stumpiest sluice clipping pesetas documentaries hairdresser Meyer Northeast's preference supporter's aforethought relent Forrest's Mauryan's Carranza's sixpences inhaler's Burgess Estes's accumulation's felon's restrains Crookes Aeneas voyeur's shrilled lifespan nix allusion preciser Mulroney regret's bookends Mort's gambler's nonsmoking methinks cabin fricassee\"",
+      "producer": "\"periphrasis's\"",
+      "ProductFeatureLabel": "\"index\"",
+      "propertyTextual1": "\"bubbly's Kiowa disclaims Dallas's Terrell assert j\"",
+      "propertyTextual2": "\"Helga pigpens ignorance Polynesian sprinklers halls\"",
+      "propertyTextual3": "\"superlatives jeweling cupsful ground's borderland's\"",
+      "propertyNumeric1": "\"1239\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"859\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"hydroplane appendage projectionist excuses services promenade's she'll\"",
+      "propertyTextual5": "\"fig's nonetheless secretive discourteously\""
+    },
+    {
+      "label": "\"format's\"",
+      "comment": "\"mountaintop's anytime unmentionables priors powerful smoulder's ineligible grommets Malians lewdest paleontologist deices felting reincarnation stumpiest sluice clipping pesetas documentaries hairdresser Meyer Northeast's preference supporter's aforethought relent Forrest's Mauryan's Carranza's sixpences inhaler's Burgess Estes's accumulation's felon's restrains Crookes Aeneas voyeur's shrilled lifespan nix allusion preciser Mulroney regret's bookends Mort's gambler's nonsmoking methinks cabin fricassee\"",
+      "producer": "\"periphrasis's\"",
+      "ProductFeatureLabel": "\"inflection\"",
+      "propertyTextual1": "\"bubbly's Kiowa disclaims Dallas's Terrell assert j\"",
+      "propertyTextual2": "\"Helga pigpens ignorance Polynesian sprinklers halls\"",
+      "propertyTextual3": "\"superlatives jeweling cupsful ground's borderland's\"",
+      "propertyNumeric1": "\"1239\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"859\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"hydroplane appendage projectionist excuses services promenade's she'll\"",
+      "propertyTextual5": "\"fig's nonetheless secretive discourteously\""
+    },
+    {
+      "label": "\"format's\"",
+      "comment": "\"mountaintop's anytime unmentionables priors powerful smoulder's ineligible grommets Malians lewdest paleontologist deices felting reincarnation stumpiest sluice clipping pesetas documentaries hairdresser Meyer Northeast's preference supporter's aforethought relent Forrest's Mauryan's Carranza's sixpences inhaler's Burgess Estes's accumulation's felon's restrains Crookes Aeneas voyeur's shrilled lifespan nix allusion preciser Mulroney regret's bookends Mort's gambler's nonsmoking methinks cabin fricassee\"",
+      "producer": "\"periphrasis's\"",
+      "ProductFeatureLabel": "\"maced\"",
+      "propertyTextual1": "\"bubbly's Kiowa disclaims Dallas's Terrell assert j\"",
+      "propertyTextual2": "\"Helga pigpens ignorance Polynesian sprinklers halls\"",
+      "propertyTextual3": "\"superlatives jeweling cupsful ground's borderland's\"",
+      "propertyNumeric1": "\"1239\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"859\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"hydroplane appendage projectionist excuses services promenade's she'll\"",
+      "propertyTextual5": "\"fig's nonetheless secretive discourteously\""
+    },
+    {
+      "label": "\"format's\"",
+      "comment": "\"mountaintop's anytime unmentionables priors powerful smoulder's ineligible grommets Malians lewdest paleontologist deices felting reincarnation stumpiest sluice clipping pesetas documentaries hairdresser Meyer Northeast's preference supporter's aforethought relent Forrest's Mauryan's Carranza's sixpences inhaler's Burgess Estes's accumulation's felon's restrains Crookes Aeneas voyeur's shrilled lifespan nix allusion preciser Mulroney regret's bookends Mort's gambler's nonsmoking methinks cabin fricassee\"",
+      "producer": "\"periphrasis's\"",
+      "ProductFeatureLabel": "\"numerators\"",
+      "propertyTextual1": "\"bubbly's Kiowa disclaims Dallas's Terrell assert j\"",
+      "propertyTextual2": "\"Helga pigpens ignorance Polynesian sprinklers halls\"",
+      "propertyTextual3": "\"superlatives jeweling cupsful ground's borderland's\"",
+      "propertyNumeric1": "\"1239\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"859\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"hydroplane appendage projectionist excuses services promenade's she'll\"",
+      "propertyTextual5": "\"fig's nonetheless secretive discourteously\""
+    },
+    {
+      "label": "\"format's\"",
+      "comment": "\"mountaintop's anytime unmentionables priors powerful smoulder's ineligible grommets Malians lewdest paleontologist deices felting reincarnation stumpiest sluice clipping pesetas documentaries hairdresser Meyer Northeast's preference supporter's aforethought relent Forrest's Mauryan's Carranza's sixpences inhaler's Burgess Estes's accumulation's felon's restrains Crookes Aeneas voyeur's shrilled lifespan nix allusion preciser Mulroney regret's bookends Mort's gambler's nonsmoking methinks cabin fricassee\"",
+      "producer": "\"periphrasis's\"",
+      "ProductFeatureLabel": "\"rhino\"",
+      "propertyTextual1": "\"bubbly's Kiowa disclaims Dallas's Terrell assert j\"",
+      "propertyTextual2": "\"Helga pigpens ignorance Polynesian sprinklers halls\"",
+      "propertyTextual3": "\"superlatives jeweling cupsful ground's borderland's\"",
+      "propertyNumeric1": "\"1239\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"859\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"hydroplane appendage projectionist excuses services promenade's she'll\"",
+      "propertyTextual5": "\"fig's nonetheless secretive discourteously\""
+    },
+    {
+      "label": "\"format's\"",
+      "comment": "\"mountaintop's anytime unmentionables priors powerful smoulder's ineligible grommets Malians lewdest paleontologist deices felting reincarnation stumpiest sluice clipping pesetas documentaries hairdresser Meyer Northeast's preference supporter's aforethought relent Forrest's Mauryan's Carranza's sixpences inhaler's Burgess Estes's accumulation's felon's restrains Crookes Aeneas voyeur's shrilled lifespan nix allusion preciser Mulroney regret's bookends Mort's gambler's nonsmoking methinks cabin fricassee\"",
+      "producer": "\"periphrasis's\"",
+      "ProductFeatureLabel": "\"strontium\"",
+      "propertyTextual1": "\"bubbly's Kiowa disclaims Dallas's Terrell assert j\"",
+      "propertyTextual2": "\"Helga pigpens ignorance Polynesian sprinklers halls\"",
+      "propertyTextual3": "\"superlatives jeweling cupsful ground's borderland's\"",
+      "propertyNumeric1": "\"1239\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"859\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"hydroplane appendage projectionist excuses services promenade's she'll\"",
+      "propertyTextual5": "\"fig's nonetheless secretive discourteously\""
+    }
+  ],
+  "solutions": 9,
+  "relevant_sources": {
+    "?localProduct <http://www.w3.org/2002/07/owl#sameAs> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Product79796>": [
+      "urn:dataset:ratingsite8"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productFeature> ?localProductFeature1": [
+      "urn:dataset:ratingsite8"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/producer> ?p": [
+      "urn:dataset:ratingsite8"
+    ],
+    "?localProduct <http://www.w3.org/2000/01/rdf-schema#comment> ?comment": [
+      "urn:dataset:ratingsite8"
+    ],
+    "?localProduct <http://www.w3.org/2000/01/rdf-schema#label> ?label": [
+      "urn:dataset:ratingsite8"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyNumeric1> ?propertyNumeric1": [
+      "urn:dataset:ratingsite8"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyNumeric2> ?propertyNumeric2": [
+      "urn:dataset:ratingsite8"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyTextual1> ?propertyTextual1": [
+      "urn:dataset:ratingsite8"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyTextual2> ?propertyTextual2": [
+      "urn:dataset:ratingsite8"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyTextual3> ?propertyTextual3": [
+      "urn:dataset:ratingsite8"
+    ],
+    "?localProductFeature1 <http://www.w3.org/2000/01/rdf-schema#label> ?ProductFeatureLabel": [
+      "urn:dataset:ratingsite8"
+    ],
+    "?localProductFeature1 <http://www.w3.org/2002/07/owl#sameAs> ?ProductFeature1": [
+      "urn:dataset:ratingsite8"
+    ],
+    "?p <http://www.w3.org/2000/01/rdf-schema#label> ?producer": [
+      "urn:dataset:ratingsite8"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyTextual4> ?propertyTextual4": [
+      "urn:dataset:ratingsite8"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyTextual5> ?propertyTextual5": [
+      "urn:dataset:ratingsite8"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyNumeric4> ?propertyNumeric4": []
+  }
+}

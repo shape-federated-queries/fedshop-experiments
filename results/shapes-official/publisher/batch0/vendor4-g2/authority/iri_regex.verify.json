@@ -1,0 +1,37 @@
+{
+  "exact": true,
+  "targets": [
+    {
+      "label": "http://example.org/shapes/vendor4-g2/Authority_www.vendor4.fr",
+      "focus_nodes": 303,
+      "nonconformant": 0,
+      "nonconformant_sample": [],
+      "broken_references": {},
+      "endpoint_requests": 1,
+      "reused_validation": false
+    }
+  ],
+  "coverage": {
+    "uncovered_triples": 0,
+    "uncovered_blank_triples": 0
+  },
+  "merged": [],
+  "overlapping_entities": 0,
+  "iri_regexes": [
+    {
+      "shape": "http://example.org/shapes/vendor4-g2/Authority_www.vendor4.fr",
+      "stem": "http://www.vendor4.fr/g2/",
+      "broad": false
+    }
+  ],
+  "iri_options": [
+    {
+      "shape": "http://example.org/shapes/vendor4-g2/Authority_www.vendor4.fr",
+      "predicate": "http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/product"
+    },
+    {
+      "shape": "http://example.org/shapes/vendor4-g2/Authority_www.vendor4.fr",
+      "predicate": "http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/vendor"
+    }
+  ]
+}

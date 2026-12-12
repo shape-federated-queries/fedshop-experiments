@@ -1,0 +1,60 @@
+# Derive and check the specialized and publisher versions of one batch on the node, detached: ship the
+# reorganization code (reorganize/, installed with npm ci from its lock file), record its version, and start
+# files/run_reorganize.sh. Needs `make fetch` first. Follow with `make progress STEP=reorganize`, then
+# `make reorganize-results`. Run with `make reorganize [BATCH=k]`.
+- name: Derive the versions of a batch
+  hosts: prep
+  gather_facts: true
+  tasks:
+    - name: Stop while the LargeRDFBench benchmark runs
+      ansible.builtin.include_tasks: tasks/guard.yml
+
+    - name: Check the original sources are fetched
+      ansible.builtin.stat:
+        path: "{{ fedshop_dir }}/status/fetch/DONE"
+      register: fetched
+
+    - name: Stop unless they are
+      ansible.builtin.assert:
+        that: fetched.stat.exists
+        fail_msg: "the original sources are not fetched: make fetch, then make progress STEP=fetch"
+        quiet: true
+
+    - name: Record the version of the code (the commit, and a digest of what is shipped)
+      ansible.builtin.shell:
+        cmd: >-
+          echo "commit=$(git rev-parse HEAD 2>/dev/null || echo none)$(git status --porcelain -- reorganize
+          files 2>/dev/null | grep -q . && echo '+uncommitted')
+          digest=$(find reorganize/lib reorganize/package.json reorganize/package-lock.json files/run_reorganize.sh
+          -type f | sort | xargs sha256sum | sha256sum | cut -d' ' -f1)"
+        chdir: "{{ playbook_dir }}"
+      delegate_to: localhost
+      register: code_version
+      changed_when: false
+
+    - name: Ship the reorganization code
+      ansible.posix.synchronize:
+        src: "{{ playbook_dir }}/reorganize/"
+        dest: "{{ fedshop_dir }}/reorganize/"
+        delete: true
+        rsync_opts: ["--exclude=node_modules", "--exclude=coverage", "--exclude=test"]
+
+    - name: Write the version of the code next to it
+      ansible.builtin.copy:
+        dest: "{{ fedshop_dir }}/reorganize/COMMIT"
+        content: "{{ code_version.stdout }}\n"
+        mode: "0644"
+
+    - name: Install its dependencies from the lock file
+      ansible.builtin.command:
+        cmd: npm ci --omit=dev --no-audit --no-fund
+        chdir: "{{ fedshop_dir }}/reorganize"
+      changed_when: true
+
+    - name: Start the reorganization detached
+      ansible.builtin.include_tasks: tasks/start_detached.yml
+      vars:
+        step: reorganize
+        step_args: >-
+          {{ fedshop_dir | quote }} {{ (fedshop_dir + '/status/reorganize') | quote }} {{ producer_groups }}
+          {{ fedshop_batch }} {{ reorganize_parallel }}

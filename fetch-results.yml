@@ -1,0 +1,24 @@
+# Fetch what the repo versions from a DONE fetch: the manifest of the 200 sources and the workload
+# (the 120 query instances, CC-BY-4.0, Zenodo record 7919872), into original/. The sources stay on
+# the node. Run with `make fetch-results`.
+- name: Fetch the manifest and the workload
+  hosts: prep
+  gather_facts: true
+  tasks:
+    - name: Check the fetch is done
+      ansible.builtin.stat:
+        path: "{{ fedshop_dir }}/status/fetch/DONE"
+      register: done
+
+    - name: Stop unless it is
+      ansible.builtin.assert:
+        that: done.stat.exists
+        fail_msg: "the fetch is not DONE: make progress STEP=fetch"
+        quiet: true
+
+    - name: Fetch the files
+      ansible.builtin.fetch:
+        src: "{{ fedshop_dir }}/original/{{ item }}"
+        dest: "{{ playbook_dir }}/original/"
+        flat: true
+      loop: [manifest.tsv, fedshop-workload.txt]

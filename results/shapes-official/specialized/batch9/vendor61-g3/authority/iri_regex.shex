@@ -1,0 +1,1994 @@
+<http://example.org/shapes/vendor61-g3/Authority_www.vendor61.fr>  [
+        <http://www.vendor61.fr/>~
+    ] AND {
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType0>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType1006>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType102>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType1020>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType1023>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType106>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType115>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType135>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType136>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType139>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType140>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType141>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType144>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType146>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType147>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType150>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType152>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType155>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType159>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType164>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType166>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType167>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType168>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType169>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType170>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType172>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType173>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType175>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType178>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType181>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType184>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType187>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType188>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType189>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType191>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType193>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType197>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType198>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType200>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType202>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType203>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType207>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType208>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType209>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType211>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType212>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType213>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType215>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType216>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType218>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType219>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType222>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType223>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType224>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType226>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType228>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType229>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType231>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType232>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType234>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType235>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType236>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType237>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType238>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType239>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType240>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType246>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType247>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType248>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType250>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType251>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType252>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType254>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType256>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType257>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType258>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType259>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType260>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType261>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType262>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType263>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType265>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType266>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType268>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType269>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType270>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType271>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType272>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType273>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType275>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType276>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType278>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType279>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType281>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType283>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType284>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType285>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType286>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType287>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType288>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType289>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType290>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType291>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType292>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType293>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType294>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType295>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType297>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType298>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType299>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType30>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType300>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType302>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType303>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType304>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType305>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType306>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType307>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType308>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType309>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType310>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType311>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType312>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType313>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType314>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType315>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType316>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType317>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType318>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType319>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType32>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType320>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType321>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType322>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType323>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType324>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType325>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType326>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType327>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType328>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType329>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType332>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType333>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType334>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType335>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType336>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType337>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType338>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType339>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType340>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType341>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType342>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType343>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType344>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType345>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType346>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType347>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType349>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType350>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType351>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType352>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType353>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType354>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType355>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType356>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType357>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType358>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType359>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType360>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType361>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType362>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType363>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType364>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType365>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType366>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType367>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType368>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType369>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType370>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType371>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType372>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType373>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType374>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType375>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType376>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType377>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType378>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType379>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType38>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType380>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType381>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType382>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType383>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType384>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType385>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType386>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType387>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType388>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType389>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType390>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType391>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType392>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType393>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType394>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType395>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType397>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType398>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType399>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType400>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType401>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType402>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType403>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType404>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType405>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType406>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType407>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType408>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType409>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType410>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType411>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType412>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType413>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType414>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType415>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType416>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType417>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType418>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType419>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType420>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType421>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType422>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType423>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType425>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType426>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType427>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType428>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType429>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType430>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType431>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType432>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType433>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType434>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType435>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType436>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType437>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType438>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType439>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType440>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType441>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType442>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType443>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType444>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType445>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType446>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType447>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType448>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType449>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType450>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType451>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType452>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType453>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType454>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType455>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType456>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType457>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType458>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType459>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType460>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType461>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType462>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType463>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType464>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType465>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType466>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType467>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType468>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType469>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType470>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType471>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType472>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType473>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType474>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType475>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType476>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType477>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType478>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType479>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType48>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType480>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType481>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType482>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType483>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType484>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType485>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType486>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType487>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType488>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType489>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType490>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType491>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType492>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType493>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType494>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType495>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType496>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType497>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType498>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType499>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType50>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType500>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType501>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType502>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType503>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType504>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType505>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType506>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType507>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType508>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType509>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType51>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType510>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType511>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType512>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType513>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType514>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType515>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType516>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType517>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType518>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType519>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType520>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType521>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType522>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType523>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType524>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType525>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType526>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType527>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType528>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType529>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType530>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType531>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType532>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType533>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType534>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType535>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType536>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType537>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType538>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType539>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType540>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType541>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType542>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType543>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType544>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType545>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType546>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType547>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType548>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType549>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType550>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType551>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType552>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType553>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType554>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType555>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType556>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType557>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType558>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType559>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType560>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType561>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType562>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType563>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType564>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType565>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType566>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType567>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType568>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType569>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType570>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType571>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType572>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType573>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType574>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType575>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType576>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType577>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType578>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType579>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType580>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType581>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType582>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType583>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType584>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType585>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType586>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType587>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType588>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType589>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType590>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType591>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType592>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType593>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType594>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType595>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType596>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType597>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType599>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType600>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType601>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType602>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType603>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType604>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType605>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType606>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType607>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType608>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType609>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType610>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType611>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType612>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType613>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType615>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType616>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType617>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType619>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType620>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType621>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType622>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType623>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType624>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType625>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType626>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType627>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType628>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType629>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType630>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType631>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType632>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType633>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType634>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType635>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType636>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType637>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType638>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType639>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType640>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType641>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType642>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType643>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType644>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType645>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType646>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType647>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType648>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType649>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType650>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType651>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType652>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType653>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType654>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType655>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType656>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType657>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType658>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType659>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType660>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType661>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType662>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType663>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType664>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType665>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType666>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType667>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType668>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType669>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType670>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType672>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType673>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType674>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType675>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType676>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType677>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType678>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType679>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType68>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType680>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType681>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType682>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType683>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType684>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType685>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType686>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType687>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType688>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType689>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType690>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType691>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType692>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType693>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType694>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType695>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType696>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType697>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType699>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType70>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType700>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType701>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType703>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType704>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType706>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType707>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType708>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType709>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType710>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType711>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType712>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType713>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType714>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType716>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType717>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType718>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType719>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType72>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType720>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType721>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType722>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType723>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType724>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType725>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType726>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType727>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType728>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType73>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType730>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType731>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType732>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType734>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType735>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType736>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType738>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType740>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType741>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType742>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType743>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType744>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType746>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType747>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType748>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType749>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType750>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType751>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType752>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType753>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType755>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType756>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType758>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType759>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType76>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType760>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType761>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType762>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType764>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType766>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType768>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType769>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType771>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType773>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType774>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType776>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType778>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType780>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType783>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType784>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType785>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType787>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType788>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType789>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType790>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType792>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType793>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType794>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType798>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType801>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType802>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType803>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType804>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType807>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType808>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType809>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType810>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType811>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType812>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType813>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType814>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType815>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType816>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType817>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType818>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType819>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType822>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType823>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType824>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType826>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType83>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType830>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType831>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType832>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType833>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType834>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType837>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType838>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType843>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType845>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType846>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType847>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType848>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType849>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType852>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType854>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType856>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType857>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType863>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType865>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType866>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType873>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType878>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType882>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType884>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType887>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType892>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType897>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType898>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType903>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType91>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType913>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType915>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType918>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType924>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType926>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType932>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType938>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType945>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType953>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType959>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType97>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType981>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www.vendor61.fr/g3/ProductType991>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Offer>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Producer>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Product>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/ProductFeature>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/ProductType>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Vendor>
+        ] *;
+        <http://www.w3.org/2000/01/rdf-schema#comment> <http://www.w3.org/2001/XMLSchema#string> *;
+        <http://www.w3.org/2000/01/rdf-schema#label> <http://www.w3.org/2001/XMLSchema#string> *;
+        <http://www.w3.org/2002/07/owl#sameAs> IRI *;
+        <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> IRI *;
+        <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/deliveryDays> <http://www.w3.org/2001/XMLSchema#int> *;
+        <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/offerWebpage> <http://www.w3.org/2001/XMLSchema#string> *;
+        <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/price> <http://www.w3.org/2001/XMLSchema#decimal> *;
+        <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/producer> @<http://example.org/shapes/vendor61-g3/Authority_www.vendor61.fr> *;
+        <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/product> @<http://example.org/shapes/vendor61-g3/Authority_www.vendor61.fr> *;
+        <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productFeature> @<http://example.org/shapes/vendor61-g3/Authority_www.vendor61.fr> *;
+        <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyNumeric1> <http://www.w3.org/2001/XMLSchema#int> *;
+        <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyNumeric2> <http://www.w3.org/2001/XMLSchema#int> *;
+        <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyNumeric3> <http://www.w3.org/2001/XMLSchema#int> *;
+        <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyNumeric4> <http://www.w3.org/2001/XMLSchema#int> *;
+        <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyNumeric5> <http://www.w3.org/2001/XMLSchema#int> *;
+        <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyTextual1> <http://www.w3.org/2001/XMLSchema#string> *;
+        <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyTextual2> <http://www.w3.org/2001/XMLSchema#string> *;
+        <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyTextual3> <http://www.w3.org/2001/XMLSchema#string> *;
+        <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyTextual4> <http://www.w3.org/2001/XMLSchema#string> *;
+        <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyTextual5> <http://www.w3.org/2001/XMLSchema#string> *;
+        <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/publishDate> <http://www.w3.org/2001/XMLSchema#dateTime>;
+        <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/validFrom> <http://www.w3.org/2001/XMLSchema#dateTime> *;
+        <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/validTo> <http://www.w3.org/2001/XMLSchema#dateTime> *;
+        <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/vendor> @<http://example.org/shapes/vendor61-g3/Authority_www.vendor61.fr> *;
+        <http://xmlns.com/foaf/0.1/homepage> <http://www.w3.org/2001/XMLSchema#string> *
+    }

@@ -1,0 +1,644 @@
+{
+  "peakMemory": 645509120,
+  "answers": [
+    {
+      "offer": "<http://www.vendor9.fr/Offer774>",
+      "price": "\"3760.58\"^^<http://www.w3.org/2001/XMLSchema#decimal>"
+    }
+  ],
+  "warmup": {
+    "executionTime": 723.2426299999997,
+    "firstAnswerTime": 722.6031549999998,
+    "answerTimes": [
+      722.6031549999998
+    ],
+    "results": 1,
+    "answersDigest": "8a5cf47fa7f889d7e68a1b16dd2a2cebb1f327edbced587a69b1cf187ad76031",
+    "requests": {
+      "http://10.2.33.4:9001/sparql": 2,
+      "http://10.2.33.45:9001/sparql": 2,
+      "http://10.2.33.36:9001/sparql": 2,
+      "http://10.2.33.41:9001/sparql": 2,
+      "http://10.2.33.224:9001/sparql": 2,
+      "http://10.2.33.42:9001/sparql": 2,
+      "http://10.2.33.8:9001/sparql": 2,
+      "http://10.2.33.39:9001/sparql": 2,
+      "http://10.2.33.7:9001/sparql": 2,
+      "http://10.2.33.9:9001/sparql": 2,
+      "http://10.2.33.6:9001/sparql": 2,
+      "http://10.2.33.236:9001/sparql": 2,
+      "http://10.2.33.222:9001/sparql": 2,
+      "http://10.2.33.4:9002/sparql": 2,
+      "http://10.2.33.45:9002/sparql": 2,
+      "http://10.2.33.36:9002/sparql": 2,
+      "http://10.2.33.41:9002/sparql": 2,
+      "http://10.2.33.224:9002/sparql": 2,
+      "http://10.2.33.42:9002/sparql": 2,
+      "http://10.2.33.8:9002/sparql": 6
+    },
+    "statistics": {
+      "strategy": "sass",
+      "plan": "assignments",
+      "planningTime": 452.93016200000056,
+      "patterns": 7,
+      "assignments": 1,
+      "patternSources": 7,
+      "selectedSources": {
+        "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/product> ?localProductXYZ": [
+          "http://10.2.33.8:9002/sparql"
+        ],
+        "?localProductXYZ <http://www.w3.org/2002/07/owl#sameAs> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Product87739>": [
+          "http://10.2.33.8:9002/sparql"
+        ],
+        "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/vendor> ?vendor": [
+          "http://10.2.33.8:9002/sparql"
+        ],
+        "?vendor <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> <http://downlode.org/rdf/iso-3166/countries#US>": [
+          "http://10.2.33.8:9002/sparql"
+        ],
+        "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/deliveryDays> ?deliveryDays": [
+          "http://10.2.33.8:9002/sparql"
+        ],
+        "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/price> ?price": [
+          "http://10.2.33.8:9002/sparql"
+        ],
+        "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/validTo> ?date": [
+          "http://10.2.33.8:9002/sparql"
+        ]
+      },
+      "summaryLoadTime": 198.8273079999999,
+      "askQueries": 40,
+      "askErrors": 0,
+      "s1Solutions": 1,
+      "s1Assignments": 1,
+      "s2Solutions": 1,
+      "s2Assignments": 1,
+      "s3Assignments": 1,
+      "s3RemovedSolutions": 0,
+      "pruning": {
+        "patterns": [
+          "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/product> ?localProductXYZ",
+          "?localProductXYZ <http://www.w3.org/2002/07/owl#sameAs> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Product87739>",
+          "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/vendor> ?vendor",
+          "?vendor <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> <http://downlode.org/rdf/iso-3166/countries#US>",
+          "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/deliveryDays> ?deliveryDays",
+          "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/price> ?price",
+          "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/validTo> ?date"
+        ],
+        "exhaustivePairs": 140,
+        "stages": [
+          {
+            "stage": "ask",
+            "pairsIn": 140,
+            "pairsOut": 122,
+            "removedPairs": [
+              "1 http://10.2.33.222:9001/sparql",
+              "1 http://10.2.33.224:9001/sparql",
+              "1 http://10.2.33.224:9002/sparql",
+              "1 http://10.2.33.236:9001/sparql",
+              "1 http://10.2.33.36:9001/sparql",
+              "1 http://10.2.33.36:9002/sparql",
+              "1 http://10.2.33.39:9001/sparql",
+              "1 http://10.2.33.4:9001/sparql",
+              "1 http://10.2.33.4:9002/sparql",
+              "1 http://10.2.33.41:9001/sparql",
+              "1 http://10.2.33.41:9002/sparql",
+              "1 http://10.2.33.42:9001/sparql",
+              "1 http://10.2.33.42:9002/sparql",
+              "1 http://10.2.33.45:9001/sparql",
+              "1 http://10.2.33.45:9002/sparql",
+              "1 http://10.2.33.6:9001/sparql",
+              "1 http://10.2.33.7:9001/sparql",
+              "1 http://10.2.33.8:9001/sparql"
+            ],
+            "causes": {
+              "ask": 18
+            },
+            "removed": [],
+            "removedTotal": 0
+          },
+          {
+            "stage": "s1",
+            "pairsIn": 122,
+            "pairsOut": 7,
+            "removedPairs": [
+              "0 http://10.2.33.222:9001/sparql",
+              "0 http://10.2.33.224:9001/sparql",
+              "0 http://10.2.33.224:9002/sparql",
+              "0 http://10.2.33.236:9001/sparql",
+              "0 http://10.2.33.36:9001/sparql",
+              "0 http://10.2.33.36:9002/sparql",
+              "0 http://10.2.33.39:9001/sparql",
+              "0 http://10.2.33.4:9001/sparql",
+              "0 http://10.2.33.4:9002/sparql",
+              "0 http://10.2.33.41:9001/sparql",
+              "0 http://10.2.33.41:9002/sparql",
+              "0 http://10.2.33.42:9001/sparql",
+              "0 http://10.2.33.42:9002/sparql",
+              "0 http://10.2.33.45:9001/sparql",
+              "0 http://10.2.33.45:9002/sparql",
+              "0 http://10.2.33.6:9001/sparql",
+              "0 http://10.2.33.7:9001/sparql",
+              "0 http://10.2.33.8:9001/sparql",
+              "0 http://10.2.33.9:9001/sparql",
+              "1 http://10.2.33.9:9001/sparql",
+              "2 http://10.2.33.222:9001/sparql",
+              "2 http://10.2.33.224:9001/sparql",
+              "2 http://10.2.33.224:9002/sparql",
+              "2 http://10.2.33.236:9001/sparql",
+              "2 http://10.2.33.36:9001/sparql",
+              "2 http://10.2.33.36:9002/sparql",
+              "2 http://10.2.33.39:9001/sparql",
+              "2 http://10.2.33.4:9001/sparql",
+              "2 http://10.2.33.4:9002/sparql",
+              "2 http://10.2.33.41:9001/sparql",
+              "2 http://10.2.33.41:9002/sparql",
+              "2 http://10.2.33.42:9001/sparql",
+              "2 http://10.2.33.42:9002/sparql",
+              "2 http://10.2.33.45:9001/sparql",
+              "2 http://10.2.33.45:9002/sparql",
+              "2 http://10.2.33.6:9001/sparql",
+              "2 http://10.2.33.7:9001/sparql",
+              "2 http://10.2.33.8:9001/sparql",
+              "2 http://10.2.33.9:9001/sparql",
+              "3 http://10.2.33.222:9001/sparql",
+              "3 http://10.2.33.224:9001/sparql",
+              "3 http://10.2.33.224:9002/sparql",
+              "3 http://10.2.33.236:9001/sparql",
+              "3 http://10.2.33.36:9001/sparql",
+              "3 http://10.2.33.36:9002/sparql",
+              "3 http://10.2.33.39:9001/sparql",
+              "3 http://10.2.33.4:9001/sparql",
+              "3 http://10.2.33.4:9002/sparql",
+              "3 http://10.2.33.41:9001/sparql",
+              "3 http://10.2.33.41:9002/sparql",
+              "3 http://10.2.33.42:9001/sparql",
+              "3 http://10.2.33.42:9002/sparql",
+              "3 http://10.2.33.45:9001/sparql",
+              "3 http://10.2.33.45:9002/sparql",
+              "3 http://10.2.33.6:9001/sparql",
+              "3 http://10.2.33.7:9001/sparql",
+              "3 http://10.2.33.8:9001/sparql",
+              "3 http://10.2.33.9:9001/sparql",
+              "4 http://10.2.33.222:9001/sparql",
+              "4 http://10.2.33.224:9001/sparql",
+              "4 http://10.2.33.224:9002/sparql",
+              "4 http://10.2.33.236:9001/sparql",
+              "4 http://10.2.33.36:9001/sparql",
+              "4 http://10.2.33.36:9002/sparql",
+              "4 http://10.2.33.39:9001/sparql",
+              "4 http://10.2.33.4:9001/sparql",
+              "4 http://10.2.33.4:9002/sparql",
+              "4 http://10.2.33.41:9001/sparql",
+              "4 http://10.2.33.41:9002/sparql",
+              "4 http://10.2.33.42:9001/sparql",
+              "4 http://10.2.33.42:9002/sparql",
+              "4 http://10.2.33.45:9001/sparql",
+              "4 http://10.2.33.45:9002/sparql",
+              "4 http://10.2.33.6:9001/sparql",
+              "4 http://10.2.33.7:9001/sparql",
+              "4 http://10.2.33.8:9001/sparql",
+              "4 http://10.2.33.9:9001/sparql",
+              "5 http://10.2.33.222:9001/sparql",
+              "5 http://10.2.33.224:9001/sparql",
+              "5 http://10.2.33.224:9002/sparql",
+              "5 http://10.2.33.236:9001/sparql",
+              "5 http://10.2.33.36:9001/sparql",
+              "5 http://10.2.33.36:9002/sparql",
+              "5 http://10.2.33.39:9001/sparql",
+              "5 http://10.2.33.4:9001/sparql",
+              "5 http://10.2.33.4:9002/sparql",
+              "5 http://10.2.33.41:9001/sparql",
+              "5 http://10.2.33.41:9002/sparql",
+              "5 http://10.2.33.42:9001/sparql",
+              "5 http://10.2.33.42:9002/sparql",
+              "5 http://10.2.33.45:9001/sparql",
+              "5 http://10.2.33.45:9002/sparql",
+              "5 http://10.2.33.6:9001/sparql",
+              "5 http://10.2.33.7:9001/sparql",
+              "5 http://10.2.33.8:9001/sparql",
+              "5 http://10.2.33.9:9001/sparql",
+              "6 http://10.2.33.222:9001/sparql",
+              "6 http://10.2.33.224:9001/sparql",
+              "6 http://10.2.33.224:9002/sparql",
+              "6 http://10.2.33.236:9001/sparql",
+              "6 http://10.2.33.36:9001/sparql",
+              "6 http://10.2.33.36:9002/sparql",
+              "6 http://10.2.33.39:9001/sparql",
+              "6 http://10.2.33.4:9001/sparql",
+              "6 http://10.2.33.4:9002/sparql",
+              "6 http://10.2.33.41:9001/sparql",
+              "6 http://10.2.33.41:9002/sparql",
+              "6 http://10.2.33.42:9001/sparql",
+              "6 http://10.2.33.42:9002/sparql",
+              "6 http://10.2.33.45:9001/sparql",
+              "6 http://10.2.33.45:9002/sparql",
+              "6 http://10.2.33.6:9001/sparql",
+              "6 http://10.2.33.7:9001/sparql",
+              "6 http://10.2.33.8:9001/sparql",
+              "6 http://10.2.33.9:9001/sparql"
+            ],
+            "causes": {
+              "summary": 115
+            },
+            "removed": [],
+            "removedTotal": 0
+          },
+          {
+            "stage": "s1-conditionTwo",
+            "pairsIn": 7,
+            "pairsOut": 7,
+            "removedPairs": [],
+            "causes": {},
+            "removed": [],
+            "removedTotal": 0
+          },
+          {
+            "stage": "s2",
+            "pairsIn": 7,
+            "pairsOut": 7,
+            "removedPairs": [],
+            "causes": {},
+            "removed": [],
+            "removedTotal": 0
+          },
+          {
+            "stage": "s2-conditionTwo",
+            "pairsIn": 7,
+            "pairsOut": 7,
+            "removedPairs": [],
+            "causes": {},
+            "removed": [],
+            "removedTotal": 0
+          },
+          {
+            "stage": "s3",
+            "pairsIn": 7,
+            "pairsOut": 7,
+            "removedPairs": [],
+            "causes": {},
+            "removed": [],
+            "removedTotal": 0
+          }
+        ]
+      }
+    }
+  },
+  "runs": [
+    {
+      "executionTime": 269.5854220000001,
+      "firstAnswerTime": 268.5514580000008,
+      "answerTimes": [
+        268.5514580000008
+      ],
+      "results": 1,
+      "answersDigest": "8a5cf47fa7f889d7e68a1b16dd2a2cebb1f327edbced587a69b1cf187ad76031",
+      "requests": {
+        "http://10.2.33.4:9001/sparql": 2,
+        "http://10.2.33.45:9001/sparql": 2,
+        "http://10.2.33.36:9001/sparql": 2,
+        "http://10.2.33.41:9001/sparql": 2,
+        "http://10.2.33.224:9001/sparql": 2,
+        "http://10.2.33.42:9001/sparql": 2,
+        "http://10.2.33.8:9001/sparql": 2,
+        "http://10.2.33.39:9001/sparql": 2,
+        "http://10.2.33.7:9001/sparql": 2,
+        "http://10.2.33.9:9001/sparql": 2,
+        "http://10.2.33.6:9001/sparql": 2,
+        "http://10.2.33.236:9001/sparql": 2,
+        "http://10.2.33.222:9001/sparql": 2,
+        "http://10.2.33.4:9002/sparql": 2,
+        "http://10.2.33.45:9002/sparql": 2,
+        "http://10.2.33.36:9002/sparql": 2,
+        "http://10.2.33.41:9002/sparql": 2,
+        "http://10.2.33.224:9002/sparql": 2,
+        "http://10.2.33.42:9002/sparql": 2,
+        "http://10.2.33.8:9002/sparql": 6
+      },
+      "statistics": {
+        "strategy": "sass",
+        "plan": "assignments",
+        "planningTime": 62.24949800000013,
+        "patterns": 7,
+        "assignments": 1,
+        "patternSources": 7,
+        "selectedSources": {
+          "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/product> ?localProductXYZ": [
+            "http://10.2.33.8:9002/sparql"
+          ],
+          "?localProductXYZ <http://www.w3.org/2002/07/owl#sameAs> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Product87739>": [
+            "http://10.2.33.8:9002/sparql"
+          ],
+          "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/vendor> ?vendor": [
+            "http://10.2.33.8:9002/sparql"
+          ],
+          "?vendor <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> <http://downlode.org/rdf/iso-3166/countries#US>": [
+            "http://10.2.33.8:9002/sparql"
+          ],
+          "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/deliveryDays> ?deliveryDays": [
+            "http://10.2.33.8:9002/sparql"
+          ],
+          "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/price> ?price": [
+            "http://10.2.33.8:9002/sparql"
+          ],
+          "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/validTo> ?date": [
+            "http://10.2.33.8:9002/sparql"
+          ]
+        },
+        "askQueries": 40,
+        "askErrors": 0,
+        "s1Solutions": 1,
+        "s1Assignments": 1,
+        "s2Solutions": 1,
+        "s2Assignments": 1,
+        "s3Assignments": 1,
+        "s3RemovedSolutions": 0
+      }
+    },
+    {
+      "executionTime": 257.15343200000007,
+      "firstAnswerTime": 255.80156999999963,
+      "answerTimes": [
+        255.80156999999963
+      ],
+      "results": 1,
+      "answersDigest": "8a5cf47fa7f889d7e68a1b16dd2a2cebb1f327edbced587a69b1cf187ad76031",
+      "requests": {
+        "http://10.2.33.4:9001/sparql": 2,
+        "http://10.2.33.45:9001/sparql": 2,
+        "http://10.2.33.36:9001/sparql": 2,
+        "http://10.2.33.41:9001/sparql": 2,
+        "http://10.2.33.224:9001/sparql": 2,
+        "http://10.2.33.42:9001/sparql": 2,
+        "http://10.2.33.8:9001/sparql": 2,
+        "http://10.2.33.39:9001/sparql": 2,
+        "http://10.2.33.7:9001/sparql": 2,
+        "http://10.2.33.9:9001/sparql": 2,
+        "http://10.2.33.6:9001/sparql": 2,
+        "http://10.2.33.236:9001/sparql": 2,
+        "http://10.2.33.222:9001/sparql": 2,
+        "http://10.2.33.4:9002/sparql": 2,
+        "http://10.2.33.45:9002/sparql": 2,
+        "http://10.2.33.36:9002/sparql": 2,
+        "http://10.2.33.41:9002/sparql": 2,
+        "http://10.2.33.224:9002/sparql": 2,
+        "http://10.2.33.42:9002/sparql": 2,
+        "http://10.2.33.8:9002/sparql": 6
+      },
+      "statistics": {
+        "strategy": "sass",
+        "plan": "assignments",
+        "planningTime": 56.595062000000325,
+        "patterns": 7,
+        "assignments": 1,
+        "patternSources": 7,
+        "selectedSources": {
+          "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/product> ?localProductXYZ": [
+            "http://10.2.33.8:9002/sparql"
+          ],
+          "?localProductXYZ <http://www.w3.org/2002/07/owl#sameAs> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Product87739>": [
+            "http://10.2.33.8:9002/sparql"
+          ],
+          "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/vendor> ?vendor": [
+            "http://10.2.33.8:9002/sparql"
+          ],
+          "?vendor <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> <http://downlode.org/rdf/iso-3166/countries#US>": [
+            "http://10.2.33.8:9002/sparql"
+          ],
+          "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/deliveryDays> ?deliveryDays": [
+            "http://10.2.33.8:9002/sparql"
+          ],
+          "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/price> ?price": [
+            "http://10.2.33.8:9002/sparql"
+          ],
+          "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/validTo> ?date": [
+            "http://10.2.33.8:9002/sparql"
+          ]
+        },
+        "askQueries": 40,
+        "askErrors": 0,
+        "s1Solutions": 1,
+        "s1Assignments": 1,
+        "s2Solutions": 1,
+        "s2Assignments": 1,
+        "s3Assignments": 1,
+        "s3RemovedSolutions": 0
+      }
+    },
+    {
+      "executionTime": 244.80831399999988,
+      "firstAnswerTime": 243.93621100000018,
+      "answerTimes": [
+        243.93621100000018
+      ],
+      "results": 1,
+      "answersDigest": "8a5cf47fa7f889d7e68a1b16dd2a2cebb1f327edbced587a69b1cf187ad76031",
+      "requests": {
+        "http://10.2.33.4:9001/sparql": 2,
+        "http://10.2.33.45:9001/sparql": 2,
+        "http://10.2.33.36:9001/sparql": 2,
+        "http://10.2.33.41:9001/sparql": 2,
+        "http://10.2.33.224:9001/sparql": 2,
+        "http://10.2.33.42:9001/sparql": 2,
+        "http://10.2.33.8:9001/sparql": 2,
+        "http://10.2.33.39:9001/sparql": 2,
+        "http://10.2.33.7:9001/sparql": 2,
+        "http://10.2.33.9:9001/sparql": 2,
+        "http://10.2.33.6:9001/sparql": 2,
+        "http://10.2.33.236:9001/sparql": 2,
+        "http://10.2.33.222:9001/sparql": 2,
+        "http://10.2.33.4:9002/sparql": 2,
+        "http://10.2.33.45:9002/sparql": 2,
+        "http://10.2.33.36:9002/sparql": 2,
+        "http://10.2.33.41:9002/sparql": 2,
+        "http://10.2.33.224:9002/sparql": 2,
+        "http://10.2.33.42:9002/sparql": 2,
+        "http://10.2.33.8:9002/sparql": 6
+      },
+      "statistics": {
+        "strategy": "sass",
+        "plan": "assignments",
+        "planningTime": 52.6221459999997,
+        "patterns": 7,
+        "assignments": 1,
+        "patternSources": 7,
+        "selectedSources": {
+          "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/product> ?localProductXYZ": [
+            "http://10.2.33.8:9002/sparql"
+          ],
+          "?localProductXYZ <http://www.w3.org/2002/07/owl#sameAs> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Product87739>": [
+            "http://10.2.33.8:9002/sparql"
+          ],
+          "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/vendor> ?vendor": [
+            "http://10.2.33.8:9002/sparql"
+          ],
+          "?vendor <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> <http://downlode.org/rdf/iso-3166/countries#US>": [
+            "http://10.2.33.8:9002/sparql"
+          ],
+          "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/deliveryDays> ?deliveryDays": [
+            "http://10.2.33.8:9002/sparql"
+          ],
+          "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/price> ?price": [
+            "http://10.2.33.8:9002/sparql"
+          ],
+          "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/validTo> ?date": [
+            "http://10.2.33.8:9002/sparql"
+          ]
+        },
+        "askQueries": 40,
+        "askErrors": 0,
+        "s1Solutions": 1,
+        "s1Assignments": 1,
+        "s2Solutions": 1,
+        "s2Assignments": 1,
+        "s3Assignments": 1,
+        "s3RemovedSolutions": 0
+      }
+    },
+    {
+      "executionTime": 287.5475180000003,
+      "firstAnswerTime": 287.24275000000034,
+      "answerTimes": [
+        287.24275000000034
+      ],
+      "results": 1,
+      "answersDigest": "8a5cf47fa7f889d7e68a1b16dd2a2cebb1f327edbced587a69b1cf187ad76031",
+      "requests": {
+        "http://10.2.33.4:9001/sparql": 2,
+        "http://10.2.33.45:9001/sparql": 2,
+        "http://10.2.33.36:9001/sparql": 2,
+        "http://10.2.33.41:9001/sparql": 2,
+        "http://10.2.33.224:9001/sparql": 2,
+        "http://10.2.33.42:9001/sparql": 2,
+        "http://10.2.33.8:9001/sparql": 2,
+        "http://10.2.33.39:9001/sparql": 2,
+        "http://10.2.33.7:9001/sparql": 2,
+        "http://10.2.33.9:9001/sparql": 2,
+        "http://10.2.33.6:9001/sparql": 2,
+        "http://10.2.33.236:9001/sparql": 2,
+        "http://10.2.33.222:9001/sparql": 2,
+        "http://10.2.33.4:9002/sparql": 2,
+        "http://10.2.33.45:9002/sparql": 2,
+        "http://10.2.33.36:9002/sparql": 2,
+        "http://10.2.33.41:9002/sparql": 2,
+        "http://10.2.33.224:9002/sparql": 2,
+        "http://10.2.33.42:9002/sparql": 2,
+        "http://10.2.33.8:9002/sparql": 6
+      },
+      "statistics": {
+        "strategy": "sass",
+        "plan": "assignments",
+        "planningTime": 95.66053699999975,
+        "patterns": 7,
+        "assignments": 1,
+        "patternSources": 7,
+        "selectedSources": {
+          "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/product> ?localProductXYZ": [
+            "http://10.2.33.8:9002/sparql"
+          ],
+          "?localProductXYZ <http://www.w3.org/2002/07/owl#sameAs> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Product87739>": [
+            "http://10.2.33.8:9002/sparql"
+          ],
+          "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/vendor> ?vendor": [
+            "http://10.2.33.8:9002/sparql"
+          ],
+          "?vendor <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> <http://downlode.org/rdf/iso-3166/countries#US>": [
+            "http://10.2.33.8:9002/sparql"
+          ],
+          "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/deliveryDays> ?deliveryDays": [
+            "http://10.2.33.8:9002/sparql"
+          ],
+          "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/price> ?price": [
+            "http://10.2.33.8:9002/sparql"
+          ],
+          "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/validTo> ?date": [
+            "http://10.2.33.8:9002/sparql"
+          ]
+        },
+        "askQueries": 40,
+        "askErrors": 0,
+        "s1Solutions": 1,
+        "s1Assignments": 1,
+        "s2Solutions": 1,
+        "s2Assignments": 1,
+        "s3Assignments": 1,
+        "s3RemovedSolutions": 0
+      }
+    },
+    {
+      "executionTime": 295.3075910000007,
+      "firstAnswerTime": 295.0102430000006,
+      "answerTimes": [
+        295.0102430000006
+      ],
+      "results": 1,
+      "answersDigest": "8a5cf47fa7f889d7e68a1b16dd2a2cebb1f327edbced587a69b1cf187ad76031",
+      "requests": {
+        "http://10.2.33.4:9001/sparql": 2,
+        "http://10.2.33.45:9001/sparql": 2,
+        "http://10.2.33.36:9001/sparql": 2,
+        "http://10.2.33.41:9001/sparql": 2,
+        "http://10.2.33.224:9001/sparql": 2,
+        "http://10.2.33.42:9001/sparql": 2,
+        "http://10.2.33.8:9001/sparql": 2,
+        "http://10.2.33.39:9001/sparql": 2,
+        "http://10.2.33.7:9001/sparql": 2,
+        "http://10.2.33.9:9001/sparql": 2,
+        "http://10.2.33.6:9001/sparql": 2,
+        "http://10.2.33.236:9001/sparql": 2,
+        "http://10.2.33.222:9001/sparql": 2,
+        "http://10.2.33.4:9002/sparql": 2,
+        "http://10.2.33.45:9002/sparql": 2,
+        "http://10.2.33.36:9002/sparql": 2,
+        "http://10.2.33.41:9002/sparql": 2,
+        "http://10.2.33.224:9002/sparql": 2,
+        "http://10.2.33.42:9002/sparql": 2,
+        "http://10.2.33.8:9002/sparql": 6
+      },
+      "statistics": {
+        "strategy": "sass",
+        "plan": "assignments",
+        "planningTime": 52.19205099999999,
+        "patterns": 7,
+        "assignments": 1,
+        "patternSources": 7,
+        "selectedSources": {
+          "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/product> ?localProductXYZ": [
+            "http://10.2.33.8:9002/sparql"
+          ],
+          "?localProductXYZ <http://www.w3.org/2002/07/owl#sameAs> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Product87739>": [
+            "http://10.2.33.8:9002/sparql"
+          ],
+          "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/vendor> ?vendor": [
+            "http://10.2.33.8:9002/sparql"
+          ],
+          "?vendor <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> <http://downlode.org/rdf/iso-3166/countries#US>": [
+            "http://10.2.33.8:9002/sparql"
+          ],
+          "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/deliveryDays> ?deliveryDays": [
+            "http://10.2.33.8:9002/sparql"
+          ],
+          "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/price> ?price": [
+            "http://10.2.33.8:9002/sparql"
+          ],
+          "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/validTo> ?date": [
+            "http://10.2.33.8:9002/sparql"
+          ]
+        },
+        "askQueries": 40,
+        "askErrors": 0,
+        "s1Solutions": 1,
+        "s1Assignments": 1,
+        "s2Solutions": 1,
+        "s2Assignments": 1,
+        "s3Assignments": 1,
+        "s3RemovedSolutions": 0
+      }
+    }
+  ],
+  "beforeEach": {
+    "command": "/users/brtamuge/fedshop/local/original/batch0/client/restart_endpoints.sh /users/brtamuge/fedshop/local/original/batch0/client/inputs/endpoints.json /users/brtamuge/.ssh/fedshop_node",
+    "exit": 0,
+    "time": 2686.84721
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "query": "q02-6",
+  "source": "queries/q02-6.sparql",
+  "constants": {},
+  "endpoints": {
+    "ratingsite0": "urn:dataset:ratingsite0",
+    "ratingsite1": "urn:dataset:ratingsite1",
+    "ratingsite2": "urn:dataset:ratingsite2",
+    "ratingsite3": "urn:dataset:ratingsite3",
+    "ratingsite4": "urn:dataset:ratingsite4",
+    "ratingsite5": "urn:dataset:ratingsite5",
+    "ratingsite6": "urn:dataset:ratingsite6",
+    "ratingsite7": "urn:dataset:ratingsite7",
+    "ratingsite8": "urn:dataset:ratingsite8",
+    "ratingsite9": "urn:dataset:ratingsite9",
+    "vendor0": "urn:dataset:vendor0",
+    "vendor1": "urn:dataset:vendor1",
+    "vendor2": "urn:dataset:vendor2",
+    "vendor3": "urn:dataset:vendor3",
+    "vendor4": "urn:dataset:vendor4",
+    "vendor5": "urn:dataset:vendor5",
+    "vendor6": "urn:dataset:vendor6",
+    "vendor7": "urn:dataset:vendor7",
+    "vendor8": "urn:dataset:vendor8",
+    "vendor9": "urn:dataset:vendor9"
+  },
+  "answers": [
+    {
+      "label": "\"specification's\"",
+      "comment": "\"colluded tempters swarthy geek filet's galena's bullfight's pampered incorrigible decadent middies Galveston's dialed crickets Sloan's soapbox's espadrilles Gotham's financially topologically Erich's Stetson alcove's component topics muck stifles strongbox mizzen Ivy visages heaved ossification's spontaneity pacifism's Pabst's Carina's variable gunsmith kibitzer conclave's Pennsylvania mooting pike's geodesics germicides bevy's logotype's bartered perplexity's angler welterweight spumone's elbow's chutney rhododendron pull's squish's operetta's Gypsy mitten's concentrating laud's clowning storehouses usability fascist tendencies toiler mistreating Tupperware troupe fishnet's grooved connectors miasma's winterizes lacing autumn's thinker carbs Oedipal swat's skewer audible's sulfuric\"",
+      "producer": "\"driveling\"",
+      "ProductFeatureLabel": "\"Islamist's\"",
+      "propertyTextual1": "\"Millicent's\"",
+      "propertyTextual2": "\"rusted sarongs wiliest Borg's licences lank Hicks's exuberantly\"",
+      "propertyTextual3": "\"Ac Cobb's Kruger's fornicating\"",
+      "propertyNumeric1": "\"1309\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"976\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"set lagging Maisie's bacon's diabetics drearily\"",
+      "propertyTextual5": "\"Addison's burka's adjuster's spills newscaster's Olduvai aimlessness's peonies\"",
+      "propertyNumeric4": "\"1138\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"specification's\"",
+      "comment": "\"colluded tempters swarthy geek filet's galena's bullfight's pampered incorrigible decadent middies Galveston's dialed crickets Sloan's soapbox's espadrilles Gotham's financially topologically Erich's Stetson alcove's component topics muck stifles strongbox mizzen Ivy visages heaved ossification's spontaneity pacifism's Pabst's Carina's variable gunsmith kibitzer conclave's Pennsylvania mooting pike's geodesics germicides bevy's logotype's bartered perplexity's angler welterweight spumone's elbow's chutney rhododendron pull's squish's operetta's Gypsy mitten's concentrating laud's clowning storehouses usability fascist tendencies toiler mistreating Tupperware troupe fishnet's grooved connectors miasma's winterizes lacing autumn's thinker carbs Oedipal swat's skewer audible's sulfuric\"",
+      "producer": "\"driveling\"",
+      "ProductFeatureLabel": "\"deviated\"",
+      "propertyTextual1": "\"Millicent's\"",
+      "propertyTextual2": "\"rusted sarongs wiliest Borg's licences lank Hicks's exuberantly\"",
+      "propertyTextual3": "\"Ac Cobb's Kruger's fornicating\"",
+      "propertyNumeric1": "\"1309\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"976\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"set lagging Maisie's bacon's diabetics drearily\"",
+      "propertyTextual5": "\"Addison's burka's adjuster's spills newscaster's Olduvai aimlessness's peonies\"",
+      "propertyNumeric4": "\"1138\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"specification's\"",
+      "comment": "\"colluded tempters swarthy geek filet's galena's bullfight's pampered incorrigible decadent middies Galveston's dialed crickets Sloan's soapbox's espadrilles Gotham's financially topologically Erich's Stetson alcove's component topics muck stifles strongbox mizzen Ivy visages heaved ossification's spontaneity pacifism's Pabst's Carina's variable gunsmith kibitzer conclave's Pennsylvania mooting pike's geodesics germicides bevy's logotype's bartered perplexity's angler welterweight spumone's elbow's chutney rhododendron pull's squish's operetta's Gypsy mitten's concentrating laud's clowning storehouses usability fascist tendencies toiler mistreating Tupperware troupe fishnet's grooved connectors miasma's winterizes lacing autumn's thinker carbs Oedipal swat's skewer audible's sulfuric\"",
+      "producer": "\"driveling\"",
+      "ProductFeatureLabel": "\"nebulous\"",
+      "propertyTextual1": "\"Millicent's\"",
+      "propertyTextual2": "\"rusted sarongs wiliest Borg's licences lank Hicks's exuberantly\"",
+      "propertyTextual3": "\"Ac Cobb's Kruger's fornicating\"",
+      "propertyNumeric1": "\"1309\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"976\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"set lagging Maisie's bacon's diabetics drearily\"",
+      "propertyTextual5": "\"Addison's burka's adjuster's spills newscaster's Olduvai aimlessness's peonies\"",
+      "propertyNumeric4": "\"1138\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"specification's\"",
+      "comment": "\"colluded tempters swarthy geek filet's galena's bullfight's pampered incorrigible decadent middies Galveston's dialed crickets Sloan's soapbox's espadrilles Gotham's financially topologically Erich's Stetson alcove's component topics muck stifles strongbox mizzen Ivy visages heaved ossification's spontaneity pacifism's Pabst's Carina's variable gunsmith kibitzer conclave's Pennsylvania mooting pike's geodesics germicides bevy's logotype's bartered perplexity's angler welterweight spumone's elbow's chutney rhododendron pull's squish's operetta's Gypsy mitten's concentrating laud's clowning storehouses usability fascist tendencies toiler mistreating Tupperware troupe fishnet's grooved connectors miasma's winterizes lacing autumn's thinker carbs Oedipal swat's skewer audible's sulfuric\"",
+      "producer": "\"driveling\"",
+      "ProductFeatureLabel": "\"oar\"",
+      "propertyTextual1": "\"Millicent's\"",
+      "propertyTextual2": "\"rusted sarongs wiliest Borg's licences lank Hicks's exuberantly\"",
+      "propertyTextual3": "\"Ac Cobb's Kruger's fornicating\"",
+      "propertyNumeric1": "\"1309\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"976\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"set lagging Maisie's bacon's diabetics drearily\"",
+      "propertyTextual5": "\"Addison's burka's adjuster's spills newscaster's Olduvai aimlessness's peonies\"",
+      "propertyNumeric4": "\"1138\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"specification's\"",
+      "comment": "\"colluded tempters swarthy geek filet's galena's bullfight's pampered incorrigible decadent middies Galveston's dialed crickets Sloan's soapbox's espadrilles Gotham's financially topologically Erich's Stetson alcove's component topics muck stifles strongbox mizzen Ivy visages heaved ossification's spontaneity pacifism's Pabst's Carina's variable gunsmith kibitzer conclave's Pennsylvania mooting pike's geodesics germicides bevy's logotype's bartered perplexity's angler welterweight spumone's elbow's chutney rhododendron pull's squish's operetta's Gypsy mitten's concentrating laud's clowning storehouses usability fascist tendencies toiler mistreating Tupperware troupe fishnet's grooved connectors miasma's winterizes lacing autumn's thinker carbs Oedipal swat's skewer audible's sulfuric\"",
+      "producer": "\"driveling\"",
+      "ProductFeatureLabel": "\"outgrow\"",
+      "propertyTextual1": "\"Millicent's\"",
+      "propertyTextual2": "\"rusted sarongs wiliest Borg's licences lank Hicks's exuberantly\"",
+      "propertyTextual3": "\"Ac Cobb's Kruger's fornicating\"",
+      "propertyNumeric1": "\"1309\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"976\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"set lagging Maisie's bacon's diabetics drearily\"",
+      "propertyTextual5": "\"Addison's burka's adjuster's spills newscaster's Olduvai aimlessness's peonies\"",
+      "propertyNumeric4": "\"1138\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"specification's\"",
+      "comment": "\"colluded tempters swarthy geek filet's galena's bullfight's pampered incorrigible decadent middies Galveston's dialed crickets Sloan's soapbox's espadrilles Gotham's financially topologically Erich's Stetson alcove's component topics muck stifles strongbox mizzen Ivy visages heaved ossification's spontaneity pacifism's Pabst's Carina's variable gunsmith kibitzer conclave's Pennsylvania mooting pike's geodesics germicides bevy's logotype's bartered perplexity's angler welterweight spumone's elbow's chutney rhododendron pull's squish's operetta's Gypsy mitten's concentrating laud's clowning storehouses usability fascist tendencies toiler mistreating Tupperware troupe fishnet's grooved connectors miasma's winterizes lacing autumn's thinker carbs Oedipal swat's skewer audible's sulfuric\"",
+      "producer": "\"driveling\"",
+      "ProductFeatureLabel": "\"prescribe\"",
+      "propertyTextual1": "\"Millicent's\"",
+      "propertyTextual2": "\"rusted sarongs wiliest Borg's licences lank Hicks's exuberantly\"",
+      "propertyTextual3": "\"Ac Cobb's Kruger's fornicating\"",
+      "propertyNumeric1": "\"1309\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"976\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"set lagging Maisie's bacon's diabetics drearily\"",
+      "propertyTextual5": "\"Addison's burka's adjuster's spills newscaster's Olduvai aimlessness's peonies\"",
+      "propertyNumeric4": "\"1138\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"specification's\"",
+      "comment": "\"colluded tempters swarthy geek filet's galena's bullfight's pampered incorrigible decadent middies Galveston's dialed crickets Sloan's soapbox's espadrilles Gotham's financially topologically Erich's Stetson alcove's component topics muck stifles strongbox mizzen Ivy visages heaved ossification's spontaneity pacifism's Pabst's Carina's variable gunsmith kibitzer conclave's Pennsylvania mooting pike's geodesics germicides bevy's logotype's bartered perplexity's angler welterweight spumone's elbow's chutney rhododendron pull's squish's operetta's Gypsy mitten's concentrating laud's clowning storehouses usability fascist tendencies toiler mistreating Tupperware troupe fishnet's grooved connectors miasma's winterizes lacing autumn's thinker carbs Oedipal swat's skewer audible's sulfuric\"",
+      "producer": "\"driveling\"",
+      "ProductFeatureLabel": "\"psychopath\"",
+      "propertyTextual1": "\"Millicent's\"",
+      "propertyTextual2": "\"rusted sarongs wiliest Borg's licences lank Hicks's exuberantly\"",
+      "propertyTextual3": "\"Ac Cobb's Kruger's fornicating\"",
+      "propertyNumeric1": "\"1309\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"976\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"set lagging Maisie's bacon's diabetics drearily\"",
+      "propertyTextual5": "\"Addison's burka's adjuster's spills newscaster's Olduvai aimlessness's peonies\"",
+      "propertyNumeric4": "\"1138\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"specification's\"",
+      "comment": "\"colluded tempters swarthy geek filet's galena's bullfight's pampered incorrigible decadent middies Galveston's dialed crickets Sloan's soapbox's espadrilles Gotham's financially topologically Erich's Stetson alcove's component topics muck stifles strongbox mizzen Ivy visages heaved ossification's spontaneity pacifism's Pabst's Carina's variable gunsmith kibitzer conclave's Pennsylvania mooting pike's geodesics germicides bevy's logotype's bartered perplexity's angler welterweight spumone's elbow's chutney rhododendron pull's squish's operetta's Gypsy mitten's concentrating laud's clowning storehouses usability fascist tendencies toiler mistreating Tupperware troupe fishnet's grooved connectors miasma's winterizes lacing autumn's thinker carbs Oedipal swat's skewer audible's sulfuric\"",
+      "producer": "\"driveling\"",
+      "ProductFeatureLabel": "\"restores\"",
+      "propertyTextual1": "\"Millicent's\"",
+      "propertyTextual2": "\"rusted sarongs wiliest Borg's licences lank Hicks's exuberantly\"",
+      "propertyTextual3": "\"Ac Cobb's Kruger's fornicating\"",
+      "propertyNumeric1": "\"1309\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"976\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"set lagging Maisie's bacon's diabetics drearily\"",
+      "propertyTextual5": "\"Addison's burka's adjuster's spills newscaster's Olduvai aimlessness's peonies\"",
+      "propertyNumeric4": "\"1138\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"specification's\"",
+      "comment": "\"colluded tempters swarthy geek filet's galena's bullfight's pampered incorrigible decadent middies Galveston's dialed crickets Sloan's soapbox's espadrilles Gotham's financially topologically Erich's Stetson alcove's component topics muck stifles strongbox mizzen Ivy visages heaved ossification's spontaneity pacifism's Pabst's Carina's variable gunsmith kibitzer conclave's Pennsylvania mooting pike's geodesics germicides bevy's logotype's bartered perplexity's angler welterweight spumone's elbow's chutney rhododendron pull's squish's operetta's Gypsy mitten's concentrating laud's clowning storehouses usability fascist tendencies toiler mistreating Tupperware troupe fishnet's grooved connectors miasma's winterizes lacing autumn's thinker carbs Oedipal swat's skewer audible's sulfuric\"",
+      "producer": "\"driveling\"",
+      "ProductFeatureLabel": "\"voided\"",
+      "propertyTextual1": "\"Millicent's\"",
+      "propertyTextual2": "\"rusted sarongs wiliest Borg's licences lank Hicks's exuberantly\"",
+      "propertyTextual3": "\"Ac Cobb's Kruger's fornicating\"",
+      "propertyNumeric1": "\"1309\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"976\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"set lagging Maisie's bacon's diabetics drearily\"",
+      "propertyTextual5": "\"Addison's burka's adjuster's spills newscaster's Olduvai aimlessness's peonies\"",
+      "propertyNumeric4": "\"1138\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    }
+  ],
+  "has_limit": false,
+  "answers_without_limit": [
+    {
+      "label": "\"specification's\"",
+      "comment": "\"colluded tempters swarthy geek filet's galena's bullfight's pampered incorrigible decadent middies Galveston's dialed crickets Sloan's soapbox's espadrilles Gotham's financially topologically Erich's Stetson alcove's component topics muck stifles strongbox mizzen Ivy visages heaved ossification's spontaneity pacifism's Pabst's Carina's variable gunsmith kibitzer conclave's Pennsylvania mooting pike's geodesics germicides bevy's logotype's bartered perplexity's angler welterweight spumone's elbow's chutney rhododendron pull's squish's operetta's Gypsy mitten's concentrating laud's clowning storehouses usability fascist tendencies toiler mistreating Tupperware troupe fishnet's grooved connectors miasma's winterizes lacing autumn's thinker carbs Oedipal swat's skewer audible's sulfuric\"",
+      "producer": "\"driveling\"",
+      "ProductFeatureLabel": "\"Islamist's\"",
+      "propertyTextual1": "\"Millicent's\"",
+      "propertyTextual2": "\"rusted sarongs wiliest Borg's licences lank Hicks's exuberantly\"",
+      "propertyTextual3": "\"Ac Cobb's Kruger's fornicating\"",
+      "propertyNumeric1": "\"1309\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"976\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"set lagging Maisie's bacon's diabetics drearily\"",
+      "propertyTextual5": "\"Addison's burka's adjuster's spills newscaster's Olduvai aimlessness's peonies\"",
+      "propertyNumeric4": "\"1138\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"specification's\"",
+      "comment": "\"colluded tempters swarthy geek filet's galena's bullfight's pampered incorrigible decadent middies Galveston's dialed crickets Sloan's soapbox's espadrilles Gotham's financially topologically Erich's Stetson alcove's component topics muck stifles strongbox mizzen Ivy visages heaved ossification's spontaneity pacifism's Pabst's Carina's variable gunsmith kibitzer conclave's Pennsylvania mooting pike's geodesics germicides bevy's logotype's bartered perplexity's angler welterweight spumone's elbow's chutney rhododendron pull's squish's operetta's Gypsy mitten's concentrating laud's clowning storehouses usability fascist tendencies toiler mistreating Tupperware troupe fishnet's grooved connectors miasma's winterizes lacing autumn's thinker carbs Oedipal swat's skewer audible's sulfuric\"",
+      "producer": "\"driveling\"",
+      "ProductFeatureLabel": "\"deviated\"",
+      "propertyTextual1": "\"Millicent's\"",
+      "propertyTextual2": "\"rusted sarongs wiliest Borg's licences lank Hicks's exuberantly\"",
+      "propertyTextual3": "\"Ac Cobb's Kruger's fornicating\"",
+      "propertyNumeric1": "\"1309\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"976\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"set lagging Maisie's bacon's diabetics drearily\"",
+      "propertyTextual5": "\"Addison's burka's adjuster's spills newscaster's Olduvai aimlessness's peonies\"",
+      "propertyNumeric4": "\"1138\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"specification's\"",
+      "comment": "\"colluded tempters swarthy geek filet's galena's bullfight's pampered incorrigible decadent middies Galveston's dialed crickets Sloan's soapbox's espadrilles Gotham's financially topologically Erich's Stetson alcove's component topics muck stifles strongbox mizzen Ivy visages heaved ossification's spontaneity pacifism's Pabst's Carina's variable gunsmith kibitzer conclave's Pennsylvania mooting pike's geodesics germicides bevy's logotype's bartered perplexity's angler welterweight spumone's elbow's chutney rhododendron pull's squish's operetta's Gypsy mitten's concentrating laud's clowning storehouses usability fascist tendencies toiler mistreating Tupperware troupe fishnet's grooved connectors miasma's winterizes lacing autumn's thinker carbs Oedipal swat's skewer audible's sulfuric\"",
+      "producer": "\"driveling\"",
+      "ProductFeatureLabel": "\"nebulous\"",
+      "propertyTextual1": "\"Millicent's\"",
+      "propertyTextual2": "\"rusted sarongs wiliest Borg's licences lank Hicks's exuberantly\"",
+      "propertyTextual3": "\"Ac Cobb's Kruger's fornicating\"",
+      "propertyNumeric1": "\"1309\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"976\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"set lagging Maisie's bacon's diabetics drearily\"",
+      "propertyTextual5": "\"Addison's burka's adjuster's spills newscaster's Olduvai aimlessness's peonies\"",
+      "propertyNumeric4": "\"1138\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"specification's\"",
+      "comment": "\"colluded tempters swarthy geek filet's galena's bullfight's pampered incorrigible decadent middies Galveston's dialed crickets Sloan's soapbox's espadrilles Gotham's financially topologically Erich's Stetson alcove's component topics muck stifles strongbox mizzen Ivy visages heaved ossification's spontaneity pacifism's Pabst's Carina's variable gunsmith kibitzer conclave's Pennsylvania mooting pike's geodesics germicides bevy's logotype's bartered perplexity's angler welterweight spumone's elbow's chutney rhododendron pull's squish's operetta's Gypsy mitten's concentrating laud's clowning storehouses usability fascist tendencies toiler mistreating Tupperware troupe fishnet's grooved connectors miasma's winterizes lacing autumn's thinker carbs Oedipal swat's skewer audible's sulfuric\"",
+      "producer": "\"driveling\"",
+      "ProductFeatureLabel": "\"oar\"",
+      "propertyTextual1": "\"Millicent's\"",
+      "propertyTextual2": "\"rusted sarongs wiliest Borg's licences lank Hicks's exuberantly\"",
+      "propertyTextual3": "\"Ac Cobb's Kruger's fornicating\"",
+      "propertyNumeric1": "\"1309\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"976\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"set lagging Maisie's bacon's diabetics drearily\"",
+      "propertyTextual5": "\"Addison's burka's adjuster's spills newscaster's Olduvai aimlessness's peonies\"",
+      "propertyNumeric4": "\"1138\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"specification's\"",
+      "comment": "\"colluded tempters swarthy geek filet's galena's bullfight's pampered incorrigible decadent middies Galveston's dialed crickets Sloan's soapbox's espadrilles Gotham's financially topologically Erich's Stetson alcove's component topics muck stifles strongbox mizzen Ivy visages heaved ossification's spontaneity pacifism's Pabst's Carina's variable gunsmith kibitzer conclave's Pennsylvania mooting pike's geodesics germicides bevy's logotype's bartered perplexity's angler welterweight spumone's elbow's chutney rhododendron pull's squish's operetta's Gypsy mitten's concentrating laud's clowning storehouses usability fascist tendencies toiler mistreating Tupperware troupe fishnet's grooved connectors miasma's winterizes lacing autumn's thinker carbs Oedipal swat's skewer audible's sulfuric\"",
+      "producer": "\"driveling\"",
+      "ProductFeatureLabel": "\"outgrow\"",
+      "propertyTextual1": "\"Millicent's\"",
+      "propertyTextual2": "\"rusted sarongs wiliest Borg's licences lank Hicks's exuberantly\"",
+      "propertyTextual3": "\"Ac Cobb's Kruger's fornicating\"",
+      "propertyNumeric1": "\"1309\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"976\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"set lagging Maisie's bacon's diabetics drearily\"",
+      "propertyTextual5": "\"Addison's burka's adjuster's spills newscaster's Olduvai aimlessness's peonies\"",
+      "propertyNumeric4": "\"1138\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"specification's\"",
+      "comment": "\"colluded tempters swarthy geek filet's galena's bullfight's pampered incorrigible decadent middies Galveston's dialed crickets Sloan's soapbox's espadrilles Gotham's financially topologically Erich's Stetson alcove's component topics muck stifles strongbox mizzen Ivy visages heaved ossification's spontaneity pacifism's Pabst's Carina's variable gunsmith kibitzer conclave's Pennsylvania mooting pike's geodesics germicides bevy's logotype's bartered perplexity's angler welterweight spumone's elbow's chutney rhododendron pull's squish's operetta's Gypsy mitten's concentrating laud's clowning storehouses usability fascist tendencies toiler mistreating Tupperware troupe fishnet's grooved connectors miasma's winterizes lacing autumn's thinker carbs Oedipal swat's skewer audible's sulfuric\"",
+      "producer": "\"driveling\"",
+      "ProductFeatureLabel": "\"prescribe\"",
+      "propertyTextual1": "\"Millicent's\"",
+      "propertyTextual2": "\"rusted sarongs wiliest Borg's licences lank Hicks's exuberantly\"",
+      "propertyTextual3": "\"Ac Cobb's Kruger's fornicating\"",
+      "propertyNumeric1": "\"1309\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"976\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"set lagging Maisie's bacon's diabetics drearily\"",
+      "propertyTextual5": "\"Addison's burka's adjuster's spills newscaster's Olduvai aimlessness's peonies\"",
+      "propertyNumeric4": "\"1138\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"specification's\"",
+      "comment": "\"colluded tempters swarthy geek filet's galena's bullfight's pampered incorrigible decadent middies Galveston's dialed crickets Sloan's soapbox's espadrilles Gotham's financially topologically Erich's Stetson alcove's component topics muck stifles strongbox mizzen Ivy visages heaved ossification's spontaneity pacifism's Pabst's Carina's variable gunsmith kibitzer conclave's Pennsylvania mooting pike's geodesics germicides bevy's logotype's bartered perplexity's angler welterweight spumone's elbow's chutney rhododendron pull's squish's operetta's Gypsy mitten's concentrating laud's clowning storehouses usability fascist tendencies toiler mistreating Tupperware troupe fishnet's grooved connectors miasma's winterizes lacing autumn's thinker carbs Oedipal swat's skewer audible's sulfuric\"",
+      "producer": "\"driveling\"",
+      "ProductFeatureLabel": "\"psychopath\"",
+      "propertyTextual1": "\"Millicent's\"",
+      "propertyTextual2": "\"rusted sarongs wiliest Borg's licences lank Hicks's exuberantly\"",
+      "propertyTextual3": "\"Ac Cobb's Kruger's fornicating\"",
+      "propertyNumeric1": "\"1309\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"976\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"set lagging Maisie's bacon's diabetics drearily\"",
+      "propertyTextual5": "\"Addison's burka's adjuster's spills newscaster's Olduvai aimlessness's peonies\"",
+      "propertyNumeric4": "\"1138\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"specification's\"",
+      "comment": "\"colluded tempters swarthy geek filet's galena's bullfight's pampered incorrigible decadent middies Galveston's dialed crickets Sloan's soapbox's espadrilles Gotham's financially topologically Erich's Stetson alcove's component topics muck stifles strongbox mizzen Ivy visages heaved ossification's spontaneity pacifism's Pabst's Carina's variable gunsmith kibitzer conclave's Pennsylvania mooting pike's geodesics germicides bevy's logotype's bartered perplexity's angler welterweight spumone's elbow's chutney rhododendron pull's squish's operetta's Gypsy mitten's concentrating laud's clowning storehouses usability fascist tendencies toiler mistreating Tupperware troupe fishnet's grooved connectors miasma's winterizes lacing autumn's thinker carbs Oedipal swat's skewer audible's sulfuric\"",
+      "producer": "\"driveling\"",
+      "ProductFeatureLabel": "\"restores\"",
+      "propertyTextual1": "\"Millicent's\"",
+      "propertyTextual2": "\"rusted sarongs wiliest Borg's licences lank Hicks's exuberantly\"",
+      "propertyTextual3": "\"Ac Cobb's Kruger's fornicating\"",
+      "propertyNumeric1": "\"1309\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"976\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"set lagging Maisie's bacon's diabetics drearily\"",
+      "propertyTextual5": "\"Addison's burka's adjuster's spills newscaster's Olduvai aimlessness's peonies\"",
+      "propertyNumeric4": "\"1138\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"specification's\"",
+      "comment": "\"colluded tempters swarthy geek filet's galena's bullfight's pampered incorrigible decadent middies Galveston's dialed crickets Sloan's soapbox's espadrilles Gotham's financially topologically Erich's Stetson alcove's component topics muck stifles strongbox mizzen Ivy visages heaved ossification's spontaneity pacifism's Pabst's Carina's variable gunsmith kibitzer conclave's Pennsylvania mooting pike's geodesics germicides bevy's logotype's bartered perplexity's angler welterweight spumone's elbow's chutney rhododendron pull's squish's operetta's Gypsy mitten's concentrating laud's clowning storehouses usability fascist tendencies toiler mistreating Tupperware troupe fishnet's grooved connectors miasma's winterizes lacing autumn's thinker carbs Oedipal swat's skewer audible's sulfuric\"",
+      "producer": "\"driveling\"",
+      "ProductFeatureLabel": "\"voided\"",
+      "propertyTextual1": "\"Millicent's\"",
+      "propertyTextual2": "\"rusted sarongs wiliest Borg's licences lank Hicks's exuberantly\"",
+      "propertyTextual3": "\"Ac Cobb's Kruger's fornicating\"",
+      "propertyNumeric1": "\"1309\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"976\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"set lagging Maisie's bacon's diabetics drearily\"",
+      "propertyTextual5": "\"Addison's burka's adjuster's spills newscaster's Olduvai aimlessness's peonies\"",
+      "propertyNumeric4": "\"1138\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    }
+  ],
+  "solutions": 9,
+  "relevant_sources": {
+    "?localProduct <http://www.w3.org/2002/07/owl#sameAs> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Product95319>": [
+      "urn:dataset:ratingsite9"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productFeature> ?localProductFeature1": [
+      "urn:dataset:ratingsite9"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/producer> ?p": [
+      "urn:dataset:ratingsite9"
+    ],
+    "?localProduct <http://www.w3.org/2000/01/rdf-schema#comment> ?comment": [
+      "urn:dataset:ratingsite9"
+    ],
+    "?localProduct <http://www.w3.org/2000/01/rdf-schema#label> ?label": [
+      "urn:dataset:ratingsite9"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyNumeric1> ?propertyNumeric1": [
+      "urn:dataset:ratingsite9"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyNumeric2> ?propertyNumeric2": [
+      "urn:dataset:ratingsite9"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyTextual1> ?propertyTextual1": [
+      "urn:dataset:ratingsite9"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyTextual2> ?propertyTextual2": [
+      "urn:dataset:ratingsite9"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyTextual3> ?propertyTextual3": [
+      "urn:dataset:ratingsite9"
+    ],
+    "?localProductFeature1 <http://www.w3.org/2000/01/rdf-schema#label> ?ProductFeatureLabel": [
+      "urn:dataset:ratingsite9"
+    ],
+    "?localProductFeature1 <http://www.w3.org/2002/07/owl#sameAs> ?ProductFeature1": [
+      "urn:dataset:ratingsite9"
+    ],
+    "?p <http://www.w3.org/2000/01/rdf-schema#label> ?producer": [
+      "urn:dataset:ratingsite9"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyTextual4> ?propertyTextual4": [
+      "urn:dataset:ratingsite9"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyTextual5> ?propertyTextual5": [
+      "urn:dataset:ratingsite9"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyNumeric4> ?propertyNumeric4": [
+      "urn:dataset:ratingsite9"
+    ]
+  }
+}

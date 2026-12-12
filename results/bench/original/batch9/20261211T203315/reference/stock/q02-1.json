@@ -1,0 +1,9 @@
+{
+  "error": "timeout after 120 s",
+  "timedOutExecution": "warmup",
+  "beforeEach": {
+    "command": "/users/brtamuge/fedshop/local/original/batch9/client/restart_endpoints.sh /users/brtamuge/fedshop/local/original/batch9/client/inputs/endpoints.json /users/brtamuge/.ssh/fedshop_node",
+    "exit": 0,
+    "time": 29165.419679
+  }
+}

@@ -1,0 +1,315 @@
+{
+  "query": "q02-9",
+  "source": "queries/q02-9.sparql",
+  "constants": {},
+  "endpoints": {
+    "ratingsite0": "urn:dataset:ratingsite0",
+    "ratingsite1": "urn:dataset:ratingsite1",
+    "ratingsite2": "urn:dataset:ratingsite2",
+    "ratingsite3": "urn:dataset:ratingsite3",
+    "ratingsite4": "urn:dataset:ratingsite4",
+    "ratingsite5": "urn:dataset:ratingsite5",
+    "ratingsite6": "urn:dataset:ratingsite6",
+    "ratingsite7": "urn:dataset:ratingsite7",
+    "ratingsite8": "urn:dataset:ratingsite8",
+    "ratingsite9": "urn:dataset:ratingsite9",
+    "vendor0": "urn:dataset:vendor0",
+    "vendor1": "urn:dataset:vendor1",
+    "vendor2": "urn:dataset:vendor2",
+    "vendor3": "urn:dataset:vendor3",
+    "vendor4": "urn:dataset:vendor4",
+    "vendor5": "urn:dataset:vendor5",
+    "vendor6": "urn:dataset:vendor6",
+    "vendor7": "urn:dataset:vendor7",
+    "vendor8": "urn:dataset:vendor8",
+    "vendor9": "urn:dataset:vendor9"
+  },
+  "answers": [
+    {
+      "label": "\"lens's\"",
+      "comment": "\"jabot verdure's butterfly's representational appellate Bizet Johns Loyang's rebuilding aggrandize Eurodollar squall wingers scabby Tuamotu's blowtorch's vectored recovery endorsement energy's Husserl's\"",
+      "producer": "\"rends\"",
+      "ProductFeatureLabel": "\"Excalibur's\"",
+      "propertyTextual1": "\"needing\"",
+      "propertyTextual2": "\"notches predestined debarment's exhibition blasphemous queened\"",
+      "propertyTextual3": "\"Bradshaw\"",
+      "propertyNumeric1": "\"711\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"1408\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"benevolent quack's\"",
+      "propertyNumeric4": "\"474\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"lens's\"",
+      "comment": "\"jabot verdure's butterfly's representational appellate Bizet Johns Loyang's rebuilding aggrandize Eurodollar squall wingers scabby Tuamotu's blowtorch's vectored recovery endorsement energy's Husserl's\"",
+      "producer": "\"rends\"",
+      "ProductFeatureLabel": "\"Hopi\"",
+      "propertyTextual1": "\"needing\"",
+      "propertyTextual2": "\"notches predestined debarment's exhibition blasphemous queened\"",
+      "propertyTextual3": "\"Bradshaw\"",
+      "propertyNumeric1": "\"711\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"1408\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"benevolent quack's\"",
+      "propertyNumeric4": "\"474\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"lens's\"",
+      "comment": "\"jabot verdure's butterfly's representational appellate Bizet Johns Loyang's rebuilding aggrandize Eurodollar squall wingers scabby Tuamotu's blowtorch's vectored recovery endorsement energy's Husserl's\"",
+      "producer": "\"rends\"",
+      "ProductFeatureLabel": "\"Virgil\"",
+      "propertyTextual1": "\"needing\"",
+      "propertyTextual2": "\"notches predestined debarment's exhibition blasphemous queened\"",
+      "propertyTextual3": "\"Bradshaw\"",
+      "propertyNumeric1": "\"711\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"1408\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"benevolent quack's\"",
+      "propertyNumeric4": "\"474\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"lens's\"",
+      "comment": "\"jabot verdure's butterfly's representational appellate Bizet Johns Loyang's rebuilding aggrandize Eurodollar squall wingers scabby Tuamotu's blowtorch's vectored recovery endorsement energy's Husserl's\"",
+      "producer": "\"rends\"",
+      "ProductFeatureLabel": "\"Xenophon\"",
+      "propertyTextual1": "\"needing\"",
+      "propertyTextual2": "\"notches predestined debarment's exhibition blasphemous queened\"",
+      "propertyTextual3": "\"Bradshaw\"",
+      "propertyNumeric1": "\"711\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"1408\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"benevolent quack's\"",
+      "propertyNumeric4": "\"474\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"lens's\"",
+      "comment": "\"jabot verdure's butterfly's representational appellate Bizet Johns Loyang's rebuilding aggrandize Eurodollar squall wingers scabby Tuamotu's blowtorch's vectored recovery endorsement energy's Husserl's\"",
+      "producer": "\"rends\"",
+      "ProductFeatureLabel": "\"acknowledgment's\"",
+      "propertyTextual1": "\"needing\"",
+      "propertyTextual2": "\"notches predestined debarment's exhibition blasphemous queened\"",
+      "propertyTextual3": "\"Bradshaw\"",
+      "propertyNumeric1": "\"711\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"1408\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"benevolent quack's\"",
+      "propertyNumeric4": "\"474\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"lens's\"",
+      "comment": "\"jabot verdure's butterfly's representational appellate Bizet Johns Loyang's rebuilding aggrandize Eurodollar squall wingers scabby Tuamotu's blowtorch's vectored recovery endorsement energy's Husserl's\"",
+      "producer": "\"rends\"",
+      "ProductFeatureLabel": "\"capsizing\"",
+      "propertyTextual1": "\"needing\"",
+      "propertyTextual2": "\"notches predestined debarment's exhibition blasphemous queened\"",
+      "propertyTextual3": "\"Bradshaw\"",
+      "propertyNumeric1": "\"711\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"1408\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"benevolent quack's\"",
+      "propertyNumeric4": "\"474\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"lens's\"",
+      "comment": "\"jabot verdure's butterfly's representational appellate Bizet Johns Loyang's rebuilding aggrandize Eurodollar squall wingers scabby Tuamotu's blowtorch's vectored recovery endorsement energy's Husserl's\"",
+      "producer": "\"rends\"",
+      "ProductFeatureLabel": "\"latecomer's\"",
+      "propertyTextual1": "\"needing\"",
+      "propertyTextual2": "\"notches predestined debarment's exhibition blasphemous queened\"",
+      "propertyTextual3": "\"Bradshaw\"",
+      "propertyNumeric1": "\"711\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"1408\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"benevolent quack's\"",
+      "propertyNumeric4": "\"474\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"lens's\"",
+      "comment": "\"jabot verdure's butterfly's representational appellate Bizet Johns Loyang's rebuilding aggrandize Eurodollar squall wingers scabby Tuamotu's blowtorch's vectored recovery endorsement energy's Husserl's\"",
+      "producer": "\"rends\"",
+      "ProductFeatureLabel": "\"militaries\"",
+      "propertyTextual1": "\"needing\"",
+      "propertyTextual2": "\"notches predestined debarment's exhibition blasphemous queened\"",
+      "propertyTextual3": "\"Bradshaw\"",
+      "propertyNumeric1": "\"711\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"1408\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"benevolent quack's\"",
+      "propertyNumeric4": "\"474\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"lens's\"",
+      "comment": "\"jabot verdure's butterfly's representational appellate Bizet Johns Loyang's rebuilding aggrandize Eurodollar squall wingers scabby Tuamotu's blowtorch's vectored recovery endorsement energy's Husserl's\"",
+      "producer": "\"rends\"",
+      "ProductFeatureLabel": "\"nonbreakable\"",
+      "propertyTextual1": "\"needing\"",
+      "propertyTextual2": "\"notches predestined debarment's exhibition blasphemous queened\"",
+      "propertyTextual3": "\"Bradshaw\"",
+      "propertyNumeric1": "\"711\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"1408\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"benevolent quack's\"",
+      "propertyNumeric4": "\"474\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    }
+  ],
+  "has_limit": false,
+  "answers_without_limit": [
+    {
+      "label": "\"lens's\"",
+      "comment": "\"jabot verdure's butterfly's representational appellate Bizet Johns Loyang's rebuilding aggrandize Eurodollar squall wingers scabby Tuamotu's blowtorch's vectored recovery endorsement energy's Husserl's\"",
+      "producer": "\"rends\"",
+      "ProductFeatureLabel": "\"Excalibur's\"",
+      "propertyTextual1": "\"needing\"",
+      "propertyTextual2": "\"notches predestined debarment's exhibition blasphemous queened\"",
+      "propertyTextual3": "\"Bradshaw\"",
+      "propertyNumeric1": "\"711\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"1408\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"benevolent quack's\"",
+      "propertyNumeric4": "\"474\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"lens's\"",
+      "comment": "\"jabot verdure's butterfly's representational appellate Bizet Johns Loyang's rebuilding aggrandize Eurodollar squall wingers scabby Tuamotu's blowtorch's vectored recovery endorsement energy's Husserl's\"",
+      "producer": "\"rends\"",
+      "ProductFeatureLabel": "\"Hopi\"",
+      "propertyTextual1": "\"needing\"",
+      "propertyTextual2": "\"notches predestined debarment's exhibition blasphemous queened\"",
+      "propertyTextual3": "\"Bradshaw\"",
+      "propertyNumeric1": "\"711\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"1408\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"benevolent quack's\"",
+      "propertyNumeric4": "\"474\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"lens's\"",
+      "comment": "\"jabot verdure's butterfly's representational appellate Bizet Johns Loyang's rebuilding aggrandize Eurodollar squall wingers scabby Tuamotu's blowtorch's vectored recovery endorsement energy's Husserl's\"",
+      "producer": "\"rends\"",
+      "ProductFeatureLabel": "\"Virgil\"",
+      "propertyTextual1": "\"needing\"",
+      "propertyTextual2": "\"notches predestined debarment's exhibition blasphemous queened\"",
+      "propertyTextual3": "\"Bradshaw\"",
+      "propertyNumeric1": "\"711\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"1408\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"benevolent quack's\"",
+      "propertyNumeric4": "\"474\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"lens's\"",
+      "comment": "\"jabot verdure's butterfly's representational appellate Bizet Johns Loyang's rebuilding aggrandize Eurodollar squall wingers scabby Tuamotu's blowtorch's vectored recovery endorsement energy's Husserl's\"",
+      "producer": "\"rends\"",
+      "ProductFeatureLabel": "\"Xenophon\"",
+      "propertyTextual1": "\"needing\"",
+      "propertyTextual2": "\"notches predestined debarment's exhibition blasphemous queened\"",
+      "propertyTextual3": "\"Bradshaw\"",
+      "propertyNumeric1": "\"711\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"1408\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"benevolent quack's\"",
+      "propertyNumeric4": "\"474\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"lens's\"",
+      "comment": "\"jabot verdure's butterfly's representational appellate Bizet Johns Loyang's rebuilding aggrandize Eurodollar squall wingers scabby Tuamotu's blowtorch's vectored recovery endorsement energy's Husserl's\"",
+      "producer": "\"rends\"",
+      "ProductFeatureLabel": "\"acknowledgment's\"",
+      "propertyTextual1": "\"needing\"",
+      "propertyTextual2": "\"notches predestined debarment's exhibition blasphemous queened\"",
+      "propertyTextual3": "\"Bradshaw\"",
+      "propertyNumeric1": "\"711\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"1408\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"benevolent quack's\"",
+      "propertyNumeric4": "\"474\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"lens's\"",
+      "comment": "\"jabot verdure's butterfly's representational appellate Bizet Johns Loyang's rebuilding aggrandize Eurodollar squall wingers scabby Tuamotu's blowtorch's vectored recovery endorsement energy's Husserl's\"",
+      "producer": "\"rends\"",
+      "ProductFeatureLabel": "\"capsizing\"",
+      "propertyTextual1": "\"needing\"",
+      "propertyTextual2": "\"notches predestined debarment's exhibition blasphemous queened\"",
+      "propertyTextual3": "\"Bradshaw\"",
+      "propertyNumeric1": "\"711\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"1408\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"benevolent quack's\"",
+      "propertyNumeric4": "\"474\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"lens's\"",
+      "comment": "\"jabot verdure's butterfly's representational appellate Bizet Johns Loyang's rebuilding aggrandize Eurodollar squall wingers scabby Tuamotu's blowtorch's vectored recovery endorsement energy's Husserl's\"",
+      "producer": "\"rends\"",
+      "ProductFeatureLabel": "\"latecomer's\"",
+      "propertyTextual1": "\"needing\"",
+      "propertyTextual2": "\"notches predestined debarment's exhibition blasphemous queened\"",
+      "propertyTextual3": "\"Bradshaw\"",
+      "propertyNumeric1": "\"711\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"1408\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"benevolent quack's\"",
+      "propertyNumeric4": "\"474\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"lens's\"",
+      "comment": "\"jabot verdure's butterfly's representational appellate Bizet Johns Loyang's rebuilding aggrandize Eurodollar squall wingers scabby Tuamotu's blowtorch's vectored recovery endorsement energy's Husserl's\"",
+      "producer": "\"rends\"",
+      "ProductFeatureLabel": "\"militaries\"",
+      "propertyTextual1": "\"needing\"",
+      "propertyTextual2": "\"notches predestined debarment's exhibition blasphemous queened\"",
+      "propertyTextual3": "\"Bradshaw\"",
+      "propertyNumeric1": "\"711\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"1408\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"benevolent quack's\"",
+      "propertyNumeric4": "\"474\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"lens's\"",
+      "comment": "\"jabot verdure's butterfly's representational appellate Bizet Johns Loyang's rebuilding aggrandize Eurodollar squall wingers scabby Tuamotu's blowtorch's vectored recovery endorsement energy's Husserl's\"",
+      "producer": "\"rends\"",
+      "ProductFeatureLabel": "\"nonbreakable\"",
+      "propertyTextual1": "\"needing\"",
+      "propertyTextual2": "\"notches predestined debarment's exhibition blasphemous queened\"",
+      "propertyTextual3": "\"Bradshaw\"",
+      "propertyNumeric1": "\"711\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"1408\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"benevolent quack's\"",
+      "propertyNumeric4": "\"474\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    }
+  ],
+  "solutions": 9,
+  "relevant_sources": {
+    "?localProduct <http://www.w3.org/2002/07/owl#sameAs> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Product150726>": [
+      "urn:dataset:ratingsite4"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productFeature> ?localProductFeature1": [
+      "urn:dataset:ratingsite4"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/producer> ?p": [
+      "urn:dataset:ratingsite4"
+    ],
+    "?localProduct <http://www.w3.org/2000/01/rdf-schema#comment> ?comment": [
+      "urn:dataset:ratingsite4"
+    ],
+    "?localProduct <http://www.w3.org/2000/01/rdf-schema#label> ?label": [
+      "urn:dataset:ratingsite4"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyNumeric1> ?propertyNumeric1": [
+      "urn:dataset:ratingsite4"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyNumeric2> ?propertyNumeric2": [
+      "urn:dataset:ratingsite4"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyTextual1> ?propertyTextual1": [
+      "urn:dataset:ratingsite4"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyTextual2> ?propertyTextual2": [
+      "urn:dataset:ratingsite4"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyTextual3> ?propertyTextual3": [
+      "urn:dataset:ratingsite4"
+    ],
+    "?localProductFeature1 <http://www.w3.org/2000/01/rdf-schema#label> ?ProductFeatureLabel": [
+      "urn:dataset:ratingsite4"
+    ],
+    "?localProductFeature1 <http://www.w3.org/2002/07/owl#sameAs> ?ProductFeature1": [
+      "urn:dataset:ratingsite4"
+    ],
+    "?p <http://www.w3.org/2000/01/rdf-schema#label> ?producer": [
+      "urn:dataset:ratingsite4"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyTextual4> ?propertyTextual4": [],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyTextual5> ?propertyTextual5": [
+      "urn:dataset:ratingsite4"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyNumeric4> ?propertyNumeric4": [
+      "urn:dataset:ratingsite4"
+    ]
+  }
+}

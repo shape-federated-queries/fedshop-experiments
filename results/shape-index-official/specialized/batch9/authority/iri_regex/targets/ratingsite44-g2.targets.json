@@ -1,0 +1,9 @@
+{
+  "family": "authority",
+  "targets": [
+    {
+      "label": "http://example.org/shapes/ratingsite44-g2/Authority_www.ratingsite44.fr",
+      "selector": "SELECT ?s WHERE { { SELECT DISTINCT ?s WHERE { ?s ?p ?o FILTER(isIRI(?s)) } } FILTER(REPLACE(STR(?s), \"^([^:/?#]+:(//[^/?#]*)?).*$\", \"$1\") = \"http://www.ratingsite44.fr\") }"
+    }
+  ]
+}

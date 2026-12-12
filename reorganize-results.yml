@@ -1,0 +1,24 @@
+# Fetch what the repo versions from a DONE reorganization of a batch: its check (the invariants and the groups)
+# and its manifest (quads and SHA-256 of every source of the three versions), into batches/. The data stays on the
+# node. Run with `make reorganize-results [BATCH=k]`.
+- name: Fetch the check and the manifest of a batch
+  hosts: prep
+  gather_facts: true
+  tasks:
+    - name: Check the reorganization is done
+      ansible.builtin.stat:
+        path: "{{ fedshop_dir }}/status/reorganize/DONE"
+      register: done
+
+    - name: Stop unless it is
+      ansible.builtin.assert:
+        that: done.stat.exists
+        fail_msg: "the reorganization is not DONE: make progress STEP=reorganize"
+        quiet: true
+
+    - name: Fetch the files
+      ansible.builtin.fetch:
+        src: "{{ fedshop_dir }}/batches/{{ item }}"
+        dest: "{{ playbook_dir }}/batches/"
+        flat: true
+      loop: ["check-batch{{ fedshop_batch }}.json", "manifest-batch{{ fedshop_batch }}.tsv"]

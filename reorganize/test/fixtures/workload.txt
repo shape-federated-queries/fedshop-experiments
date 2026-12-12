@@ -1,0 +1,36 @@
+==> /fedshop/generation/q01/instance_0/injected.sparql <==
+PREFIX bsbm: <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT ?label ?feature WHERE {
+    ?localProduct owl:sameAs bsbm:Product5 .
+    ?localProduct rdfs:label ?label .
+    OPTIONAL {
+        ?localProduct bsbm:productFeature ?localFeature .
+        ?localFeature owl:sameAs bsbm:ProductFeature8 .
+        ?localFeature rdfs:label ?feature .
+    }
+}
+
+==> /fedshop/generation/q02/instance_3/injected.sparql <==
+PREFIX bsbm: <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+SELECT DISTINCT * WHERE {
+    <http://www.vendor0.fr/Offer2> bsbm:product ?productURI .
+    ?productURI owl:sameAs ?ProductXYZ .
+}
+==> /fedshop/generation/q03/instance_1/injected.sparql <==
+PREFIX bsbm: <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+SELECT ?localProducer ?offer WHERE {
+    ?localProducer owl:sameAs bsbm:Producer3 .
+    ?product bsbm:producer ?localProducer .
+    ?offer bsbm:product ?product .
+}
+ORDER BY ?localProducer ?offer
+==> /fedshop/generation/q04/instance_0/injected.sparql <==
+PREFIX bsbm: <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/>
+SELECT ?price WHERE {
+    <http://www.ratingsite0.fr/Review9> bsbm:reviewFor ?p .
+    <http://www.vendor0.fr/Offer1> bsbm:price ?price .
+}

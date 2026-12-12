@@ -1,0 +1,8 @@
+inventory.yml
+.venv/
+node_modules/
+coverage/
+*.log
+work/
+results/experiments/
+__pycache__/

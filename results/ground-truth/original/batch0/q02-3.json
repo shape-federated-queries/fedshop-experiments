@@ -1,0 +1,315 @@
+{
+  "query": "q02-3",
+  "source": "queries/q02-3.sparql",
+  "constants": {},
+  "endpoints": {
+    "ratingsite0": "urn:dataset:ratingsite0",
+    "ratingsite1": "urn:dataset:ratingsite1",
+    "ratingsite2": "urn:dataset:ratingsite2",
+    "ratingsite3": "urn:dataset:ratingsite3",
+    "ratingsite4": "urn:dataset:ratingsite4",
+    "ratingsite5": "urn:dataset:ratingsite5",
+    "ratingsite6": "urn:dataset:ratingsite6",
+    "ratingsite7": "urn:dataset:ratingsite7",
+    "ratingsite8": "urn:dataset:ratingsite8",
+    "ratingsite9": "urn:dataset:ratingsite9",
+    "vendor0": "urn:dataset:vendor0",
+    "vendor1": "urn:dataset:vendor1",
+    "vendor2": "urn:dataset:vendor2",
+    "vendor3": "urn:dataset:vendor3",
+    "vendor4": "urn:dataset:vendor4",
+    "vendor5": "urn:dataset:vendor5",
+    "vendor6": "urn:dataset:vendor6",
+    "vendor7": "urn:dataset:vendor7",
+    "vendor8": "urn:dataset:vendor8",
+    "vendor9": "urn:dataset:vendor9"
+  },
+  "answers": [
+    {
+      "label": "\"commercial\"",
+      "comment": "\"lugging fork intake daydreams intergalactic Aral slothfulness's fondant's puffballs Bellamy Valenzuela magma's bellying Lupe fortitude's Bonita's mete's congenitally codeine voles circumflex's Caroline's glob's plowed Duracell's mesas sax liquidizes attend coupes cobweb drubs gristle stockroom fishtailed Frye\"",
+      "producer": "\"turpitude's\"",
+      "ProductFeatureLabel": "\"Galvani's\"",
+      "propertyTextual1": "\"cognition's Perez Karachi's inconvenience thundered\"",
+      "propertyTextual2": "\"gnus regurgitation's simpers Venusian magnifiers corseting castles Ca's\"",
+      "propertyTextual3": "\"Frederic\"",
+      "propertyNumeric1": "\"1468\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"574\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"spoiled Yorkie Kieth fecundity roominess apprised Eliseo's\"",
+      "propertyTextual5": "\"postmaster's choppered manipulating output's hooray's reproduction's rattletrap rue's\""
+    },
+    {
+      "label": "\"commercial\"",
+      "comment": "\"lugging fork intake daydreams intergalactic Aral slothfulness's fondant's puffballs Bellamy Valenzuela magma's bellying Lupe fortitude's Bonita's mete's congenitally codeine voles circumflex's Caroline's glob's plowed Duracell's mesas sax liquidizes attend coupes cobweb drubs gristle stockroom fishtailed Frye\"",
+      "producer": "\"turpitude's\"",
+      "ProductFeatureLabel": "\"Waldemar\"",
+      "propertyTextual1": "\"cognition's Perez Karachi's inconvenience thundered\"",
+      "propertyTextual2": "\"gnus regurgitation's simpers Venusian magnifiers corseting castles Ca's\"",
+      "propertyTextual3": "\"Frederic\"",
+      "propertyNumeric1": "\"1468\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"574\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"spoiled Yorkie Kieth fecundity roominess apprised Eliseo's\"",
+      "propertyTextual5": "\"postmaster's choppered manipulating output's hooray's reproduction's rattletrap rue's\""
+    },
+    {
+      "label": "\"commercial\"",
+      "comment": "\"lugging fork intake daydreams intergalactic Aral slothfulness's fondant's puffballs Bellamy Valenzuela magma's bellying Lupe fortitude's Bonita's mete's congenitally codeine voles circumflex's Caroline's glob's plowed Duracell's mesas sax liquidizes attend coupes cobweb drubs gristle stockroom fishtailed Frye\"",
+      "producer": "\"turpitude's\"",
+      "ProductFeatureLabel": "\"appetite\"",
+      "propertyTextual1": "\"cognition's Perez Karachi's inconvenience thundered\"",
+      "propertyTextual2": "\"gnus regurgitation's simpers Venusian magnifiers corseting castles Ca's\"",
+      "propertyTextual3": "\"Frederic\"",
+      "propertyNumeric1": "\"1468\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"574\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"spoiled Yorkie Kieth fecundity roominess apprised Eliseo's\"",
+      "propertyTextual5": "\"postmaster's choppered manipulating output's hooray's reproduction's rattletrap rue's\""
+    },
+    {
+      "label": "\"commercial\"",
+      "comment": "\"lugging fork intake daydreams intergalactic Aral slothfulness's fondant's puffballs Bellamy Valenzuela magma's bellying Lupe fortitude's Bonita's mete's congenitally codeine voles circumflex's Caroline's glob's plowed Duracell's mesas sax liquidizes attend coupes cobweb drubs gristle stockroom fishtailed Frye\"",
+      "producer": "\"turpitude's\"",
+      "ProductFeatureLabel": "\"billionth's\"",
+      "propertyTextual1": "\"cognition's Perez Karachi's inconvenience thundered\"",
+      "propertyTextual2": "\"gnus regurgitation's simpers Venusian magnifiers corseting castles Ca's\"",
+      "propertyTextual3": "\"Frederic\"",
+      "propertyNumeric1": "\"1468\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"574\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"spoiled Yorkie Kieth fecundity roominess apprised Eliseo's\"",
+      "propertyTextual5": "\"postmaster's choppered manipulating output's hooray's reproduction's rattletrap rue's\""
+    },
+    {
+      "label": "\"commercial\"",
+      "comment": "\"lugging fork intake daydreams intergalactic Aral slothfulness's fondant's puffballs Bellamy Valenzuela magma's bellying Lupe fortitude's Bonita's mete's congenitally codeine voles circumflex's Caroline's glob's plowed Duracell's mesas sax liquidizes attend coupes cobweb drubs gristle stockroom fishtailed Frye\"",
+      "producer": "\"turpitude's\"",
+      "ProductFeatureLabel": "\"evangelized\"",
+      "propertyTextual1": "\"cognition's Perez Karachi's inconvenience thundered\"",
+      "propertyTextual2": "\"gnus regurgitation's simpers Venusian magnifiers corseting castles Ca's\"",
+      "propertyTextual3": "\"Frederic\"",
+      "propertyNumeric1": "\"1468\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"574\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"spoiled Yorkie Kieth fecundity roominess apprised Eliseo's\"",
+      "propertyTextual5": "\"postmaster's choppered manipulating output's hooray's reproduction's rattletrap rue's\""
+    },
+    {
+      "label": "\"commercial\"",
+      "comment": "\"lugging fork intake daydreams intergalactic Aral slothfulness's fondant's puffballs Bellamy Valenzuela magma's bellying Lupe fortitude's Bonita's mete's congenitally codeine voles circumflex's Caroline's glob's plowed Duracell's mesas sax liquidizes attend coupes cobweb drubs gristle stockroom fishtailed Frye\"",
+      "producer": "\"turpitude's\"",
+      "ProductFeatureLabel": "\"hatchet\"",
+      "propertyTextual1": "\"cognition's Perez Karachi's inconvenience thundered\"",
+      "propertyTextual2": "\"gnus regurgitation's simpers Venusian magnifiers corseting castles Ca's\"",
+      "propertyTextual3": "\"Frederic\"",
+      "propertyNumeric1": "\"1468\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"574\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"spoiled Yorkie Kieth fecundity roominess apprised Eliseo's\"",
+      "propertyTextual5": "\"postmaster's choppered manipulating output's hooray's reproduction's rattletrap rue's\""
+    },
+    {
+      "label": "\"commercial\"",
+      "comment": "\"lugging fork intake daydreams intergalactic Aral slothfulness's fondant's puffballs Bellamy Valenzuela magma's bellying Lupe fortitude's Bonita's mete's congenitally codeine voles circumflex's Caroline's glob's plowed Duracell's mesas sax liquidizes attend coupes cobweb drubs gristle stockroom fishtailed Frye\"",
+      "producer": "\"turpitude's\"",
+      "ProductFeatureLabel": "\"nick\"",
+      "propertyTextual1": "\"cognition's Perez Karachi's inconvenience thundered\"",
+      "propertyTextual2": "\"gnus regurgitation's simpers Venusian magnifiers corseting castles Ca's\"",
+      "propertyTextual3": "\"Frederic\"",
+      "propertyNumeric1": "\"1468\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"574\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"spoiled Yorkie Kieth fecundity roominess apprised Eliseo's\"",
+      "propertyTextual5": "\"postmaster's choppered manipulating output's hooray's reproduction's rattletrap rue's\""
+    },
+    {
+      "label": "\"commercial\"",
+      "comment": "\"lugging fork intake daydreams intergalactic Aral slothfulness's fondant's puffballs Bellamy Valenzuela magma's bellying Lupe fortitude's Bonita's mete's congenitally codeine voles circumflex's Caroline's glob's plowed Duracell's mesas sax liquidizes attend coupes cobweb drubs gristle stockroom fishtailed Frye\"",
+      "producer": "\"turpitude's\"",
+      "ProductFeatureLabel": "\"parade\"",
+      "propertyTextual1": "\"cognition's Perez Karachi's inconvenience thundered\"",
+      "propertyTextual2": "\"gnus regurgitation's simpers Venusian magnifiers corseting castles Ca's\"",
+      "propertyTextual3": "\"Frederic\"",
+      "propertyNumeric1": "\"1468\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"574\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"spoiled Yorkie Kieth fecundity roominess apprised Eliseo's\"",
+      "propertyTextual5": "\"postmaster's choppered manipulating output's hooray's reproduction's rattletrap rue's\""
+    },
+    {
+      "label": "\"commercial\"",
+      "comment": "\"lugging fork intake daydreams intergalactic Aral slothfulness's fondant's puffballs Bellamy Valenzuela magma's bellying Lupe fortitude's Bonita's mete's congenitally codeine voles circumflex's Caroline's glob's plowed Duracell's mesas sax liquidizes attend coupes cobweb drubs gristle stockroom fishtailed Frye\"",
+      "producer": "\"turpitude's\"",
+      "ProductFeatureLabel": "\"rawer\"",
+      "propertyTextual1": "\"cognition's Perez Karachi's inconvenience thundered\"",
+      "propertyTextual2": "\"gnus regurgitation's simpers Venusian magnifiers corseting castles Ca's\"",
+      "propertyTextual3": "\"Frederic\"",
+      "propertyNumeric1": "\"1468\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"574\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"spoiled Yorkie Kieth fecundity roominess apprised Eliseo's\"",
+      "propertyTextual5": "\"postmaster's choppered manipulating output's hooray's reproduction's rattletrap rue's\""
+    }
+  ],
+  "has_limit": false,
+  "answers_without_limit": [
+    {
+      "label": "\"commercial\"",
+      "comment": "\"lugging fork intake daydreams intergalactic Aral slothfulness's fondant's puffballs Bellamy Valenzuela magma's bellying Lupe fortitude's Bonita's mete's congenitally codeine voles circumflex's Caroline's glob's plowed Duracell's mesas sax liquidizes attend coupes cobweb drubs gristle stockroom fishtailed Frye\"",
+      "producer": "\"turpitude's\"",
+      "ProductFeatureLabel": "\"Galvani's\"",
+      "propertyTextual1": "\"cognition's Perez Karachi's inconvenience thundered\"",
+      "propertyTextual2": "\"gnus regurgitation's simpers Venusian magnifiers corseting castles Ca's\"",
+      "propertyTextual3": "\"Frederic\"",
+      "propertyNumeric1": "\"1468\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"574\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"spoiled Yorkie Kieth fecundity roominess apprised Eliseo's\"",
+      "propertyTextual5": "\"postmaster's choppered manipulating output's hooray's reproduction's rattletrap rue's\""
+    },
+    {
+      "label": "\"commercial\"",
+      "comment": "\"lugging fork intake daydreams intergalactic Aral slothfulness's fondant's puffballs Bellamy Valenzuela magma's bellying Lupe fortitude's Bonita's mete's congenitally codeine voles circumflex's Caroline's glob's plowed Duracell's mesas sax liquidizes attend coupes cobweb drubs gristle stockroom fishtailed Frye\"",
+      "producer": "\"turpitude's\"",
+      "ProductFeatureLabel": "\"Waldemar\"",
+      "propertyTextual1": "\"cognition's Perez Karachi's inconvenience thundered\"",
+      "propertyTextual2": "\"gnus regurgitation's simpers Venusian magnifiers corseting castles Ca's\"",
+      "propertyTextual3": "\"Frederic\"",
+      "propertyNumeric1": "\"1468\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"574\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"spoiled Yorkie Kieth fecundity roominess apprised Eliseo's\"",
+      "propertyTextual5": "\"postmaster's choppered manipulating output's hooray's reproduction's rattletrap rue's\""
+    },
+    {
+      "label": "\"commercial\"",
+      "comment": "\"lugging fork intake daydreams intergalactic Aral slothfulness's fondant's puffballs Bellamy Valenzuela magma's bellying Lupe fortitude's Bonita's mete's congenitally codeine voles circumflex's Caroline's glob's plowed Duracell's mesas sax liquidizes attend coupes cobweb drubs gristle stockroom fishtailed Frye\"",
+      "producer": "\"turpitude's\"",
+      "ProductFeatureLabel": "\"appetite\"",
+      "propertyTextual1": "\"cognition's Perez Karachi's inconvenience thundered\"",
+      "propertyTextual2": "\"gnus regurgitation's simpers Venusian magnifiers corseting castles Ca's\"",
+      "propertyTextual3": "\"Frederic\"",
+      "propertyNumeric1": "\"1468\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"574\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"spoiled Yorkie Kieth fecundity roominess apprised Eliseo's\"",
+      "propertyTextual5": "\"postmaster's choppered manipulating output's hooray's reproduction's rattletrap rue's\""
+    },
+    {
+      "label": "\"commercial\"",
+      "comment": "\"lugging fork intake daydreams intergalactic Aral slothfulness's fondant's puffballs Bellamy Valenzuela magma's bellying Lupe fortitude's Bonita's mete's congenitally codeine voles circumflex's Caroline's glob's plowed Duracell's mesas sax liquidizes attend coupes cobweb drubs gristle stockroom fishtailed Frye\"",
+      "producer": "\"turpitude's\"",
+      "ProductFeatureLabel": "\"billionth's\"",
+      "propertyTextual1": "\"cognition's Perez Karachi's inconvenience thundered\"",
+      "propertyTextual2": "\"gnus regurgitation's simpers Venusian magnifiers corseting castles Ca's\"",
+      "propertyTextual3": "\"Frederic\"",
+      "propertyNumeric1": "\"1468\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"574\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"spoiled Yorkie Kieth fecundity roominess apprised Eliseo's\"",
+      "propertyTextual5": "\"postmaster's choppered manipulating output's hooray's reproduction's rattletrap rue's\""
+    },
+    {
+      "label": "\"commercial\"",
+      "comment": "\"lugging fork intake daydreams intergalactic Aral slothfulness's fondant's puffballs Bellamy Valenzuela magma's bellying Lupe fortitude's Bonita's mete's congenitally codeine voles circumflex's Caroline's glob's plowed Duracell's mesas sax liquidizes attend coupes cobweb drubs gristle stockroom fishtailed Frye\"",
+      "producer": "\"turpitude's\"",
+      "ProductFeatureLabel": "\"evangelized\"",
+      "propertyTextual1": "\"cognition's Perez Karachi's inconvenience thundered\"",
+      "propertyTextual2": "\"gnus regurgitation's simpers Venusian magnifiers corseting castles Ca's\"",
+      "propertyTextual3": "\"Frederic\"",
+      "propertyNumeric1": "\"1468\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"574\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"spoiled Yorkie Kieth fecundity roominess apprised Eliseo's\"",
+      "propertyTextual5": "\"postmaster's choppered manipulating output's hooray's reproduction's rattletrap rue's\""
+    },
+    {
+      "label": "\"commercial\"",
+      "comment": "\"lugging fork intake daydreams intergalactic Aral slothfulness's fondant's puffballs Bellamy Valenzuela magma's bellying Lupe fortitude's Bonita's mete's congenitally codeine voles circumflex's Caroline's glob's plowed Duracell's mesas sax liquidizes attend coupes cobweb drubs gristle stockroom fishtailed Frye\"",
+      "producer": "\"turpitude's\"",
+      "ProductFeatureLabel": "\"hatchet\"",
+      "propertyTextual1": "\"cognition's Perez Karachi's inconvenience thundered\"",
+      "propertyTextual2": "\"gnus regurgitation's simpers Venusian magnifiers corseting castles Ca's\"",
+      "propertyTextual3": "\"Frederic\"",
+      "propertyNumeric1": "\"1468\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"574\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"spoiled Yorkie Kieth fecundity roominess apprised Eliseo's\"",
+      "propertyTextual5": "\"postmaster's choppered manipulating output's hooray's reproduction's rattletrap rue's\""
+    },
+    {
+      "label": "\"commercial\"",
+      "comment": "\"lugging fork intake daydreams intergalactic Aral slothfulness's fondant's puffballs Bellamy Valenzuela magma's bellying Lupe fortitude's Bonita's mete's congenitally codeine voles circumflex's Caroline's glob's plowed Duracell's mesas sax liquidizes attend coupes cobweb drubs gristle stockroom fishtailed Frye\"",
+      "producer": "\"turpitude's\"",
+      "ProductFeatureLabel": "\"nick\"",
+      "propertyTextual1": "\"cognition's Perez Karachi's inconvenience thundered\"",
+      "propertyTextual2": "\"gnus regurgitation's simpers Venusian magnifiers corseting castles Ca's\"",
+      "propertyTextual3": "\"Frederic\"",
+      "propertyNumeric1": "\"1468\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"574\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"spoiled Yorkie Kieth fecundity roominess apprised Eliseo's\"",
+      "propertyTextual5": "\"postmaster's choppered manipulating output's hooray's reproduction's rattletrap rue's\""
+    },
+    {
+      "label": "\"commercial\"",
+      "comment": "\"lugging fork intake daydreams intergalactic Aral slothfulness's fondant's puffballs Bellamy Valenzuela magma's bellying Lupe fortitude's Bonita's mete's congenitally codeine voles circumflex's Caroline's glob's plowed Duracell's mesas sax liquidizes attend coupes cobweb drubs gristle stockroom fishtailed Frye\"",
+      "producer": "\"turpitude's\"",
+      "ProductFeatureLabel": "\"parade\"",
+      "propertyTextual1": "\"cognition's Perez Karachi's inconvenience thundered\"",
+      "propertyTextual2": "\"gnus regurgitation's simpers Venusian magnifiers corseting castles Ca's\"",
+      "propertyTextual3": "\"Frederic\"",
+      "propertyNumeric1": "\"1468\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"574\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"spoiled Yorkie Kieth fecundity roominess apprised Eliseo's\"",
+      "propertyTextual5": "\"postmaster's choppered manipulating output's hooray's reproduction's rattletrap rue's\""
+    },
+    {
+      "label": "\"commercial\"",
+      "comment": "\"lugging fork intake daydreams intergalactic Aral slothfulness's fondant's puffballs Bellamy Valenzuela magma's bellying Lupe fortitude's Bonita's mete's congenitally codeine voles circumflex's Caroline's glob's plowed Duracell's mesas sax liquidizes attend coupes cobweb drubs gristle stockroom fishtailed Frye\"",
+      "producer": "\"turpitude's\"",
+      "ProductFeatureLabel": "\"rawer\"",
+      "propertyTextual1": "\"cognition's Perez Karachi's inconvenience thundered\"",
+      "propertyTextual2": "\"gnus regurgitation's simpers Venusian magnifiers corseting castles Ca's\"",
+      "propertyTextual3": "\"Frederic\"",
+      "propertyNumeric1": "\"1468\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"574\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual4": "\"spoiled Yorkie Kieth fecundity roominess apprised Eliseo's\"",
+      "propertyTextual5": "\"postmaster's choppered manipulating output's hooray's reproduction's rattletrap rue's\""
+    }
+  ],
+  "solutions": 9,
+  "relevant_sources": {
+    "?localProduct <http://www.w3.org/2002/07/owl#sameAs> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Product179830>": [
+      "urn:dataset:ratingsite5"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productFeature> ?localProductFeature1": [
+      "urn:dataset:ratingsite5"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/producer> ?p": [
+      "urn:dataset:ratingsite5"
+    ],
+    "?localProduct <http://www.w3.org/2000/01/rdf-schema#comment> ?comment": [
+      "urn:dataset:ratingsite5"
+    ],
+    "?localProduct <http://www.w3.org/2000/01/rdf-schema#label> ?label": [
+      "urn:dataset:ratingsite5"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyNumeric1> ?propertyNumeric1": [
+      "urn:dataset:ratingsite5"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyNumeric2> ?propertyNumeric2": [
+      "urn:dataset:ratingsite5"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyTextual1> ?propertyTextual1": [
+      "urn:dataset:ratingsite5"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyTextual2> ?propertyTextual2": [
+      "urn:dataset:ratingsite5"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyTextual3> ?propertyTextual3": [
+      "urn:dataset:ratingsite5"
+    ],
+    "?localProductFeature1 <http://www.w3.org/2000/01/rdf-schema#label> ?ProductFeatureLabel": [
+      "urn:dataset:ratingsite5"
+    ],
+    "?localProductFeature1 <http://www.w3.org/2002/07/owl#sameAs> ?ProductFeature1": [
+      "urn:dataset:ratingsite5"
+    ],
+    "?p <http://www.w3.org/2000/01/rdf-schema#label> ?producer": [
+      "urn:dataset:ratingsite5"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyTextual4> ?propertyTextual4": [
+      "urn:dataset:ratingsite5"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyTextual5> ?propertyTextual5": [
+      "urn:dataset:ratingsite5"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyNumeric4> ?propertyNumeric4": []
+  }
+}

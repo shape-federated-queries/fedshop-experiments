@@ -1,0 +1,412 @@
+{
+  "peakMemory": 610004992,
+  "answers": [
+    {
+      "x": "<http://www.ratingsite3.fr/Person105>"
+    }
+  ],
+  "warmup": {
+    "executionTime": 487.4003539999994,
+    "firstAnswerTime": 486.75158199999987,
+    "answerTimes": [
+      486.75158199999987
+    ],
+    "results": 1,
+    "answersDigest": "1715a29f21a89bc11ae0099045834f89105df99ce374030d52d3bd8d0d2bb257",
+    "requests": {
+      "http://10.2.33.4:9001/sparql": 1,
+      "http://10.2.33.45:9001/sparql": 1,
+      "http://10.2.33.36:9001/sparql": 1,
+      "http://10.2.33.41:9001/sparql": 5,
+      "http://10.2.33.224:9001/sparql": 1,
+      "http://10.2.33.42:9001/sparql": 1,
+      "http://10.2.33.8:9001/sparql": 1,
+      "http://10.2.33.39:9001/sparql": 1,
+      "http://10.2.33.7:9001/sparql": 1,
+      "http://10.2.33.9:9001/sparql": 1,
+      "http://10.2.33.6:9001/sparql": 1,
+      "http://10.2.33.236:9001/sparql": 1,
+      "http://10.2.33.222:9001/sparql": 1,
+      "http://10.2.33.4:9002/sparql": 1,
+      "http://10.2.33.45:9002/sparql": 1,
+      "http://10.2.33.36:9002/sparql": 1,
+      "http://10.2.33.41:9002/sparql": 1,
+      "http://10.2.33.224:9002/sparql": 1,
+      "http://10.2.33.42:9002/sparql": 1,
+      "http://10.2.33.8:9002/sparql": 1
+    },
+    "statistics": {
+      "strategy": "sass",
+      "plan": "assignments",
+      "planningTime": 385.00766699999986,
+      "patterns": 1,
+      "assignments": 1,
+      "patternSources": 1,
+      "selectedSources": {
+        "<http://www.ratingsite3.fr/Review2163> <http://purl.org/stuff/rev#reviewer> ?x": [
+          "http://10.2.33.41:9001/sparql"
+        ]
+      },
+      "summaryLoadTime": 199.4819349999998,
+      "askQueries": 20,
+      "askErrors": 0,
+      "s1Solutions": 1,
+      "s1Assignments": 1,
+      "s2Solutions": 1,
+      "s2Assignments": 1,
+      "s3Assignments": 1,
+      "s3RemovedSolutions": 0,
+      "pruning": {
+        "patterns": [
+          "<http://www.ratingsite3.fr/Review2163> <http://purl.org/stuff/rev#reviewer> ?x"
+        ],
+        "exhaustivePairs": 20,
+        "stages": [
+          {
+            "stage": "ask",
+            "pairsIn": 20,
+            "pairsOut": 1,
+            "removedPairs": [
+              "0 http://10.2.33.222:9001/sparql",
+              "0 http://10.2.33.224:9001/sparql",
+              "0 http://10.2.33.224:9002/sparql",
+              "0 http://10.2.33.236:9001/sparql",
+              "0 http://10.2.33.36:9001/sparql",
+              "0 http://10.2.33.36:9002/sparql",
+              "0 http://10.2.33.39:9001/sparql",
+              "0 http://10.2.33.4:9001/sparql",
+              "0 http://10.2.33.4:9002/sparql",
+              "0 http://10.2.33.41:9002/sparql",
+              "0 http://10.2.33.42:9001/sparql",
+              "0 http://10.2.33.42:9002/sparql",
+              "0 http://10.2.33.45:9001/sparql",
+              "0 http://10.2.33.45:9002/sparql",
+              "0 http://10.2.33.6:9001/sparql",
+              "0 http://10.2.33.7:9001/sparql",
+              "0 http://10.2.33.8:9001/sparql",
+              "0 http://10.2.33.8:9002/sparql",
+              "0 http://10.2.33.9:9001/sparql"
+            ],
+            "causes": {
+              "ask": 19
+            },
+            "removed": [],
+            "removedTotal": 0
+          },
+          {
+            "stage": "s1",
+            "pairsIn": 1,
+            "pairsOut": 1,
+            "removedPairs": [],
+            "causes": {},
+            "removed": [],
+            "removedTotal": 0
+          },
+          {
+            "stage": "s1-conditionTwo",
+            "pairsIn": 1,
+            "pairsOut": 1,
+            "removedPairs": [],
+            "causes": {},
+            "removed": [],
+            "removedTotal": 0
+          },
+          {
+            "stage": "s2",
+            "pairsIn": 1,
+            "pairsOut": 1,
+            "removedPairs": [],
+            "causes": {},
+            "removed": [],
+            "removedTotal": 0
+          },
+          {
+            "stage": "s2-conditionTwo",
+            "pairsIn": 1,
+            "pairsOut": 1,
+            "removedPairs": [],
+            "causes": {},
+            "removed": [],
+            "removedTotal": 0
+          },
+          {
+            "stage": "s3",
+            "pairsIn": 1,
+            "pairsOut": 1,
+            "removedPairs": [],
+            "causes": {},
+            "removed": [],
+            "removedTotal": 0
+          }
+        ]
+      }
+    }
+  },
+  "runs": [
+    {
+      "executionTime": 88.23048599999947,
+      "firstAnswerTime": 86.66394700000001,
+      "answerTimes": [
+        86.66394700000001
+      ],
+      "results": 1,
+      "answersDigest": "1715a29f21a89bc11ae0099045834f89105df99ce374030d52d3bd8d0d2bb257",
+      "requests": {
+        "http://10.2.33.4:9001/sparql": 1,
+        "http://10.2.33.45:9001/sparql": 1,
+        "http://10.2.33.36:9001/sparql": 1,
+        "http://10.2.33.41:9001/sparql": 5,
+        "http://10.2.33.224:9001/sparql": 1,
+        "http://10.2.33.42:9001/sparql": 1,
+        "http://10.2.33.8:9001/sparql": 1,
+        "http://10.2.33.39:9001/sparql": 1,
+        "http://10.2.33.7:9001/sparql": 1,
+        "http://10.2.33.9:9001/sparql": 1,
+        "http://10.2.33.6:9001/sparql": 1,
+        "http://10.2.33.236:9001/sparql": 1,
+        "http://10.2.33.222:9001/sparql": 1,
+        "http://10.2.33.4:9002/sparql": 1,
+        "http://10.2.33.45:9002/sparql": 1,
+        "http://10.2.33.36:9002/sparql": 1,
+        "http://10.2.33.41:9002/sparql": 1,
+        "http://10.2.33.224:9002/sparql": 1,
+        "http://10.2.33.42:9002/sparql": 1,
+        "http://10.2.33.8:9002/sparql": 1
+      },
+      "statistics": {
+        "strategy": "sass",
+        "plan": "assignments",
+        "planningTime": 27.681444999999258,
+        "patterns": 1,
+        "assignments": 1,
+        "patternSources": 1,
+        "selectedSources": {
+          "<http://www.ratingsite3.fr/Review2163> <http://purl.org/stuff/rev#reviewer> ?x": [
+            "http://10.2.33.41:9001/sparql"
+          ]
+        },
+        "askQueries": 20,
+        "askErrors": 0,
+        "s1Solutions": 1,
+        "s1Assignments": 1,
+        "s2Solutions": 1,
+        "s2Assignments": 1,
+        "s3Assignments": 1,
+        "s3RemovedSolutions": 0
+      }
+    },
+    {
+      "executionTime": 89.27076900000066,
+      "firstAnswerTime": 88.84704099999999,
+      "answerTimes": [
+        88.84704099999999
+      ],
+      "results": 1,
+      "answersDigest": "1715a29f21a89bc11ae0099045834f89105df99ce374030d52d3bd8d0d2bb257",
+      "requests": {
+        "http://10.2.33.4:9001/sparql": 1,
+        "http://10.2.33.45:9001/sparql": 1,
+        "http://10.2.33.36:9001/sparql": 1,
+        "http://10.2.33.41:9001/sparql": 5,
+        "http://10.2.33.224:9001/sparql": 1,
+        "http://10.2.33.42:9001/sparql": 1,
+        "http://10.2.33.8:9001/sparql": 1,
+        "http://10.2.33.39:9001/sparql": 1,
+        "http://10.2.33.7:9001/sparql": 1,
+        "http://10.2.33.9:9001/sparql": 1,
+        "http://10.2.33.6:9001/sparql": 1,
+        "http://10.2.33.236:9001/sparql": 1,
+        "http://10.2.33.222:9001/sparql": 1,
+        "http://10.2.33.4:9002/sparql": 1,
+        "http://10.2.33.45:9002/sparql": 1,
+        "http://10.2.33.36:9002/sparql": 1,
+        "http://10.2.33.41:9002/sparql": 1,
+        "http://10.2.33.224:9002/sparql": 1,
+        "http://10.2.33.42:9002/sparql": 1,
+        "http://10.2.33.8:9002/sparql": 1
+      },
+      "statistics": {
+        "strategy": "sass",
+        "plan": "assignments",
+        "planningTime": 26.17731400000048,
+        "patterns": 1,
+        "assignments": 1,
+        "patternSources": 1,
+        "selectedSources": {
+          "<http://www.ratingsite3.fr/Review2163> <http://purl.org/stuff/rev#reviewer> ?x": [
+            "http://10.2.33.41:9001/sparql"
+          ]
+        },
+        "askQueries": 20,
+        "askErrors": 0,
+        "s1Solutions": 1,
+        "s1Assignments": 1,
+        "s2Solutions": 1,
+        "s2Assignments": 1,
+        "s3Assignments": 1,
+        "s3RemovedSolutions": 0
+      }
+    },
+    {
+      "executionTime": 129.53545699999995,
+      "firstAnswerTime": 128.80340799999976,
+      "answerTimes": [
+        128.80340799999976
+      ],
+      "results": 1,
+      "answersDigest": "1715a29f21a89bc11ae0099045834f89105df99ce374030d52d3bd8d0d2bb257",
+      "requests": {
+        "http://10.2.33.4:9001/sparql": 1,
+        "http://10.2.33.45:9001/sparql": 1,
+        "http://10.2.33.36:9001/sparql": 1,
+        "http://10.2.33.41:9001/sparql": 5,
+        "http://10.2.33.224:9001/sparql": 1,
+        "http://10.2.33.42:9001/sparql": 1,
+        "http://10.2.33.8:9001/sparql": 1,
+        "http://10.2.33.39:9001/sparql": 1,
+        "http://10.2.33.7:9001/sparql": 1,
+        "http://10.2.33.9:9001/sparql": 1,
+        "http://10.2.33.6:9001/sparql": 1,
+        "http://10.2.33.236:9001/sparql": 1,
+        "http://10.2.33.222:9001/sparql": 1,
+        "http://10.2.33.4:9002/sparql": 1,
+        "http://10.2.33.45:9002/sparql": 1,
+        "http://10.2.33.36:9002/sparql": 1,
+        "http://10.2.33.41:9002/sparql": 1,
+        "http://10.2.33.224:9002/sparql": 1,
+        "http://10.2.33.42:9002/sparql": 1,
+        "http://10.2.33.8:9002/sparql": 1
+      },
+      "statistics": {
+        "strategy": "sass",
+        "plan": "assignments",
+        "planningTime": 25.956027999999606,
+        "patterns": 1,
+        "assignments": 1,
+        "patternSources": 1,
+        "selectedSources": {
+          "<http://www.ratingsite3.fr/Review2163> <http://purl.org/stuff/rev#reviewer> ?x": [
+            "http://10.2.33.41:9001/sparql"
+          ]
+        },
+        "askQueries": 20,
+        "askErrors": 0,
+        "s1Solutions": 1,
+        "s1Assignments": 1,
+        "s2Solutions": 1,
+        "s2Assignments": 1,
+        "s3Assignments": 1,
+        "s3RemovedSolutions": 0
+      }
+    },
+    {
+      "executionTime": 81.84350199999972,
+      "firstAnswerTime": 80.68059799999992,
+      "answerTimes": [
+        80.68059799999992
+      ],
+      "results": 1,
+      "answersDigest": "1715a29f21a89bc11ae0099045834f89105df99ce374030d52d3bd8d0d2bb257",
+      "requests": {
+        "http://10.2.33.4:9001/sparql": 1,
+        "http://10.2.33.45:9001/sparql": 1,
+        "http://10.2.33.36:9001/sparql": 1,
+        "http://10.2.33.41:9001/sparql": 5,
+        "http://10.2.33.224:9001/sparql": 1,
+        "http://10.2.33.42:9001/sparql": 1,
+        "http://10.2.33.8:9001/sparql": 1,
+        "http://10.2.33.39:9001/sparql": 1,
+        "http://10.2.33.7:9001/sparql": 1,
+        "http://10.2.33.9:9001/sparql": 1,
+        "http://10.2.33.6:9001/sparql": 1,
+        "http://10.2.33.236:9001/sparql": 1,
+        "http://10.2.33.222:9001/sparql": 1,
+        "http://10.2.33.4:9002/sparql": 1,
+        "http://10.2.33.45:9002/sparql": 1,
+        "http://10.2.33.36:9002/sparql": 1,
+        "http://10.2.33.41:9002/sparql": 1,
+        "http://10.2.33.224:9002/sparql": 1,
+        "http://10.2.33.42:9002/sparql": 1,
+        "http://10.2.33.8:9002/sparql": 1
+      },
+      "statistics": {
+        "strategy": "sass",
+        "plan": "assignments",
+        "planningTime": 23.387689000000137,
+        "patterns": 1,
+        "assignments": 1,
+        "patternSources": 1,
+        "selectedSources": {
+          "<http://www.ratingsite3.fr/Review2163> <http://purl.org/stuff/rev#reviewer> ?x": [
+            "http://10.2.33.41:9001/sparql"
+          ]
+        },
+        "askQueries": 20,
+        "askErrors": 0,
+        "s1Solutions": 1,
+        "s1Assignments": 1,
+        "s2Solutions": 1,
+        "s2Assignments": 1,
+        "s3Assignments": 1,
+        "s3RemovedSolutions": 0
+      }
+    },
+    {
+      "executionTime": 76.31614400000035,
+      "firstAnswerTime": 75.96511100000043,
+      "answerTimes": [
+        75.96511100000043
+      ],
+      "results": 1,
+      "answersDigest": "1715a29f21a89bc11ae0099045834f89105df99ce374030d52d3bd8d0d2bb257",
+      "requests": {
+        "http://10.2.33.4:9001/sparql": 1,
+        "http://10.2.33.45:9001/sparql": 1,
+        "http://10.2.33.36:9001/sparql": 1,
+        "http://10.2.33.41:9001/sparql": 5,
+        "http://10.2.33.224:9001/sparql": 1,
+        "http://10.2.33.42:9001/sparql": 1,
+        "http://10.2.33.8:9001/sparql": 1,
+        "http://10.2.33.39:9001/sparql": 1,
+        "http://10.2.33.7:9001/sparql": 1,
+        "http://10.2.33.9:9001/sparql": 1,
+        "http://10.2.33.6:9001/sparql": 1,
+        "http://10.2.33.236:9001/sparql": 1,
+        "http://10.2.33.222:9001/sparql": 1,
+        "http://10.2.33.4:9002/sparql": 1,
+        "http://10.2.33.45:9002/sparql": 1,
+        "http://10.2.33.36:9002/sparql": 1,
+        "http://10.2.33.41:9002/sparql": 1,
+        "http://10.2.33.224:9002/sparql": 1,
+        "http://10.2.33.42:9002/sparql": 1,
+        "http://10.2.33.8:9002/sparql": 1
+      },
+      "statistics": {
+        "strategy": "sass",
+        "plan": "assignments",
+        "planningTime": 23.290899999999965,
+        "patterns": 1,
+        "assignments": 1,
+        "patternSources": 1,
+        "selectedSources": {
+          "<http://www.ratingsite3.fr/Review2163> <http://purl.org/stuff/rev#reviewer> ?x": [
+            "http://10.2.33.41:9001/sparql"
+          ]
+        },
+        "askQueries": 20,
+        "askErrors": 0,
+        "s1Solutions": 1,
+        "s1Assignments": 1,
+        "s2Solutions": 1,
+        "s2Assignments": 1,
+        "s3Assignments": 1,
+        "s3RemovedSolutions": 0
+      }
+    }
+  ],
+  "beforeEach": {
+    "command": "/users/brtamuge/fedshop/local/original/batch0/client/restart_endpoints.sh /users/brtamuge/fedshop/local/original/batch0/client/inputs/endpoints.json /users/brtamuge/.ssh/fedshop_node",
+    "exit": 0,
+    "time": 2709.654893000001
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "query": "q08-7",
+  "source": "queries/q08-7.sparql",
+  "constants": {},
+  "endpoints": {
+    "ratingsite0": "urn:dataset:ratingsite0",
+    "ratingsite1": "urn:dataset:ratingsite1",
+    "ratingsite2": "urn:dataset:ratingsite2",
+    "ratingsite3": "urn:dataset:ratingsite3",
+    "ratingsite4": "urn:dataset:ratingsite4",
+    "ratingsite5": "urn:dataset:ratingsite5",
+    "ratingsite6": "urn:dataset:ratingsite6",
+    "ratingsite7": "urn:dataset:ratingsite7",
+    "ratingsite8": "urn:dataset:ratingsite8",
+    "ratingsite9": "urn:dataset:ratingsite9",
+    "vendor0": "urn:dataset:vendor0",
+    "vendor1": "urn:dataset:vendor1",
+    "vendor2": "urn:dataset:vendor2",
+    "vendor3": "urn:dataset:vendor3",
+    "vendor4": "urn:dataset:vendor4",
+    "vendor5": "urn:dataset:vendor5",
+    "vendor6": "urn:dataset:vendor6",
+    "vendor7": "urn:dataset:vendor7",
+    "vendor8": "urn:dataset:vendor8",
+    "vendor9": "urn:dataset:vendor9"
+  },
+  "answers": [
+    {
+      "title": "\"videocassette sternum's centigrade die's banditry's yarn\"@en",
+      "text": "\"protectorate item's digitized nonpareils enlistment's Clark's flattest obtrusively doings Wilmington deification's amazing uses exceeded Adolfo Jennings meanings minstrel markings orientate spraying unavoidable duelled remounted wives sleepwalks compensating arachnid's jitterbugs motorbike damask's Bacchanalia's anticyclone's pubescence's origin mollify resorted selfie wrestling's stagger pallor's decadence Hollie mulligatawny's geode's Hui's preschool's Marge dittoing Christianity respire unearth weeping acquiescence postpartum\"@en",
+      "reviewDate": "\"2007-06-16T00:00:00\"^^<http://www.w3.org/2001/XMLSchema#dateTime>",
+      "reviewer": "<http://www.ratingsite9.fr/Person132>",
+      "reviewerName": "\"DORIS BEVERLEY\"",
+      "rating1": "\"6\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "rating2": "\"4\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "rating3": "\"3\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "rating4": "\"7\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    }
+  ],
+  "has_limit": true,
+  "answers_without_limit": [
+    {
+      "title": "\"videocassette sternum's centigrade die's banditry's yarn\"@en",
+      "text": "\"protectorate item's digitized nonpareils enlistment's Clark's flattest obtrusively doings Wilmington deification's amazing uses exceeded Adolfo Jennings meanings minstrel markings orientate spraying unavoidable duelled remounted wives sleepwalks compensating arachnid's jitterbugs motorbike damask's Bacchanalia's anticyclone's pubescence's origin mollify resorted selfie wrestling's stagger pallor's decadence Hollie mulligatawny's geode's Hui's preschool's Marge dittoing Christianity respire unearth weeping acquiescence postpartum\"@en",
+      "reviewDate": "\"2007-06-16T00:00:00\"^^<http://www.w3.org/2001/XMLSchema#dateTime>",
+      "reviewer": "<http://www.ratingsite9.fr/Person132>",
+      "reviewerName": "\"DORIS BEVERLEY\"",
+      "rating1": "\"6\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "rating2": "\"4\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "rating3": "\"3\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "rating4": "\"7\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    }
+  ],
+  "solutions": 1,
+  "relevant_sources": {
+    "?localProductXYZ <http://www.w3.org/2002/07/owl#sameAs> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Product45413>": [
+      "urn:dataset:ratingsite9"
+    ],
+    "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/reviewFor> ?localProductXYZ": [
+      "urn:dataset:ratingsite9"
+    ],
+    "?review <http://purl.org/stuff/rev#reviewer> ?reviewer": [
+      "urn:dataset:ratingsite9"
+    ],
+    "?review <http://purl.org/dc/elements/1.1/title> ?title": [
+      "urn:dataset:ratingsite9"
+    ],
+    "?review <http://purl.org/stuff/rev#text> ?text": [
+      "urn:dataset:ratingsite9"
+    ],
+    "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/reviewDate> ?reviewDate": [
+      "urn:dataset:ratingsite9"
+    ],
+    "?reviewer <http://xmlns.com/foaf/0.1/name> ?reviewerName": [
+      "urn:dataset:ratingsite9"
+    ],
+    "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating1> ?rating1": [
+      "urn:dataset:ratingsite9"
+    ],
+    "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating2> ?rating2": [
+      "urn:dataset:ratingsite9"
+    ],
+    "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating3> ?rating3": [
+      "urn:dataset:ratingsite9"
+    ],
+    "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating4> ?rating4": [
+      "urn:dataset:ratingsite9"
+    ]
+  }
+}

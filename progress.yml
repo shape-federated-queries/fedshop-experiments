@@ -1,0 +1,20 @@
+# The state of a detached step on the node: DONE, FAILED (and why), running, or not started, with the
+# last lines of its log. Run with `make progress STEP=<step>`.
+- name: Report the progress of a step
+  hosts: prep
+  gather_facts: true
+  tasks:
+    - name: Read the marker, the screen sessions and the end of the log
+      ansible.builtin.shell: |
+        status={{ (fedshop_dir + '/status/' + step) | quote }}
+        if [ -f "$status/DONE" ]; then echo DONE
+        elif [ -f "$status/FAILED" ]; then echo "FAILED: $(cat "$status/FAILED")"
+        elif screen -ls | grep -q "\.fedshop-{{ step }}\b"; then echo running
+        else echo "not started"; fi
+        tail -n 15 {{ (fedshop_dir + '/logs/' + step + '.log') | quote }} 2>/dev/null
+      register: progress
+      changed_when: false
+
+    - name: Show it
+      ansible.builtin.debug:
+        msg: "{{ progress.stdout_lines }}"

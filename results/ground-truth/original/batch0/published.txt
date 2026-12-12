@@ -1,0 +1,3 @@
+same answers: 112
+same answers, with rows listed twice in the published result: 8 q02-1 q03-3 q03-9 q07-3 q07-6 q07-7 q07-8 q07-9
+different: 0

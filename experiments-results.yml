@@ -1,0 +1,35 @@
+# Fetch what the FedShop experiments produced on the client into results/experiments/ (durable, on the laptop): per
+# version and batch, its endpoints, its shapes, summaries and ground truth, its benchmark runs and the logs of its
+# steps; and the log of the run. The data (qlever/, the ground truth's store) and the node exchanges stay on the
+# client. Run with `make experiments-results`, during the run or after it.
+- name: Fetch the results of the experiments
+  hosts: prep
+  gather_facts: true
+  tasks:
+    - name: Create the local folder
+      ansible.builtin.file:
+        path: "{{ playbook_dir }}/results/experiments"
+        state: directory
+        mode: "0755"
+      delegate_to: localhost
+
+    - name: Fetch every version and batch
+      ansible.posix.synchronize:
+        mode: pull
+        src: "{{ fedshop_dir }}/local/"
+        dest: "{{ playbook_dir }}/results/experiments/"
+        rsync_opts:
+          - "--exclude=qlever/"
+          - "--exclude=gt-store/"
+          - "--exclude=node-io/"
+          - "--exclude=client/"
+          - "--exclude=inputs/shape-index-official"
+          - "--exclude=inputs/summaries"
+
+    - name: Fetch the logs of the runs (the current one, the ones kept before a restart, the reruns) and their settings
+      ansible.posix.synchronize:
+        mode: pull
+        src: "{{ fedshop_dir }}/{{ item }}"
+        dest: "{{ playbook_dir }}/results/experiments/"
+      loop: [logs, experiments.env, experiments-rerun.env]
+      failed_when: false

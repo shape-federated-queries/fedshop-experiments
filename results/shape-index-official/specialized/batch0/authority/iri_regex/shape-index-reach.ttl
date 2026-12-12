@@ -1,0 +1,406 @@
+@prefix si: <https://shapeIndex.com#> .
+
+<urn:sass:shape-index:authority/iri_regex>
+  a si:ShapeIndex ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite0-g0/Authority_www.ratingsite0.fr> ; si:subweb <urn:dataset:ratingsite0-g0> ;
+    si:schema <shapes/ratingsite0-g0.shexj> ; si:targets <targets/ratingsite0-g0.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite0-g1/Authority_www.ratingsite0.fr> ; si:subweb <urn:dataset:ratingsite0-g1> ;
+    si:schema <shapes/ratingsite0-g1.shexj> ; si:targets <targets/ratingsite0-g1.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite0-g2/Authority_www.ratingsite0.fr> ; si:subweb <urn:dataset:ratingsite0-g2> ;
+    si:schema <shapes/ratingsite0-g2.shexj> ; si:targets <targets/ratingsite0-g2.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite0-g3/Authority_www.ratingsite0.fr> ; si:subweb <urn:dataset:ratingsite0-g3> ;
+    si:schema <shapes/ratingsite0-g3.shexj> ; si:targets <targets/ratingsite0-g3.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite1-g0/Authority_www.ratingsite1.fr> ; si:subweb <urn:dataset:ratingsite1-g0> ;
+    si:schema <shapes/ratingsite1-g0.shexj> ; si:targets <targets/ratingsite1-g0.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite1-g1/Authority_www.ratingsite1.fr> ; si:subweb <urn:dataset:ratingsite1-g1> ;
+    si:schema <shapes/ratingsite1-g1.shexj> ; si:targets <targets/ratingsite1-g1.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite1-g2/Authority_www.ratingsite1.fr> ; si:subweb <urn:dataset:ratingsite1-g2> ;
+    si:schema <shapes/ratingsite1-g2.shexj> ; si:targets <targets/ratingsite1-g2.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite1-g3/Authority_www.ratingsite1.fr> ; si:subweb <urn:dataset:ratingsite1-g3> ;
+    si:schema <shapes/ratingsite1-g3.shexj> ; si:targets <targets/ratingsite1-g3.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite2-g0/Authority_www.ratingsite2.fr> ; si:subweb <urn:dataset:ratingsite2-g0> ;
+    si:schema <shapes/ratingsite2-g0.shexj> ; si:targets <targets/ratingsite2-g0.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite2-g1/Authority_www.ratingsite2.fr> ; si:subweb <urn:dataset:ratingsite2-g1> ;
+    si:schema <shapes/ratingsite2-g1.shexj> ; si:targets <targets/ratingsite2-g1.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite2-g2/Authority_www.ratingsite2.fr> ; si:subweb <urn:dataset:ratingsite2-g2> ;
+    si:schema <shapes/ratingsite2-g2.shexj> ; si:targets <targets/ratingsite2-g2.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite2-g3/Authority_www.ratingsite2.fr> ; si:subweb <urn:dataset:ratingsite2-g3> ;
+    si:schema <shapes/ratingsite2-g3.shexj> ; si:targets <targets/ratingsite2-g3.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite3-g0/Authority_www.ratingsite3.fr> ; si:subweb <urn:dataset:ratingsite3-g0> ;
+    si:schema <shapes/ratingsite3-g0.shexj> ; si:targets <targets/ratingsite3-g0.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite3-g1/Authority_www.ratingsite3.fr> ; si:subweb <urn:dataset:ratingsite3-g1> ;
+    si:schema <shapes/ratingsite3-g1.shexj> ; si:targets <targets/ratingsite3-g1.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite3-g2/Authority_www.ratingsite3.fr> ; si:subweb <urn:dataset:ratingsite3-g2> ;
+    si:schema <shapes/ratingsite3-g2.shexj> ; si:targets <targets/ratingsite3-g2.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite3-g3/Authority_www.ratingsite3.fr> ; si:subweb <urn:dataset:ratingsite3-g3> ;
+    si:schema <shapes/ratingsite3-g3.shexj> ; si:targets <targets/ratingsite3-g3.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite4-g0/Authority_www.ratingsite4.fr> ; si:subweb <urn:dataset:ratingsite4-g0> ;
+    si:schema <shapes/ratingsite4-g0.shexj> ; si:targets <targets/ratingsite4-g0.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite4-g1/Authority_www.ratingsite4.fr> ; si:subweb <urn:dataset:ratingsite4-g1> ;
+    si:schema <shapes/ratingsite4-g1.shexj> ; si:targets <targets/ratingsite4-g1.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite4-g2/Authority_www.ratingsite4.fr> ; si:subweb <urn:dataset:ratingsite4-g2> ;
+    si:schema <shapes/ratingsite4-g2.shexj> ; si:targets <targets/ratingsite4-g2.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite4-g3/Authority_www.ratingsite4.fr> ; si:subweb <urn:dataset:ratingsite4-g3> ;
+    si:schema <shapes/ratingsite4-g3.shexj> ; si:targets <targets/ratingsite4-g3.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite5-g0/Authority_www.ratingsite5.fr> ; si:subweb <urn:dataset:ratingsite5-g0> ;
+    si:schema <shapes/ratingsite5-g0.shexj> ; si:targets <targets/ratingsite5-g0.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite5-g1/Authority_www.ratingsite5.fr> ; si:subweb <urn:dataset:ratingsite5-g1> ;
+    si:schema <shapes/ratingsite5-g1.shexj> ; si:targets <targets/ratingsite5-g1.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite5-g2/Authority_www.ratingsite5.fr> ; si:subweb <urn:dataset:ratingsite5-g2> ;
+    si:schema <shapes/ratingsite5-g2.shexj> ; si:targets <targets/ratingsite5-g2.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite5-g3/Authority_www.ratingsite5.fr> ; si:subweb <urn:dataset:ratingsite5-g3> ;
+    si:schema <shapes/ratingsite5-g3.shexj> ; si:targets <targets/ratingsite5-g3.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite6-g0/Authority_www.ratingsite6.fr> ; si:subweb <urn:dataset:ratingsite6-g0> ;
+    si:schema <shapes/ratingsite6-g0.shexj> ; si:targets <targets/ratingsite6-g0.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite6-g1/Authority_www.ratingsite6.fr> ; si:subweb <urn:dataset:ratingsite6-g1> ;
+    si:schema <shapes/ratingsite6-g1.shexj> ; si:targets <targets/ratingsite6-g1.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite6-g2/Authority_www.ratingsite6.fr> ; si:subweb <urn:dataset:ratingsite6-g2> ;
+    si:schema <shapes/ratingsite6-g2.shexj> ; si:targets <targets/ratingsite6-g2.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite6-g3/Authority_www.ratingsite6.fr> ; si:subweb <urn:dataset:ratingsite6-g3> ;
+    si:schema <shapes/ratingsite6-g3.shexj> ; si:targets <targets/ratingsite6-g3.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite7-g0/Authority_www.ratingsite7.fr> ; si:subweb <urn:dataset:ratingsite7-g0> ;
+    si:schema <shapes/ratingsite7-g0.shexj> ; si:targets <targets/ratingsite7-g0.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite7-g1/Authority_www.ratingsite7.fr> ; si:subweb <urn:dataset:ratingsite7-g1> ;
+    si:schema <shapes/ratingsite7-g1.shexj> ; si:targets <targets/ratingsite7-g1.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite7-g2/Authority_www.ratingsite7.fr> ; si:subweb <urn:dataset:ratingsite7-g2> ;
+    si:schema <shapes/ratingsite7-g2.shexj> ; si:targets <targets/ratingsite7-g2.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite7-g3/Authority_www.ratingsite7.fr> ; si:subweb <urn:dataset:ratingsite7-g3> ;
+    si:schema <shapes/ratingsite7-g3.shexj> ; si:targets <targets/ratingsite7-g3.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite8-g0/Authority_www.ratingsite8.fr> ; si:subweb <urn:dataset:ratingsite8-g0> ;
+    si:schema <shapes/ratingsite8-g0.shexj> ; si:targets <targets/ratingsite8-g0.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite8-g1/Authority_www.ratingsite8.fr> ; si:subweb <urn:dataset:ratingsite8-g1> ;
+    si:schema <shapes/ratingsite8-g1.shexj> ; si:targets <targets/ratingsite8-g1.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite8-g2/Authority_www.ratingsite8.fr> ; si:subweb <urn:dataset:ratingsite8-g2> ;
+    si:schema <shapes/ratingsite8-g2.shexj> ; si:targets <targets/ratingsite8-g2.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite8-g3/Authority_www.ratingsite8.fr> ; si:subweb <urn:dataset:ratingsite8-g3> ;
+    si:schema <shapes/ratingsite8-g3.shexj> ; si:targets <targets/ratingsite8-g3.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite9-g0/Authority_www.ratingsite9.fr> ; si:subweb <urn:dataset:ratingsite9-g0> ;
+    si:schema <shapes/ratingsite9-g0.shexj> ; si:targets <targets/ratingsite9-g0.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite9-g1/Authority_www.ratingsite9.fr> ; si:subweb <urn:dataset:ratingsite9-g1> ;
+    si:schema <shapes/ratingsite9-g1.shexj> ; si:targets <targets/ratingsite9-g1.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite9-g2/Authority_www.ratingsite9.fr> ; si:subweb <urn:dataset:ratingsite9-g2> ;
+    si:schema <shapes/ratingsite9-g2.shexj> ; si:targets <targets/ratingsite9-g2.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite9-g3/Authority_www.ratingsite9.fr> ; si:subweb <urn:dataset:ratingsite9-g3> ;
+    si:schema <shapes/ratingsite9-g3.shexj> ; si:targets <targets/ratingsite9-g3.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor0-g0/Authority_www.vendor0.fr> ; si:subweb <urn:dataset:vendor0-g0> ;
+    si:schema <shapes/vendor0-g0.shexj> ; si:targets <targets/vendor0-g0.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor0-g1/Authority_www.vendor0.fr> ; si:subweb <urn:dataset:vendor0-g1> ;
+    si:schema <shapes/vendor0-g1.shexj> ; si:targets <targets/vendor0-g1.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor0-g2/Authority_www.vendor0.fr> ; si:subweb <urn:dataset:vendor0-g2> ;
+    si:schema <shapes/vendor0-g2.shexj> ; si:targets <targets/vendor0-g2.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor0-g3/Authority_www.vendor0.fr> ; si:subweb <urn:dataset:vendor0-g3> ;
+    si:schema <shapes/vendor0-g3.shexj> ; si:targets <targets/vendor0-g3.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor1-g0/Authority_www.vendor1.fr> ; si:subweb <urn:dataset:vendor1-g0> ;
+    si:schema <shapes/vendor1-g0.shexj> ; si:targets <targets/vendor1-g0.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor1-g1/Authority_www.vendor1.fr> ; si:subweb <urn:dataset:vendor1-g1> ;
+    si:schema <shapes/vendor1-g1.shexj> ; si:targets <targets/vendor1-g1.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor1-g2/Authority_www.vendor1.fr> ; si:subweb <urn:dataset:vendor1-g2> ;
+    si:schema <shapes/vendor1-g2.shexj> ; si:targets <targets/vendor1-g2.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor1-g3/Authority_www.vendor1.fr> ; si:subweb <urn:dataset:vendor1-g3> ;
+    si:schema <shapes/vendor1-g3.shexj> ; si:targets <targets/vendor1-g3.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor2-g0/Authority_www.vendor2.fr> ; si:subweb <urn:dataset:vendor2-g0> ;
+    si:schema <shapes/vendor2-g0.shexj> ; si:targets <targets/vendor2-g0.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor2-g1/Authority_www.vendor2.fr> ; si:subweb <urn:dataset:vendor2-g1> ;
+    si:schema <shapes/vendor2-g1.shexj> ; si:targets <targets/vendor2-g1.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor2-g2/Authority_www.vendor2.fr> ; si:subweb <urn:dataset:vendor2-g2> ;
+    si:schema <shapes/vendor2-g2.shexj> ; si:targets <targets/vendor2-g2.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor2-g3/Authority_www.vendor2.fr> ; si:subweb <urn:dataset:vendor2-g3> ;
+    si:schema <shapes/vendor2-g3.shexj> ; si:targets <targets/vendor2-g3.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor3-g0/Authority_www.vendor3.fr> ; si:subweb <urn:dataset:vendor3-g0> ;
+    si:schema <shapes/vendor3-g0.shexj> ; si:targets <targets/vendor3-g0.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor3-g1/Authority_www.vendor3.fr> ; si:subweb <urn:dataset:vendor3-g1> ;
+    si:schema <shapes/vendor3-g1.shexj> ; si:targets <targets/vendor3-g1.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor3-g2/Authority_www.vendor3.fr> ; si:subweb <urn:dataset:vendor3-g2> ;
+    si:schema <shapes/vendor3-g2.shexj> ; si:targets <targets/vendor3-g2.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor3-g3/Authority_www.vendor3.fr> ; si:subweb <urn:dataset:vendor3-g3> ;
+    si:schema <shapes/vendor3-g3.shexj> ; si:targets <targets/vendor3-g3.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor4-g0/Authority_www.vendor4.fr> ; si:subweb <urn:dataset:vendor4-g0> ;
+    si:schema <shapes/vendor4-g0.shexj> ; si:targets <targets/vendor4-g0.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor4-g1/Authority_www.vendor4.fr> ; si:subweb <urn:dataset:vendor4-g1> ;
+    si:schema <shapes/vendor4-g1.shexj> ; si:targets <targets/vendor4-g1.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor4-g2/Authority_www.vendor4.fr> ; si:subweb <urn:dataset:vendor4-g2> ;
+    si:schema <shapes/vendor4-g2.shexj> ; si:targets <targets/vendor4-g2.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor4-g3/Authority_www.vendor4.fr> ; si:subweb <urn:dataset:vendor4-g3> ;
+    si:schema <shapes/vendor4-g3.shexj> ; si:targets <targets/vendor4-g3.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor5-g0/Authority_www.vendor5.fr> ; si:subweb <urn:dataset:vendor5-g0> ;
+    si:schema <shapes/vendor5-g0.shexj> ; si:targets <targets/vendor5-g0.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor5-g1/Authority_www.vendor5.fr> ; si:subweb <urn:dataset:vendor5-g1> ;
+    si:schema <shapes/vendor5-g1.shexj> ; si:targets <targets/vendor5-g1.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor5-g2/Authority_www.vendor5.fr> ; si:subweb <urn:dataset:vendor5-g2> ;
+    si:schema <shapes/vendor5-g2.shexj> ; si:targets <targets/vendor5-g2.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor5-g3/Authority_www.vendor5.fr> ; si:subweb <urn:dataset:vendor5-g3> ;
+    si:schema <shapes/vendor5-g3.shexj> ; si:targets <targets/vendor5-g3.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor6-g0/Authority_www.vendor6.fr> ; si:subweb <urn:dataset:vendor6-g0> ;
+    si:schema <shapes/vendor6-g0.shexj> ; si:targets <targets/vendor6-g0.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor6-g1/Authority_www.vendor6.fr> ; si:subweb <urn:dataset:vendor6-g1> ;
+    si:schema <shapes/vendor6-g1.shexj> ; si:targets <targets/vendor6-g1.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor6-g2/Authority_www.vendor6.fr> ; si:subweb <urn:dataset:vendor6-g2> ;
+    si:schema <shapes/vendor6-g2.shexj> ; si:targets <targets/vendor6-g2.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor6-g3/Authority_www.vendor6.fr> ; si:subweb <urn:dataset:vendor6-g3> ;
+    si:schema <shapes/vendor6-g3.shexj> ; si:targets <targets/vendor6-g3.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor7-g0/Authority_www.vendor7.fr> ; si:subweb <urn:dataset:vendor7-g0> ;
+    si:schema <shapes/vendor7-g0.shexj> ; si:targets <targets/vendor7-g0.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor7-g1/Authority_www.vendor7.fr> ; si:subweb <urn:dataset:vendor7-g1> ;
+    si:schema <shapes/vendor7-g1.shexj> ; si:targets <targets/vendor7-g1.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor7-g2/Authority_www.vendor7.fr> ; si:subweb <urn:dataset:vendor7-g2> ;
+    si:schema <shapes/vendor7-g2.shexj> ; si:targets <targets/vendor7-g2.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor7-g3/Authority_www.vendor7.fr> ; si:subweb <urn:dataset:vendor7-g3> ;
+    si:schema <shapes/vendor7-g3.shexj> ; si:targets <targets/vendor7-g3.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor8-g0/Authority_www.vendor8.fr> ; si:subweb <urn:dataset:vendor8-g0> ;
+    si:schema <shapes/vendor8-g0.shexj> ; si:targets <targets/vendor8-g0.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor8-g1/Authority_www.vendor8.fr> ; si:subweb <urn:dataset:vendor8-g1> ;
+    si:schema <shapes/vendor8-g1.shexj> ; si:targets <targets/vendor8-g1.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor8-g2/Authority_www.vendor8.fr> ; si:subweb <urn:dataset:vendor8-g2> ;
+    si:schema <shapes/vendor8-g2.shexj> ; si:targets <targets/vendor8-g2.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor8-g3/Authority_www.vendor8.fr> ; si:subweb <urn:dataset:vendor8-g3> ;
+    si:schema <shapes/vendor8-g3.shexj> ; si:targets <targets/vendor8-g3.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor9-g0/Authority_www.vendor9.fr> ; si:subweb <urn:dataset:vendor9-g0> ;
+    si:schema <shapes/vendor9-g0.shexj> ; si:targets <targets/vendor9-g0.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor9-g1/Authority_www.vendor9.fr> ; si:subweb <urn:dataset:vendor9-g1> ;
+    si:schema <shapes/vendor9-g1.shexj> ; si:targets <targets/vendor9-g1.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor9-g2/Authority_www.vendor9.fr> ; si:subweb <urn:dataset:vendor9-g2> ;
+    si:schema <shapes/vendor9-g2.shexj> ; si:targets <targets/vendor9-g2.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor9-g3/Authority_www.vendor9.fr> ; si:subweb <urn:dataset:vendor9-g3> ;
+    si:schema <shapes/vendor9-g3.shexj> ; si:targets <targets/vendor9-g3.targets.json> ] ;
+  si:reach [ a si:Reach ; si:created "2026-12-10T08:59:51.424Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ; si:errors 0
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite0-g0/Authority_www.ratingsite0.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:c5a8f1609786542e> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite0-g0/Authority_www.ratingsite0.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite0-g0/Authority_www.ratingsite0.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite0-g1/Authority_www.ratingsite0.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:c5a8f1609786542e> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite0-g1/Authority_www.ratingsite0.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite0-g1/Authority_www.ratingsite0.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite0-g2/Authority_www.ratingsite0.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:c5a8f1609786542e> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite0-g2/Authority_www.ratingsite0.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite0-g2/Authority_www.ratingsite0.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite0-g3/Authority_www.ratingsite0.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:c5a8f1609786542e> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite0-g3/Authority_www.ratingsite0.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite0-g3/Authority_www.ratingsite0.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite1-g0/Authority_www.ratingsite1.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:e1937e280e04a687> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite1-g0/Authority_www.ratingsite1.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite1-g0/Authority_www.ratingsite1.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite1-g1/Authority_www.ratingsite1.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:e1937e280e04a687> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite1-g1/Authority_www.ratingsite1.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite1-g1/Authority_www.ratingsite1.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite1-g2/Authority_www.ratingsite1.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:e1937e280e04a687> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite1-g2/Authority_www.ratingsite1.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite1-g2/Authority_www.ratingsite1.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite1-g3/Authority_www.ratingsite1.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:e1937e280e04a687> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite1-g3/Authority_www.ratingsite1.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite1-g3/Authority_www.ratingsite1.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite2-g0/Authority_www.ratingsite2.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:a1f97098c5ff88ed> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite2-g0/Authority_www.ratingsite2.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite2-g0/Authority_www.ratingsite2.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite2-g1/Authority_www.ratingsite2.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:a1f97098c5ff88ed> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite2-g1/Authority_www.ratingsite2.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite2-g1/Authority_www.ratingsite2.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite2-g2/Authority_www.ratingsite2.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:a1f97098c5ff88ed> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite2-g2/Authority_www.ratingsite2.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite2-g2/Authority_www.ratingsite2.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite2-g3/Authority_www.ratingsite2.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:a1f97098c5ff88ed> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite2-g3/Authority_www.ratingsite2.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite2-g3/Authority_www.ratingsite2.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite3-g0/Authority_www.ratingsite3.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:936ead8f8a93d7c3> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite3-g0/Authority_www.ratingsite3.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite3-g0/Authority_www.ratingsite3.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite3-g1/Authority_www.ratingsite3.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:936ead8f8a93d7c3> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite3-g1/Authority_www.ratingsite3.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite3-g1/Authority_www.ratingsite3.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite3-g2/Authority_www.ratingsite3.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:936ead8f8a93d7c3> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite3-g2/Authority_www.ratingsite3.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite3-g2/Authority_www.ratingsite3.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite3-g3/Authority_www.ratingsite3.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:936ead8f8a93d7c3> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite3-g3/Authority_www.ratingsite3.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite3-g3/Authority_www.ratingsite3.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite4-g0/Authority_www.ratingsite4.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:1d2143bb0e5bd9a9> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite4-g0/Authority_www.ratingsite4.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite4-g0/Authority_www.ratingsite4.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite4-g1/Authority_www.ratingsite4.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:1d2143bb0e5bd9a9> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite4-g1/Authority_www.ratingsite4.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite4-g1/Authority_www.ratingsite4.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite4-g2/Authority_www.ratingsite4.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:1d2143bb0e5bd9a9> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite4-g2/Authority_www.ratingsite4.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite4-g2/Authority_www.ratingsite4.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite4-g3/Authority_www.ratingsite4.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:1d2143bb0e5bd9a9> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite4-g3/Authority_www.ratingsite4.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite4-g3/Authority_www.ratingsite4.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite5-g0/Authority_www.ratingsite5.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:92b19ccd8d1421f4> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite5-g0/Authority_www.ratingsite5.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite5-g0/Authority_www.ratingsite5.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite5-g1/Authority_www.ratingsite5.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:92b19ccd8d1421f4> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite5-g1/Authority_www.ratingsite5.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite5-g1/Authority_www.ratingsite5.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite5-g2/Authority_www.ratingsite5.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:92b19ccd8d1421f4> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite5-g2/Authority_www.ratingsite5.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite5-g2/Authority_www.ratingsite5.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite5-g3/Authority_www.ratingsite5.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:92b19ccd8d1421f4> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite5-g3/Authority_www.ratingsite5.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite5-g3/Authority_www.ratingsite5.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite6-g0/Authority_www.ratingsite6.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:a5781a22175a2259> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite6-g0/Authority_www.ratingsite6.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite6-g0/Authority_www.ratingsite6.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite6-g1/Authority_www.ratingsite6.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:a5781a22175a2259> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite6-g1/Authority_www.ratingsite6.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite6-g1/Authority_www.ratingsite6.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite6-g2/Authority_www.ratingsite6.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:a5781a22175a2259> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite6-g2/Authority_www.ratingsite6.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite6-g2/Authority_www.ratingsite6.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite6-g3/Authority_www.ratingsite6.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:a5781a22175a2259> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite6-g3/Authority_www.ratingsite6.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite6-g3/Authority_www.ratingsite6.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite7-g0/Authority_www.ratingsite7.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:bf4c6640428b7457> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite7-g0/Authority_www.ratingsite7.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite7-g0/Authority_www.ratingsite7.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite7-g1/Authority_www.ratingsite7.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:bf4c6640428b7457> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite7-g1/Authority_www.ratingsite7.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite7-g1/Authority_www.ratingsite7.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite7-g2/Authority_www.ratingsite7.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:bf4c6640428b7457> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite7-g2/Authority_www.ratingsite7.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite7-g2/Authority_www.ratingsite7.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite7-g3/Authority_www.ratingsite7.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:bf4c6640428b7457> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite7-g3/Authority_www.ratingsite7.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite7-g3/Authority_www.ratingsite7.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite8-g0/Authority_www.ratingsite8.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:84785f99fc0f821c> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite8-g0/Authority_www.ratingsite8.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite8-g0/Authority_www.ratingsite8.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite8-g1/Authority_www.ratingsite8.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:84785f99fc0f821c> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite8-g1/Authority_www.ratingsite8.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite8-g1/Authority_www.ratingsite8.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite8-g2/Authority_www.ratingsite8.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:84785f99fc0f821c> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite8-g2/Authority_www.ratingsite8.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite8-g2/Authority_www.ratingsite8.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite8-g3/Authority_www.ratingsite8.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:84785f99fc0f821c> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite8-g3/Authority_www.ratingsite8.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite8-g3/Authority_www.ratingsite8.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite9-g0/Authority_www.ratingsite9.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:edb26b30e415bf15> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite9-g0/Authority_www.ratingsite9.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite9-g0/Authority_www.ratingsite9.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite9-g1/Authority_www.ratingsite9.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:edb26b30e415bf15> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite9-g1/Authority_www.ratingsite9.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite9-g1/Authority_www.ratingsite9.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite9-g2/Authority_www.ratingsite9.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:edb26b30e415bf15> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite9-g2/Authority_www.ratingsite9.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite9-g2/Authority_www.ratingsite9.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite9-g3/Authority_www.ratingsite9.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:edb26b30e415bf15> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite9-g3/Authority_www.ratingsite9.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/ratingsite9-g3/Authority_www.ratingsite9.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor0-g0/Authority_www.vendor0.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:5b39923683003abb> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor0-g0/Authority_www.vendor0.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor0-g0/Authority_www.vendor0.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor0-g1/Authority_www.vendor0.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:5b39923683003abb> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor0-g1/Authority_www.vendor0.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor0-g1/Authority_www.vendor0.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor0-g2/Authority_www.vendor0.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:5b39923683003abb> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor0-g2/Authority_www.vendor0.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor0-g2/Authority_www.vendor0.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor0-g3/Authority_www.vendor0.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:5b39923683003abb> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor0-g3/Authority_www.vendor0.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor0-g3/Authority_www.vendor0.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor1-g0/Authority_www.vendor1.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:833ecbf6ba0801fd> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor1-g0/Authority_www.vendor1.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor1-g0/Authority_www.vendor1.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor1-g1/Authority_www.vendor1.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:833ecbf6ba0801fd> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor1-g1/Authority_www.vendor1.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor1-g1/Authority_www.vendor1.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor1-g2/Authority_www.vendor1.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:833ecbf6ba0801fd> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor1-g2/Authority_www.vendor1.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor1-g2/Authority_www.vendor1.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor1-g3/Authority_www.vendor1.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:833ecbf6ba0801fd> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor1-g3/Authority_www.vendor1.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor1-g3/Authority_www.vendor1.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor2-g0/Authority_www.vendor2.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:7049bbca9a44cd71> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor2-g0/Authority_www.vendor2.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor2-g0/Authority_www.vendor2.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor2-g1/Authority_www.vendor2.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:7049bbca9a44cd71> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor2-g1/Authority_www.vendor2.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor2-g1/Authority_www.vendor2.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor2-g2/Authority_www.vendor2.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:7049bbca9a44cd71> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor2-g2/Authority_www.vendor2.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor2-g2/Authority_www.vendor2.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor2-g3/Authority_www.vendor2.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:7049bbca9a44cd71> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor2-g3/Authority_www.vendor2.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor2-g3/Authority_www.vendor2.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor3-g0/Authority_www.vendor3.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:c669d062927850f2> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor3-g0/Authority_www.vendor3.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor3-g0/Authority_www.vendor3.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor3-g1/Authority_www.vendor3.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:c669d062927850f2> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor3-g1/Authority_www.vendor3.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor3-g1/Authority_www.vendor3.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor3-g2/Authority_www.vendor3.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:c669d062927850f2> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor3-g2/Authority_www.vendor3.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor3-g2/Authority_www.vendor3.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor3-g3/Authority_www.vendor3.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:c669d062927850f2> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor3-g3/Authority_www.vendor3.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor3-g3/Authority_www.vendor3.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor4-g0/Authority_www.vendor4.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:f1edb9f1dbdb9f6b> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor4-g0/Authority_www.vendor4.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor4-g0/Authority_www.vendor4.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor4-g1/Authority_www.vendor4.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:f1edb9f1dbdb9f6b> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor4-g1/Authority_www.vendor4.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor4-g1/Authority_www.vendor4.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor4-g2/Authority_www.vendor4.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:f1edb9f1dbdb9f6b> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor4-g2/Authority_www.vendor4.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor4-g2/Authority_www.vendor4.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor4-g3/Authority_www.vendor4.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:f1edb9f1dbdb9f6b> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor4-g3/Authority_www.vendor4.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor4-g3/Authority_www.vendor4.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor5-g0/Authority_www.vendor5.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:d0ee7c31cdec0691> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor5-g0/Authority_www.vendor5.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor5-g0/Authority_www.vendor5.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor5-g1/Authority_www.vendor5.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:d0ee7c31cdec0691> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor5-g1/Authority_www.vendor5.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor5-g1/Authority_www.vendor5.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor5-g2/Authority_www.vendor5.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:d0ee7c31cdec0691> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor5-g2/Authority_www.vendor5.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor5-g2/Authority_www.vendor5.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor5-g3/Authority_www.vendor5.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:d0ee7c31cdec0691> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor5-g3/Authority_www.vendor5.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor5-g3/Authority_www.vendor5.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor6-g0/Authority_www.vendor6.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:8372c2d8d0310ebe> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor6-g0/Authority_www.vendor6.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor6-g0/Authority_www.vendor6.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor6-g1/Authority_www.vendor6.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:8372c2d8d0310ebe> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor6-g1/Authority_www.vendor6.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor6-g1/Authority_www.vendor6.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor6-g2/Authority_www.vendor6.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:8372c2d8d0310ebe> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor6-g2/Authority_www.vendor6.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor6-g2/Authority_www.vendor6.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor6-g3/Authority_www.vendor6.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:8372c2d8d0310ebe> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor6-g3/Authority_www.vendor6.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor6-g3/Authority_www.vendor6.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor7-g0/Authority_www.vendor7.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:e6903f8678d4c144> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor7-g0/Authority_www.vendor7.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor7-g0/Authority_www.vendor7.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor7-g1/Authority_www.vendor7.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:e6903f8678d4c144> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor7-g1/Authority_www.vendor7.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor7-g1/Authority_www.vendor7.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor7-g2/Authority_www.vendor7.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:e6903f8678d4c144> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor7-g2/Authority_www.vendor7.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor7-g2/Authority_www.vendor7.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor7-g3/Authority_www.vendor7.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:e6903f8678d4c144> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor7-g3/Authority_www.vendor7.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor7-g3/Authority_www.vendor7.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor8-g0/Authority_www.vendor8.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:f0816a9c760c9152> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor8-g0/Authority_www.vendor8.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor8-g0/Authority_www.vendor8.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor8-g1/Authority_www.vendor8.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:f0816a9c760c9152> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor8-g1/Authority_www.vendor8.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor8-g1/Authority_www.vendor8.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor8-g2/Authority_www.vendor8.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:f0816a9c760c9152> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor8-g2/Authority_www.vendor8.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor8-g2/Authority_www.vendor8.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor8-g3/Authority_www.vendor8.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:f0816a9c760c9152> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor8-g3/Authority_www.vendor8.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor8-g3/Authority_www.vendor8.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor9-g0/Authority_www.vendor9.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:4a013ecc69beb3f3> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor9-g0/Authority_www.vendor9.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor9-g0/Authority_www.vendor9.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor9-g1/Authority_www.vendor9.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:4a013ecc69beb3f3> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor9-g1/Authority_www.vendor9.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor9-g1/Authority_www.vendor9.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor9-g2/Authority_www.vendor9.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:4a013ecc69beb3f3> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor9-g2/Authority_www.vendor9.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor9-g2/Authority_www.vendor9.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor9-g3/Authority_www.vendor9.fr> ; si:predicate <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; si:region <urn:sass:region:4a013ecc69beb3f3> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor9-g3/Authority_www.vendor9.fr> ; si:predicate <http://www.w3.org/2002/07/owl#sameAs> ]
+    ; si:entry [ si:shape <http://example.org/shapes/vendor9-g3/Authority_www.vendor9.fr> ; si:predicate <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> ]
+  ] .

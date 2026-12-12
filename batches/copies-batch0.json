@@ -1,0 +1,11 @@
+{
+  "sources": 20,
+  "entities": 77888,
+  "copies": 339460,
+  "copies_without_link": 0,
+  "naming_violations": 0,
+  "partial_entities": 0,
+  "conflicting_entities": 0,
+  "producer_mismatches": 0,
+  "examples": {}
+}

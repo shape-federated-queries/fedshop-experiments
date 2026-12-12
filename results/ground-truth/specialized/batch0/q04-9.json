@@ -1,0 +1,141 @@
+{
+  "query": "q04-9",
+  "source": "queries/q04-9.sparql",
+  "constants": {},
+  "endpoints": {
+    "ratingsite0-g0": "urn:dataset:ratingsite0-g0",
+    "ratingsite0-g1": "urn:dataset:ratingsite0-g1",
+    "ratingsite0-g2": "urn:dataset:ratingsite0-g2",
+    "ratingsite0-g3": "urn:dataset:ratingsite0-g3",
+    "ratingsite1-g0": "urn:dataset:ratingsite1-g0",
+    "ratingsite1-g1": "urn:dataset:ratingsite1-g1",
+    "ratingsite1-g2": "urn:dataset:ratingsite1-g2",
+    "ratingsite1-g3": "urn:dataset:ratingsite1-g3",
+    "ratingsite2-g0": "urn:dataset:ratingsite2-g0",
+    "ratingsite2-g1": "urn:dataset:ratingsite2-g1",
+    "ratingsite2-g2": "urn:dataset:ratingsite2-g2",
+    "ratingsite2-g3": "urn:dataset:ratingsite2-g3",
+    "ratingsite3-g0": "urn:dataset:ratingsite3-g0",
+    "ratingsite3-g1": "urn:dataset:ratingsite3-g1",
+    "ratingsite3-g2": "urn:dataset:ratingsite3-g2",
+    "ratingsite3-g3": "urn:dataset:ratingsite3-g3",
+    "ratingsite4-g0": "urn:dataset:ratingsite4-g0",
+    "ratingsite4-g1": "urn:dataset:ratingsite4-g1",
+    "ratingsite4-g2": "urn:dataset:ratingsite4-g2",
+    "ratingsite4-g3": "urn:dataset:ratingsite4-g3",
+    "ratingsite5-g0": "urn:dataset:ratingsite5-g0",
+    "ratingsite5-g1": "urn:dataset:ratingsite5-g1",
+    "ratingsite5-g2": "urn:dataset:ratingsite5-g2",
+    "ratingsite5-g3": "urn:dataset:ratingsite5-g3",
+    "ratingsite6-g0": "urn:dataset:ratingsite6-g0",
+    "ratingsite6-g1": "urn:dataset:ratingsite6-g1",
+    "ratingsite6-g2": "urn:dataset:ratingsite6-g2",
+    "ratingsite6-g3": "urn:dataset:ratingsite6-g3",
+    "ratingsite7-g0": "urn:dataset:ratingsite7-g0",
+    "ratingsite7-g1": "urn:dataset:ratingsite7-g1",
+    "ratingsite7-g2": "urn:dataset:ratingsite7-g2",
+    "ratingsite7-g3": "urn:dataset:ratingsite7-g3",
+    "ratingsite8-g0": "urn:dataset:ratingsite8-g0",
+    "ratingsite8-g1": "urn:dataset:ratingsite8-g1",
+    "ratingsite8-g2": "urn:dataset:ratingsite8-g2",
+    "ratingsite8-g3": "urn:dataset:ratingsite8-g3",
+    "ratingsite9-g0": "urn:dataset:ratingsite9-g0",
+    "ratingsite9-g1": "urn:dataset:ratingsite9-g1",
+    "ratingsite9-g2": "urn:dataset:ratingsite9-g2",
+    "ratingsite9-g3": "urn:dataset:ratingsite9-g3",
+    "vendor0-g0": "urn:dataset:vendor0-g0",
+    "vendor0-g1": "urn:dataset:vendor0-g1",
+    "vendor0-g2": "urn:dataset:vendor0-g2",
+    "vendor0-g3": "urn:dataset:vendor0-g3",
+    "vendor1-g0": "urn:dataset:vendor1-g0",
+    "vendor1-g1": "urn:dataset:vendor1-g1",
+    "vendor1-g2": "urn:dataset:vendor1-g2",
+    "vendor1-g3": "urn:dataset:vendor1-g3",
+    "vendor2-g0": "urn:dataset:vendor2-g0",
+    "vendor2-g1": "urn:dataset:vendor2-g1",
+    "vendor2-g2": "urn:dataset:vendor2-g2",
+    "vendor2-g3": "urn:dataset:vendor2-g3",
+    "vendor3-g0": "urn:dataset:vendor3-g0",
+    "vendor3-g1": "urn:dataset:vendor3-g1",
+    "vendor3-g2": "urn:dataset:vendor3-g2",
+    "vendor3-g3": "urn:dataset:vendor3-g3",
+    "vendor4-g0": "urn:dataset:vendor4-g0",
+    "vendor4-g1": "urn:dataset:vendor4-g1",
+    "vendor4-g2": "urn:dataset:vendor4-g2",
+    "vendor4-g3": "urn:dataset:vendor4-g3",
+    "vendor5-g0": "urn:dataset:vendor5-g0",
+    "vendor5-g1": "urn:dataset:vendor5-g1",
+    "vendor5-g2": "urn:dataset:vendor5-g2",
+    "vendor5-g3": "urn:dataset:vendor5-g3",
+    "vendor6-g0": "urn:dataset:vendor6-g0",
+    "vendor6-g1": "urn:dataset:vendor6-g1",
+    "vendor6-g2": "urn:dataset:vendor6-g2",
+    "vendor6-g3": "urn:dataset:vendor6-g3",
+    "vendor7-g0": "urn:dataset:vendor7-g0",
+    "vendor7-g1": "urn:dataset:vendor7-g1",
+    "vendor7-g2": "urn:dataset:vendor7-g2",
+    "vendor7-g3": "urn:dataset:vendor7-g3",
+    "vendor8-g0": "urn:dataset:vendor8-g0",
+    "vendor8-g1": "urn:dataset:vendor8-g1",
+    "vendor8-g2": "urn:dataset:vendor8-g2",
+    "vendor8-g3": "urn:dataset:vendor8-g3",
+    "vendor9-g0": "urn:dataset:vendor9-g0",
+    "vendor9-g1": "urn:dataset:vendor9-g1",
+    "vendor9-g2": "urn:dataset:vendor9-g2",
+    "vendor9-g3": "urn:dataset:vendor9-g3"
+  },
+  "answers": [
+    {
+      "product": "<http://www.ratingsite2.fr/g3/Product72250>",
+      "label": "\"reamed\"",
+      "propertyTextual": "\"pony's pounces Np bunk's\""
+    }
+  ],
+  "has_limit": true,
+  "answers_without_limit": [
+    {
+      "product": "<http://www.ratingsite2.fr/g3/Product72250>",
+      "label": "\"reamed\"",
+      "propertyTextual": "\"pony's pounces Np bunk's\""
+    }
+  ],
+  "solutions": 2,
+  "relevant_sources": {
+    "?localProductFeature1 <http://www.w3.org/2002/07/owl#sameAs> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/ProductFeature22368>": [
+      "urn:dataset:ratingsite2-g3"
+    ],
+    "?localProductFeature2 <http://www.w3.org/2002/07/owl#sameAs> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/ProductFeature24662>": [
+      "urn:dataset:ratingsite2-g3"
+    ],
+    "?localProductType <http://www.w3.org/2002/07/owl#sameAs> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/ProductType412>": [
+      "urn:dataset:ratingsite2-g3"
+    ],
+    "?product <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?localProductType": [
+      "urn:dataset:ratingsite2-g3"
+    ],
+    "?product <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productFeature> ?localProductFeature1": [
+      "urn:dataset:ratingsite2-g3"
+    ],
+    "?product <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productFeature> ?localProductFeature2": [
+      "urn:dataset:ratingsite2-g3"
+    ],
+    "?product <http://www.w3.org/2000/01/rdf-schema#label> ?label": [
+      "urn:dataset:ratingsite2-g3"
+    ],
+    "?product <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyNumeric1> ?p1": [
+      "urn:dataset:ratingsite2-g3"
+    ],
+    "?product <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyTextual1> ?propertyTextual": [
+      "urn:dataset:ratingsite2-g3"
+    ],
+    "?localProductFeature3 <http://www.w3.org/2002/07/owl#sameAs> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/ProductFeature14348>": [
+      "urn:dataset:ratingsite2-g3"
+    ],
+    "?product <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productFeature> ?localProductFeature3": [
+      "urn:dataset:ratingsite2-g3"
+    ],
+    "?product <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyNumeric2> ?p2": [
+      "urn:dataset:ratingsite2-g3"
+    ]
+  }
+}

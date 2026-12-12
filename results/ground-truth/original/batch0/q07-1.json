@@ -1,0 +1,90 @@
+{
+  "query": "q07-1",
+  "source": "queries/q07-1.sparql",
+  "constants": {},
+  "endpoints": {
+    "ratingsite0": "urn:dataset:ratingsite0",
+    "ratingsite1": "urn:dataset:ratingsite1",
+    "ratingsite2": "urn:dataset:ratingsite2",
+    "ratingsite3": "urn:dataset:ratingsite3",
+    "ratingsite4": "urn:dataset:ratingsite4",
+    "ratingsite5": "urn:dataset:ratingsite5",
+    "ratingsite6": "urn:dataset:ratingsite6",
+    "ratingsite7": "urn:dataset:ratingsite7",
+    "ratingsite8": "urn:dataset:ratingsite8",
+    "ratingsite9": "urn:dataset:ratingsite9",
+    "vendor0": "urn:dataset:vendor0",
+    "vendor1": "urn:dataset:vendor1",
+    "vendor2": "urn:dataset:vendor2",
+    "vendor3": "urn:dataset:vendor3",
+    "vendor4": "urn:dataset:vendor4",
+    "vendor5": "urn:dataset:vendor5",
+    "vendor6": "urn:dataset:vendor6",
+    "vendor7": "urn:dataset:vendor7",
+    "vendor8": "urn:dataset:vendor8",
+    "vendor9": "urn:dataset:vendor9"
+  },
+  "answers": [
+    {
+      "productLabel": "\"bleaches\"",
+      "review": "<http://www.ratingsite2.fr/Review9926>",
+      "revTitle": "\"paralyses loaned Lewis\"@en",
+      "reviewer": "<http://www.ratingsite2.fr/Person169>",
+      "revName": "\"MICHELLE\"",
+      "rating1": "\"3\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "rating2": "\"4\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    }
+  ],
+  "has_limit": false,
+  "answers_without_limit": [
+    {
+      "productLabel": "\"bleaches\"",
+      "review": "<http://www.ratingsite2.fr/Review9926>",
+      "revTitle": "\"paralyses loaned Lewis\"@en",
+      "reviewer": "<http://www.ratingsite2.fr/Person169>",
+      "revName": "\"MICHELLE\"",
+      "rating1": "\"3\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "rating2": "\"4\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    }
+  ],
+  "solutions": 1,
+  "relevant_sources": {
+    "?localProduct <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Product>": [
+      "urn:dataset:ratingsite2"
+    ],
+    "?localProduct <http://www.w3.org/2002/07/owl#sameAs> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Product145965>": [
+      "urn:dataset:ratingsite2"
+    ],
+    "?localProduct <http://www.w3.org/2000/01/rdf-schema#label> ?productLabel": [
+      "urn:dataset:ratingsite2"
+    ],
+    "?vendor <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> <http://downlode.org/rdf/iso-3166/countries#FR>": [],
+    "?offerProduct <http://www.w3.org/2002/07/owl#sameAs> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Product145965>": [],
+    "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/vendor> ?vendor": [],
+    "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/product> ?offerProduct": [],
+    "?vendor <http://www.w3.org/2000/01/rdf-schema#label> ?vendorTitle": [],
+    "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/price> ?price": [],
+    "?offer <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/validTo> ?date": [],
+    "?reviewProduct <http://www.w3.org/2002/07/owl#sameAs> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Product145965>": [
+      "urn:dataset:ratingsite2"
+    ],
+    "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/reviewFor> ?reviewProduct": [
+      "urn:dataset:ratingsite2"
+    ],
+    "?review <http://purl.org/stuff/rev#reviewer> ?reviewer": [
+      "urn:dataset:ratingsite2"
+    ],
+    "?review <http://purl.org/dc/elements/1.1/title> ?revTitle": [
+      "urn:dataset:ratingsite2"
+    ],
+    "?reviewer <http://xmlns.com/foaf/0.1/name> ?revName": [
+      "urn:dataset:ratingsite2"
+    ],
+    "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating1> ?rating1": [
+      "urn:dataset:ratingsite2"
+    ],
+    "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating2> ?rating2": [
+      "urn:dataset:ratingsite2"
+    ]
+  }
+}

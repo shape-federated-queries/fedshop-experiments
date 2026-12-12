@@ -1,0 +1,17 @@
+# Fetch the original FedShop200 on the node, detached: the Zenodo files checked against their MD5,
+# the 200 sources extracted, and their manifest. The laptop can be closed; follow with
+# `make progress STEP=fetch`, then `make fetch-results`. Run with `make fetch`.
+- name: Fetch the original FedShop200
+  hosts: prep
+  gather_facts: true
+  tasks:
+    - name: Stop while the LargeRDFBench benchmark runs
+      ansible.builtin.include_tasks: tasks/guard.yml
+
+    - name: Start the fetch detached
+      ansible.builtin.include_tasks: tasks/start_detached.yml
+      vars:
+        step: fetch
+        step_args: >-
+          {{ fedshop_dir | quote }} {{ (fedshop_dir + '/status/fetch') | quote }} {{ zenodo_record }}
+          {% for file, md5 in zenodo_files.items() %}{{ file }}={{ md5 }} {% endfor %}

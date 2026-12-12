@@ -1,0 +1,11 @@
+<http://www.ratingsite0.fr/RatingSite0>	<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>	<http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/RatingSite>	<http://www.ratingsite0.fr/> . 
+<http://www.ratingsite0.fr/Person4>	<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>	<http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Person>	<http://www.ratingsite0.fr/> . 
+<http://www.ratingsite0.fr/Person4>	<http://xmlns.com/foaf/0.1/name>	"Ann"	<http://www.ratingsite0.fr/> . 
+<http://www.ratingsite0.fr/Review9>	<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>	<http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Review>	<http://www.ratingsite0.fr/> . 
+<http://www.ratingsite0.fr/Review9>	<http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/reviewFor>	<http://www.ratingsite0.fr/Product5>	<http://www.ratingsite0.fr/> . 
+<http://www.ratingsite0.fr/Review9>	<http://purl.org/stuff/rev#reviewer>	<http://www.ratingsite0.fr/Person4>	<http://www.ratingsite0.fr/> . 
+<http://www.ratingsite0.fr/Review9>	<http://purl.org/dc/elements/1.1/title>	"Good"@en	<http://www.ratingsite0.fr/> . 
+<http://www.ratingsite0.fr/Product5>	<http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/producer>	<http://www.ratingsite0.fr/Producer2>	<http://www.ratingsite0.fr/> . 
+<http://www.ratingsite0.fr/Product5>	<http://www.w3.org/2000/01/rdf-schema#label>	"Phone"	<http://www.ratingsite0.fr/> . 
+<http://www.ratingsite0.fr/Product5>	<http://www.w3.org/2002/07/owl#sameAs>	<http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Product5>	<http://www.ratingsite0.fr/> . 
+<http://www.ratingsite0.fr/Producer2>	<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>	<http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Producer>	<http://www.ratingsite0.fr/> . 

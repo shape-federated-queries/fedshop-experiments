@@ -1,0 +1,375 @@
+{
+  "query": "q02-4",
+  "source": "queries/q02-4.sparql",
+  "constants": {},
+  "endpoints": {
+    "ratingsite0-g0": "urn:dataset:ratingsite0-g0",
+    "ratingsite0-g1": "urn:dataset:ratingsite0-g1",
+    "ratingsite0-g2": "urn:dataset:ratingsite0-g2",
+    "ratingsite0-g3": "urn:dataset:ratingsite0-g3",
+    "ratingsite1-g0": "urn:dataset:ratingsite1-g0",
+    "ratingsite1-g1": "urn:dataset:ratingsite1-g1",
+    "ratingsite1-g2": "urn:dataset:ratingsite1-g2",
+    "ratingsite1-g3": "urn:dataset:ratingsite1-g3",
+    "ratingsite2-g0": "urn:dataset:ratingsite2-g0",
+    "ratingsite2-g1": "urn:dataset:ratingsite2-g1",
+    "ratingsite2-g2": "urn:dataset:ratingsite2-g2",
+    "ratingsite2-g3": "urn:dataset:ratingsite2-g3",
+    "ratingsite3-g0": "urn:dataset:ratingsite3-g0",
+    "ratingsite3-g1": "urn:dataset:ratingsite3-g1",
+    "ratingsite3-g2": "urn:dataset:ratingsite3-g2",
+    "ratingsite3-g3": "urn:dataset:ratingsite3-g3",
+    "ratingsite4-g0": "urn:dataset:ratingsite4-g0",
+    "ratingsite4-g1": "urn:dataset:ratingsite4-g1",
+    "ratingsite4-g2": "urn:dataset:ratingsite4-g2",
+    "ratingsite4-g3": "urn:dataset:ratingsite4-g3",
+    "ratingsite5-g0": "urn:dataset:ratingsite5-g0",
+    "ratingsite5-g1": "urn:dataset:ratingsite5-g1",
+    "ratingsite5-g2": "urn:dataset:ratingsite5-g2",
+    "ratingsite5-g3": "urn:dataset:ratingsite5-g3",
+    "ratingsite6-g0": "urn:dataset:ratingsite6-g0",
+    "ratingsite6-g1": "urn:dataset:ratingsite6-g1",
+    "ratingsite6-g2": "urn:dataset:ratingsite6-g2",
+    "ratingsite6-g3": "urn:dataset:ratingsite6-g3",
+    "ratingsite7-g0": "urn:dataset:ratingsite7-g0",
+    "ratingsite7-g1": "urn:dataset:ratingsite7-g1",
+    "ratingsite7-g2": "urn:dataset:ratingsite7-g2",
+    "ratingsite7-g3": "urn:dataset:ratingsite7-g3",
+    "ratingsite8-g0": "urn:dataset:ratingsite8-g0",
+    "ratingsite8-g1": "urn:dataset:ratingsite8-g1",
+    "ratingsite8-g2": "urn:dataset:ratingsite8-g2",
+    "ratingsite8-g3": "urn:dataset:ratingsite8-g3",
+    "ratingsite9-g0": "urn:dataset:ratingsite9-g0",
+    "ratingsite9-g1": "urn:dataset:ratingsite9-g1",
+    "ratingsite9-g2": "urn:dataset:ratingsite9-g2",
+    "ratingsite9-g3": "urn:dataset:ratingsite9-g3",
+    "vendor0-g0": "urn:dataset:vendor0-g0",
+    "vendor0-g1": "urn:dataset:vendor0-g1",
+    "vendor0-g2": "urn:dataset:vendor0-g2",
+    "vendor0-g3": "urn:dataset:vendor0-g3",
+    "vendor1-g0": "urn:dataset:vendor1-g0",
+    "vendor1-g1": "urn:dataset:vendor1-g1",
+    "vendor1-g2": "urn:dataset:vendor1-g2",
+    "vendor1-g3": "urn:dataset:vendor1-g3",
+    "vendor2-g0": "urn:dataset:vendor2-g0",
+    "vendor2-g1": "urn:dataset:vendor2-g1",
+    "vendor2-g2": "urn:dataset:vendor2-g2",
+    "vendor2-g3": "urn:dataset:vendor2-g3",
+    "vendor3-g0": "urn:dataset:vendor3-g0",
+    "vendor3-g1": "urn:dataset:vendor3-g1",
+    "vendor3-g2": "urn:dataset:vendor3-g2",
+    "vendor3-g3": "urn:dataset:vendor3-g3",
+    "vendor4-g0": "urn:dataset:vendor4-g0",
+    "vendor4-g1": "urn:dataset:vendor4-g1",
+    "vendor4-g2": "urn:dataset:vendor4-g2",
+    "vendor4-g3": "urn:dataset:vendor4-g3",
+    "vendor5-g0": "urn:dataset:vendor5-g0",
+    "vendor5-g1": "urn:dataset:vendor5-g1",
+    "vendor5-g2": "urn:dataset:vendor5-g2",
+    "vendor5-g3": "urn:dataset:vendor5-g3",
+    "vendor6-g0": "urn:dataset:vendor6-g0",
+    "vendor6-g1": "urn:dataset:vendor6-g1",
+    "vendor6-g2": "urn:dataset:vendor6-g2",
+    "vendor6-g3": "urn:dataset:vendor6-g3",
+    "vendor7-g0": "urn:dataset:vendor7-g0",
+    "vendor7-g1": "urn:dataset:vendor7-g1",
+    "vendor7-g2": "urn:dataset:vendor7-g2",
+    "vendor7-g3": "urn:dataset:vendor7-g3",
+    "vendor8-g0": "urn:dataset:vendor8-g0",
+    "vendor8-g1": "urn:dataset:vendor8-g1",
+    "vendor8-g2": "urn:dataset:vendor8-g2",
+    "vendor8-g3": "urn:dataset:vendor8-g3",
+    "vendor9-g0": "urn:dataset:vendor9-g0",
+    "vendor9-g1": "urn:dataset:vendor9-g1",
+    "vendor9-g2": "urn:dataset:vendor9-g2",
+    "vendor9-g3": "urn:dataset:vendor9-g3"
+  },
+  "answers": [
+    {
+      "label": "\"rightfulness\"",
+      "comment": "\"diurnal deregulating witch's quake's Moliere's shrill fathead separating Iroquois's uninterested hypodermic purports assails Jacques's diode's Montesquieu soldiered depository's unseat Knoxville excerpts Concetta pinstripe cheesecloth's Xavier's breakthrough juggernaut's visas guardians hodgepodges stinkers Annapolis largo's inebriate fanaticism's discontinuing diligence surmounts anodyne Schlitz housed pupil's tardily quirked hemorrhoid warhorses stereos Farrell crinkling headlining signalizing retrieval inhabitable inelegance rejoins processionals gusset crew philologists\"",
+      "producer": "\"asthmatic's\"",
+      "ProductFeatureLabel": "\"Afrikaner's\"",
+      "propertyTextual1": "\"senility's sprout Rhodesia stagnation lateness's Lilith's backdates\"",
+      "propertyTextual2": "\"smacking surfboards Jeffrey chimps Sana infrared\"",
+      "propertyTextual3": "\"absurdities Cabernet whimpered\"",
+      "propertyNumeric1": "\"471\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"371\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"Motorola Solon\"",
+      "propertyNumeric4": "\"1205\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"rightfulness\"",
+      "comment": "\"diurnal deregulating witch's quake's Moliere's shrill fathead separating Iroquois's uninterested hypodermic purports assails Jacques's diode's Montesquieu soldiered depository's unseat Knoxville excerpts Concetta pinstripe cheesecloth's Xavier's breakthrough juggernaut's visas guardians hodgepodges stinkers Annapolis largo's inebriate fanaticism's discontinuing diligence surmounts anodyne Schlitz housed pupil's tardily quirked hemorrhoid warhorses stereos Farrell crinkling headlining signalizing retrieval inhabitable inelegance rejoins processionals gusset crew philologists\"",
+      "producer": "\"asthmatic's\"",
+      "ProductFeatureLabel": "\"Pegasuses\"",
+      "propertyTextual1": "\"senility's sprout Rhodesia stagnation lateness's Lilith's backdates\"",
+      "propertyTextual2": "\"smacking surfboards Jeffrey chimps Sana infrared\"",
+      "propertyTextual3": "\"absurdities Cabernet whimpered\"",
+      "propertyNumeric1": "\"471\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"371\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"Motorola Solon\"",
+      "propertyNumeric4": "\"1205\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"rightfulness\"",
+      "comment": "\"diurnal deregulating witch's quake's Moliere's shrill fathead separating Iroquois's uninterested hypodermic purports assails Jacques's diode's Montesquieu soldiered depository's unseat Knoxville excerpts Concetta pinstripe cheesecloth's Xavier's breakthrough juggernaut's visas guardians hodgepodges stinkers Annapolis largo's inebriate fanaticism's discontinuing diligence surmounts anodyne Schlitz housed pupil's tardily quirked hemorrhoid warhorses stereos Farrell crinkling headlining signalizing retrieval inhabitable inelegance rejoins processionals gusset crew philologists\"",
+      "producer": "\"asthmatic's\"",
+      "ProductFeatureLabel": "\"auditorium's\"",
+      "propertyTextual1": "\"senility's sprout Rhodesia stagnation lateness's Lilith's backdates\"",
+      "propertyTextual2": "\"smacking surfboards Jeffrey chimps Sana infrared\"",
+      "propertyTextual3": "\"absurdities Cabernet whimpered\"",
+      "propertyNumeric1": "\"471\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"371\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"Motorola Solon\"",
+      "propertyNumeric4": "\"1205\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"rightfulness\"",
+      "comment": "\"diurnal deregulating witch's quake's Moliere's shrill fathead separating Iroquois's uninterested hypodermic purports assails Jacques's diode's Montesquieu soldiered depository's unseat Knoxville excerpts Concetta pinstripe cheesecloth's Xavier's breakthrough juggernaut's visas guardians hodgepodges stinkers Annapolis largo's inebriate fanaticism's discontinuing diligence surmounts anodyne Schlitz housed pupil's tardily quirked hemorrhoid warhorses stereos Farrell crinkling headlining signalizing retrieval inhabitable inelegance rejoins processionals gusset crew philologists\"",
+      "producer": "\"asthmatic's\"",
+      "ProductFeatureLabel": "\"backtracked\"",
+      "propertyTextual1": "\"senility's sprout Rhodesia stagnation lateness's Lilith's backdates\"",
+      "propertyTextual2": "\"smacking surfboards Jeffrey chimps Sana infrared\"",
+      "propertyTextual3": "\"absurdities Cabernet whimpered\"",
+      "propertyNumeric1": "\"471\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"371\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"Motorola Solon\"",
+      "propertyNumeric4": "\"1205\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"rightfulness\"",
+      "comment": "\"diurnal deregulating witch's quake's Moliere's shrill fathead separating Iroquois's uninterested hypodermic purports assails Jacques's diode's Montesquieu soldiered depository's unseat Knoxville excerpts Concetta pinstripe cheesecloth's Xavier's breakthrough juggernaut's visas guardians hodgepodges stinkers Annapolis largo's inebriate fanaticism's discontinuing diligence surmounts anodyne Schlitz housed pupil's tardily quirked hemorrhoid warhorses stereos Farrell crinkling headlining signalizing retrieval inhabitable inelegance rejoins processionals gusset crew philologists\"",
+      "producer": "\"asthmatic's\"",
+      "ProductFeatureLabel": "\"content\"",
+      "propertyTextual1": "\"senility's sprout Rhodesia stagnation lateness's Lilith's backdates\"",
+      "propertyTextual2": "\"smacking surfboards Jeffrey chimps Sana infrared\"",
+      "propertyTextual3": "\"absurdities Cabernet whimpered\"",
+      "propertyNumeric1": "\"471\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"371\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"Motorola Solon\"",
+      "propertyNumeric4": "\"1205\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"rightfulness\"",
+      "comment": "\"diurnal deregulating witch's quake's Moliere's shrill fathead separating Iroquois's uninterested hypodermic purports assails Jacques's diode's Montesquieu soldiered depository's unseat Knoxville excerpts Concetta pinstripe cheesecloth's Xavier's breakthrough juggernaut's visas guardians hodgepodges stinkers Annapolis largo's inebriate fanaticism's discontinuing diligence surmounts anodyne Schlitz housed pupil's tardily quirked hemorrhoid warhorses stereos Farrell crinkling headlining signalizing retrieval inhabitable inelegance rejoins processionals gusset crew philologists\"",
+      "producer": "\"asthmatic's\"",
+      "ProductFeatureLabel": "\"full's\"",
+      "propertyTextual1": "\"senility's sprout Rhodesia stagnation lateness's Lilith's backdates\"",
+      "propertyTextual2": "\"smacking surfboards Jeffrey chimps Sana infrared\"",
+      "propertyTextual3": "\"absurdities Cabernet whimpered\"",
+      "propertyNumeric1": "\"471\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"371\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"Motorola Solon\"",
+      "propertyNumeric4": "\"1205\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"rightfulness\"",
+      "comment": "\"diurnal deregulating witch's quake's Moliere's shrill fathead separating Iroquois's uninterested hypodermic purports assails Jacques's diode's Montesquieu soldiered depository's unseat Knoxville excerpts Concetta pinstripe cheesecloth's Xavier's breakthrough juggernaut's visas guardians hodgepodges stinkers Annapolis largo's inebriate fanaticism's discontinuing diligence surmounts anodyne Schlitz housed pupil's tardily quirked hemorrhoid warhorses stereos Farrell crinkling headlining signalizing retrieval inhabitable inelegance rejoins processionals gusset crew philologists\"",
+      "producer": "\"asthmatic's\"",
+      "ProductFeatureLabel": "\"hundredfold\"",
+      "propertyTextual1": "\"senility's sprout Rhodesia stagnation lateness's Lilith's backdates\"",
+      "propertyTextual2": "\"smacking surfboards Jeffrey chimps Sana infrared\"",
+      "propertyTextual3": "\"absurdities Cabernet whimpered\"",
+      "propertyNumeric1": "\"471\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"371\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"Motorola Solon\"",
+      "propertyNumeric4": "\"1205\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"rightfulness\"",
+      "comment": "\"diurnal deregulating witch's quake's Moliere's shrill fathead separating Iroquois's uninterested hypodermic purports assails Jacques's diode's Montesquieu soldiered depository's unseat Knoxville excerpts Concetta pinstripe cheesecloth's Xavier's breakthrough juggernaut's visas guardians hodgepodges stinkers Annapolis largo's inebriate fanaticism's discontinuing diligence surmounts anodyne Schlitz housed pupil's tardily quirked hemorrhoid warhorses stereos Farrell crinkling headlining signalizing retrieval inhabitable inelegance rejoins processionals gusset crew philologists\"",
+      "producer": "\"asthmatic's\"",
+      "ProductFeatureLabel": "\"strayed\"",
+      "propertyTextual1": "\"senility's sprout Rhodesia stagnation lateness's Lilith's backdates\"",
+      "propertyTextual2": "\"smacking surfboards Jeffrey chimps Sana infrared\"",
+      "propertyTextual3": "\"absurdities Cabernet whimpered\"",
+      "propertyNumeric1": "\"471\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"371\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"Motorola Solon\"",
+      "propertyNumeric4": "\"1205\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"rightfulness\"",
+      "comment": "\"diurnal deregulating witch's quake's Moliere's shrill fathead separating Iroquois's uninterested hypodermic purports assails Jacques's diode's Montesquieu soldiered depository's unseat Knoxville excerpts Concetta pinstripe cheesecloth's Xavier's breakthrough juggernaut's visas guardians hodgepodges stinkers Annapolis largo's inebriate fanaticism's discontinuing diligence surmounts anodyne Schlitz housed pupil's tardily quirked hemorrhoid warhorses stereos Farrell crinkling headlining signalizing retrieval inhabitable inelegance rejoins processionals gusset crew philologists\"",
+      "producer": "\"asthmatic's\"",
+      "ProductFeatureLabel": "\"tenderizing\"",
+      "propertyTextual1": "\"senility's sprout Rhodesia stagnation lateness's Lilith's backdates\"",
+      "propertyTextual2": "\"smacking surfboards Jeffrey chimps Sana infrared\"",
+      "propertyTextual3": "\"absurdities Cabernet whimpered\"",
+      "propertyNumeric1": "\"471\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"371\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"Motorola Solon\"",
+      "propertyNumeric4": "\"1205\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    }
+  ],
+  "has_limit": false,
+  "answers_without_limit": [
+    {
+      "label": "\"rightfulness\"",
+      "comment": "\"diurnal deregulating witch's quake's Moliere's shrill fathead separating Iroquois's uninterested hypodermic purports assails Jacques's diode's Montesquieu soldiered depository's unseat Knoxville excerpts Concetta pinstripe cheesecloth's Xavier's breakthrough juggernaut's visas guardians hodgepodges stinkers Annapolis largo's inebriate fanaticism's discontinuing diligence surmounts anodyne Schlitz housed pupil's tardily quirked hemorrhoid warhorses stereos Farrell crinkling headlining signalizing retrieval inhabitable inelegance rejoins processionals gusset crew philologists\"",
+      "producer": "\"asthmatic's\"",
+      "ProductFeatureLabel": "\"Afrikaner's\"",
+      "propertyTextual1": "\"senility's sprout Rhodesia stagnation lateness's Lilith's backdates\"",
+      "propertyTextual2": "\"smacking surfboards Jeffrey chimps Sana infrared\"",
+      "propertyTextual3": "\"absurdities Cabernet whimpered\"",
+      "propertyNumeric1": "\"471\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"371\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"Motorola Solon\"",
+      "propertyNumeric4": "\"1205\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"rightfulness\"",
+      "comment": "\"diurnal deregulating witch's quake's Moliere's shrill fathead separating Iroquois's uninterested hypodermic purports assails Jacques's diode's Montesquieu soldiered depository's unseat Knoxville excerpts Concetta pinstripe cheesecloth's Xavier's breakthrough juggernaut's visas guardians hodgepodges stinkers Annapolis largo's inebriate fanaticism's discontinuing diligence surmounts anodyne Schlitz housed pupil's tardily quirked hemorrhoid warhorses stereos Farrell crinkling headlining signalizing retrieval inhabitable inelegance rejoins processionals gusset crew philologists\"",
+      "producer": "\"asthmatic's\"",
+      "ProductFeatureLabel": "\"Pegasuses\"",
+      "propertyTextual1": "\"senility's sprout Rhodesia stagnation lateness's Lilith's backdates\"",
+      "propertyTextual2": "\"smacking surfboards Jeffrey chimps Sana infrared\"",
+      "propertyTextual3": "\"absurdities Cabernet whimpered\"",
+      "propertyNumeric1": "\"471\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"371\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"Motorola Solon\"",
+      "propertyNumeric4": "\"1205\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"rightfulness\"",
+      "comment": "\"diurnal deregulating witch's quake's Moliere's shrill fathead separating Iroquois's uninterested hypodermic purports assails Jacques's diode's Montesquieu soldiered depository's unseat Knoxville excerpts Concetta pinstripe cheesecloth's Xavier's breakthrough juggernaut's visas guardians hodgepodges stinkers Annapolis largo's inebriate fanaticism's discontinuing diligence surmounts anodyne Schlitz housed pupil's tardily quirked hemorrhoid warhorses stereos Farrell crinkling headlining signalizing retrieval inhabitable inelegance rejoins processionals gusset crew philologists\"",
+      "producer": "\"asthmatic's\"",
+      "ProductFeatureLabel": "\"auditorium's\"",
+      "propertyTextual1": "\"senility's sprout Rhodesia stagnation lateness's Lilith's backdates\"",
+      "propertyTextual2": "\"smacking surfboards Jeffrey chimps Sana infrared\"",
+      "propertyTextual3": "\"absurdities Cabernet whimpered\"",
+      "propertyNumeric1": "\"471\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"371\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"Motorola Solon\"",
+      "propertyNumeric4": "\"1205\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"rightfulness\"",
+      "comment": "\"diurnal deregulating witch's quake's Moliere's shrill fathead separating Iroquois's uninterested hypodermic purports assails Jacques's diode's Montesquieu soldiered depository's unseat Knoxville excerpts Concetta pinstripe cheesecloth's Xavier's breakthrough juggernaut's visas guardians hodgepodges stinkers Annapolis largo's inebriate fanaticism's discontinuing diligence surmounts anodyne Schlitz housed pupil's tardily quirked hemorrhoid warhorses stereos Farrell crinkling headlining signalizing retrieval inhabitable inelegance rejoins processionals gusset crew philologists\"",
+      "producer": "\"asthmatic's\"",
+      "ProductFeatureLabel": "\"backtracked\"",
+      "propertyTextual1": "\"senility's sprout Rhodesia stagnation lateness's Lilith's backdates\"",
+      "propertyTextual2": "\"smacking surfboards Jeffrey chimps Sana infrared\"",
+      "propertyTextual3": "\"absurdities Cabernet whimpered\"",
+      "propertyNumeric1": "\"471\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"371\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"Motorola Solon\"",
+      "propertyNumeric4": "\"1205\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"rightfulness\"",
+      "comment": "\"diurnal deregulating witch's quake's Moliere's shrill fathead separating Iroquois's uninterested hypodermic purports assails Jacques's diode's Montesquieu soldiered depository's unseat Knoxville excerpts Concetta pinstripe cheesecloth's Xavier's breakthrough juggernaut's visas guardians hodgepodges stinkers Annapolis largo's inebriate fanaticism's discontinuing diligence surmounts anodyne Schlitz housed pupil's tardily quirked hemorrhoid warhorses stereos Farrell crinkling headlining signalizing retrieval inhabitable inelegance rejoins processionals gusset crew philologists\"",
+      "producer": "\"asthmatic's\"",
+      "ProductFeatureLabel": "\"content\"",
+      "propertyTextual1": "\"senility's sprout Rhodesia stagnation lateness's Lilith's backdates\"",
+      "propertyTextual2": "\"smacking surfboards Jeffrey chimps Sana infrared\"",
+      "propertyTextual3": "\"absurdities Cabernet whimpered\"",
+      "propertyNumeric1": "\"471\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"371\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"Motorola Solon\"",
+      "propertyNumeric4": "\"1205\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"rightfulness\"",
+      "comment": "\"diurnal deregulating witch's quake's Moliere's shrill fathead separating Iroquois's uninterested hypodermic purports assails Jacques's diode's Montesquieu soldiered depository's unseat Knoxville excerpts Concetta pinstripe cheesecloth's Xavier's breakthrough juggernaut's visas guardians hodgepodges stinkers Annapolis largo's inebriate fanaticism's discontinuing diligence surmounts anodyne Schlitz housed pupil's tardily quirked hemorrhoid warhorses stereos Farrell crinkling headlining signalizing retrieval inhabitable inelegance rejoins processionals gusset crew philologists\"",
+      "producer": "\"asthmatic's\"",
+      "ProductFeatureLabel": "\"full's\"",
+      "propertyTextual1": "\"senility's sprout Rhodesia stagnation lateness's Lilith's backdates\"",
+      "propertyTextual2": "\"smacking surfboards Jeffrey chimps Sana infrared\"",
+      "propertyTextual3": "\"absurdities Cabernet whimpered\"",
+      "propertyNumeric1": "\"471\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"371\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"Motorola Solon\"",
+      "propertyNumeric4": "\"1205\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"rightfulness\"",
+      "comment": "\"diurnal deregulating witch's quake's Moliere's shrill fathead separating Iroquois's uninterested hypodermic purports assails Jacques's diode's Montesquieu soldiered depository's unseat Knoxville excerpts Concetta pinstripe cheesecloth's Xavier's breakthrough juggernaut's visas guardians hodgepodges stinkers Annapolis largo's inebriate fanaticism's discontinuing diligence surmounts anodyne Schlitz housed pupil's tardily quirked hemorrhoid warhorses stereos Farrell crinkling headlining signalizing retrieval inhabitable inelegance rejoins processionals gusset crew philologists\"",
+      "producer": "\"asthmatic's\"",
+      "ProductFeatureLabel": "\"hundredfold\"",
+      "propertyTextual1": "\"senility's sprout Rhodesia stagnation lateness's Lilith's backdates\"",
+      "propertyTextual2": "\"smacking surfboards Jeffrey chimps Sana infrared\"",
+      "propertyTextual3": "\"absurdities Cabernet whimpered\"",
+      "propertyNumeric1": "\"471\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"371\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"Motorola Solon\"",
+      "propertyNumeric4": "\"1205\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"rightfulness\"",
+      "comment": "\"diurnal deregulating witch's quake's Moliere's shrill fathead separating Iroquois's uninterested hypodermic purports assails Jacques's diode's Montesquieu soldiered depository's unseat Knoxville excerpts Concetta pinstripe cheesecloth's Xavier's breakthrough juggernaut's visas guardians hodgepodges stinkers Annapolis largo's inebriate fanaticism's discontinuing diligence surmounts anodyne Schlitz housed pupil's tardily quirked hemorrhoid warhorses stereos Farrell crinkling headlining signalizing retrieval inhabitable inelegance rejoins processionals gusset crew philologists\"",
+      "producer": "\"asthmatic's\"",
+      "ProductFeatureLabel": "\"strayed\"",
+      "propertyTextual1": "\"senility's sprout Rhodesia stagnation lateness's Lilith's backdates\"",
+      "propertyTextual2": "\"smacking surfboards Jeffrey chimps Sana infrared\"",
+      "propertyTextual3": "\"absurdities Cabernet whimpered\"",
+      "propertyNumeric1": "\"471\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"371\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"Motorola Solon\"",
+      "propertyNumeric4": "\"1205\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "label": "\"rightfulness\"",
+      "comment": "\"diurnal deregulating witch's quake's Moliere's shrill fathead separating Iroquois's uninterested hypodermic purports assails Jacques's diode's Montesquieu soldiered depository's unseat Knoxville excerpts Concetta pinstripe cheesecloth's Xavier's breakthrough juggernaut's visas guardians hodgepodges stinkers Annapolis largo's inebriate fanaticism's discontinuing diligence surmounts anodyne Schlitz housed pupil's tardily quirked hemorrhoid warhorses stereos Farrell crinkling headlining signalizing retrieval inhabitable inelegance rejoins processionals gusset crew philologists\"",
+      "producer": "\"asthmatic's\"",
+      "ProductFeatureLabel": "\"tenderizing\"",
+      "propertyTextual1": "\"senility's sprout Rhodesia stagnation lateness's Lilith's backdates\"",
+      "propertyTextual2": "\"smacking surfboards Jeffrey chimps Sana infrared\"",
+      "propertyTextual3": "\"absurdities Cabernet whimpered\"",
+      "propertyNumeric1": "\"471\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyNumeric2": "\"371\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "propertyTextual5": "\"Motorola Solon\"",
+      "propertyNumeric4": "\"1205\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    }
+  ],
+  "solutions": 9,
+  "relevant_sources": {
+    "?localProduct <http://www.w3.org/2002/07/owl#sameAs> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Product73476>": [
+      "urn:dataset:ratingsite0-g2"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productFeature> ?localProductFeature1": [
+      "urn:dataset:ratingsite0-g2"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/producer> ?p": [
+      "urn:dataset:ratingsite0-g2"
+    ],
+    "?localProduct <http://www.w3.org/2000/01/rdf-schema#comment> ?comment": [
+      "urn:dataset:ratingsite0-g2"
+    ],
+    "?localProduct <http://www.w3.org/2000/01/rdf-schema#label> ?label": [
+      "urn:dataset:ratingsite0-g2"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyNumeric1> ?propertyNumeric1": [
+      "urn:dataset:ratingsite0-g2"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyNumeric2> ?propertyNumeric2": [
+      "urn:dataset:ratingsite0-g2"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyTextual1> ?propertyTextual1": [
+      "urn:dataset:ratingsite0-g2"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyTextual2> ?propertyTextual2": [
+      "urn:dataset:ratingsite0-g2"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyTextual3> ?propertyTextual3": [
+      "urn:dataset:ratingsite0-g2"
+    ],
+    "?localProductFeature1 <http://www.w3.org/2000/01/rdf-schema#label> ?ProductFeatureLabel": [
+      "urn:dataset:ratingsite0-g2"
+    ],
+    "?localProductFeature1 <http://www.w3.org/2002/07/owl#sameAs> ?ProductFeature1": [
+      "urn:dataset:ratingsite0-g2"
+    ],
+    "?p <http://www.w3.org/2000/01/rdf-schema#label> ?producer": [
+      "urn:dataset:ratingsite0-g2"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyTextual4> ?propertyTextual4": [],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyTextual5> ?propertyTextual5": [
+      "urn:dataset:ratingsite0-g2"
+    ],
+    "?localProduct <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyNumeric4> ?propertyNumeric4": [
+      "urn:dataset:ratingsite0-g2"
+    ]
+  }
+}

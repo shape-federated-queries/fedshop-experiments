@@ -1,0 +1,42 @@
+{
+  "exact": true,
+  "targets": [
+    {
+      "label": "http://example.org/shapes/vendor19/Authority_www.vendor19.fr",
+      "focus_nodes": 11971,
+      "nonconformant": 0,
+      "nonconformant_sample": [],
+      "broken_references": {
+        "http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/producer @http://example.org/shapes/vendor19/Authority_www.vendor19.fr": 0,
+        "http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/product @http://example.org/shapes/vendor19/Authority_www.vendor19.fr": 0,
+        "http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productFeature @http://example.org/shapes/vendor19/Authority_www.vendor19.fr": 0,
+        "http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/vendor @http://example.org/shapes/vendor19/Authority_www.vendor19.fr": 0
+      },
+      "endpoint_requests": 5,
+      "reused_validation": false
+    }
+  ],
+  "coverage": {
+    "uncovered_triples": 0,
+    "uncovered_blank_triples": 0
+  },
+  "merged": [],
+  "overlapping_entities": 0,
+  "iri_regexes": [
+    {
+      "shape": "http://example.org/shapes/vendor19/Authority_www.vendor19.fr",
+      "stem": "http://www.vendor19.fr/",
+      "broad": true
+    }
+  ],
+  "iri_options": [
+    {
+      "shape": "http://example.org/shapes/vendor19/Authority_www.vendor19.fr",
+      "predicate": "http://www.w3.org/2002/07/owl#sameAs"
+    },
+    {
+      "shape": "http://example.org/shapes/vendor19/Authority_www.vendor19.fr",
+      "predicate": "http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "query": "q12-0",
+  "source": "queries/q12-0.sparql",
+  "constants": {},
+  "endpoints": {
+    "ratingsite0": "urn:dataset:ratingsite0",
+    "ratingsite1": "urn:dataset:ratingsite1",
+    "ratingsite2": "urn:dataset:ratingsite2",
+    "ratingsite3": "urn:dataset:ratingsite3",
+    "ratingsite4": "urn:dataset:ratingsite4",
+    "ratingsite5": "urn:dataset:ratingsite5",
+    "ratingsite6": "urn:dataset:ratingsite6",
+    "ratingsite7": "urn:dataset:ratingsite7",
+    "ratingsite8": "urn:dataset:ratingsite8",
+    "ratingsite9": "urn:dataset:ratingsite9",
+    "vendor0": "urn:dataset:vendor0",
+    "vendor1": "urn:dataset:vendor1",
+    "vendor2": "urn:dataset:vendor2",
+    "vendor3": "urn:dataset:vendor3",
+    "vendor4": "urn:dataset:vendor4",
+    "vendor5": "urn:dataset:vendor5",
+    "vendor6": "urn:dataset:vendor6",
+    "vendor7": "urn:dataset:vendor7",
+    "vendor8": "urn:dataset:vendor8",
+    "vendor9": "urn:dataset:vendor9"
+  },
+  "answers": [
+    {
+      "ProductXYZ": "<http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Product68576>",
+      "deliveryDays": "\"7\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "offerURL": "\"amorally\"",
+      "price": "\"7784.76\"^^<http://www.w3.org/2001/XMLSchema#double>",
+      "productURI": "<http://www.vendor7.fr/Product68576>",
+      "productlabel": "\"hobbyhorse's\"",
+      "validTo": "\"2008-08-22T00:00:00\"^^<http://www.w3.org/2001/XMLSchema#dateTime>",
+      "vendorURI": "<http://www.vendor7.fr/Vendor0>",
+      "vendorhomepage": "\"meritorious Musial venue's smirching\"",
+      "vendorname": "\"retell\""
+    }
+  ],
+  "has_limit": false,
+  "answers_without_limit": [
+    {
+      "ProductXYZ": "<http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Product68576>",
+      "deliveryDays": "\"7\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "offerURL": "\"amorally\"",
+      "price": "\"7784.76\"^^<http://www.w3.org/2001/XMLSchema#double>",
+      "productURI": "<http://www.vendor7.fr/Product68576>",
+      "productlabel": "\"hobbyhorse's\"",
+      "validTo": "\"2008-08-22T00:00:00\"^^<http://www.w3.org/2001/XMLSchema#dateTime>",
+      "vendorURI": "<http://www.vendor7.fr/Vendor0>",
+      "vendorhomepage": "\"meritorious Musial venue's smirching\"",
+      "vendorname": "\"retell\""
+    }
+  ],
+  "solutions": 1,
+  "relevant_sources": {
+    "<http://www.vendor7.fr/Offer858> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/product> ?productURI": [
+      "urn:dataset:vendor7"
+    ],
+    "<http://www.vendor7.fr/Offer858> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/vendor> ?vendorURI": [
+      "urn:dataset:vendor7"
+    ],
+    "<http://www.vendor7.fr/Offer858> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/deliveryDays> ?deliveryDays": [
+      "urn:dataset:vendor7"
+    ],
+    "<http://www.vendor7.fr/Offer858> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/offerWebpage> ?offerURL": [
+      "urn:dataset:vendor7"
+    ],
+    "<http://www.vendor7.fr/Offer858> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/price> ?price": [
+      "urn:dataset:vendor7"
+    ],
+    "<http://www.vendor7.fr/Offer858> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/validTo> ?validTo": [
+      "urn:dataset:vendor7"
+    ],
+    "?productURI <http://www.w3.org/2000/01/rdf-schema#label> ?productlabel": [
+      "urn:dataset:vendor7"
+    ],
+    "?productURI <http://www.w3.org/2002/07/owl#sameAs> ?ProductXYZ": [
+      "urn:dataset:vendor7"
+    ],
+    "?vendorURI <http://www.w3.org/2000/01/rdf-schema#label> ?vendorname": [
+      "urn:dataset:vendor7"
+    ],
+    "?vendorURI <http://xmlns.com/foaf/0.1/homepage> ?vendorhomepage": [
+      "urn:dataset:vendor7"
+    ]
+  }
+}

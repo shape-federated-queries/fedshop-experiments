@@ -1,0 +1,211 @@
+{
+  "peakMemory": 794038272,
+  "answers": [
+    {
+      "revTitle": "\"Case's clothespin's glycerin shear goats\"@ja",
+      "revName": "\"BERTA\"",
+      "reviewer": "<http://www.ratingsite5.fr/Person276>",
+      "review": "<http://www.ratingsite5.fr/Review2358>",
+      "productLabel": "\"imagination\""
+    }
+  ],
+  "warmup": {
+    "executionTime": 7024.961465,
+    "firstAnswerTime": 7024.688362000001,
+    "answerTimes": [
+      7024.688362000001
+    ],
+    "results": 1,
+    "answersDigest": "53015294802221a6aa0fb9a852488ced696649a29946fc9e43da1c1693ceeb33",
+    "requests": {
+      "http://10.2.33.4:9001/sparql": 60,
+      "http://10.2.33.45:9001/sparql": 60,
+      "http://10.2.33.36:9001/sparql": 60,
+      "http://10.2.33.41:9001/sparql": 60,
+      "http://10.2.33.224:9001/sparql": 60,
+      "http://10.2.33.42:9001/sparql": 65,
+      "http://10.2.33.8:9001/sparql": 60,
+      "http://10.2.33.39:9001/sparql": 60,
+      "http://10.2.33.7:9001/sparql": 60,
+      "http://10.2.33.9:9001/sparql": 60,
+      "http://10.2.33.6:9001/sparql": 51,
+      "http://10.2.33.236:9001/sparql": 51,
+      "http://10.2.33.222:9001/sparql": 51,
+      "http://10.2.33.4:9002/sparql": 51,
+      "http://10.2.33.45:9002/sparql": 51,
+      "http://10.2.33.36:9002/sparql": 51,
+      "http://10.2.33.41:9002/sparql": 51,
+      "http://10.2.33.224:9002/sparql": 51,
+      "http://10.2.33.42:9002/sparql": 51,
+      "http://10.2.33.8:9002/sparql": 51
+    },
+    "statistics": null
+  },
+  "runs": [
+    {
+      "executionTime": 6202.061957999998,
+      "firstAnswerTime": 6201.880346999998,
+      "answerTimes": [
+        6201.880346999998
+      ],
+      "results": 1,
+      "answersDigest": "53015294802221a6aa0fb9a852488ced696649a29946fc9e43da1c1693ceeb33",
+      "requests": {
+        "http://10.2.33.4:9001/sparql": 60,
+        "http://10.2.33.45:9001/sparql": 60,
+        "http://10.2.33.36:9001/sparql": 60,
+        "http://10.2.33.41:9001/sparql": 60,
+        "http://10.2.33.224:9001/sparql": 59,
+        "http://10.2.33.42:9001/sparql": 65,
+        "http://10.2.33.8:9001/sparql": 60,
+        "http://10.2.33.39:9001/sparql": 60,
+        "http://10.2.33.7:9001/sparql": 60,
+        "http://10.2.33.9:9001/sparql": 60,
+        "http://10.2.33.6:9001/sparql": 51,
+        "http://10.2.33.236:9001/sparql": 51,
+        "http://10.2.33.222:9001/sparql": 51,
+        "http://10.2.33.4:9002/sparql": 51,
+        "http://10.2.33.45:9002/sparql": 51,
+        "http://10.2.33.36:9002/sparql": 51,
+        "http://10.2.33.41:9002/sparql": 51,
+        "http://10.2.33.224:9002/sparql": 51,
+        "http://10.2.33.42:9002/sparql": 51,
+        "http://10.2.33.8:9002/sparql": 51
+      },
+      "statistics": null
+    },
+    {
+      "executionTime": 6063.4685949999985,
+      "firstAnswerTime": 6063.4051739999995,
+      "answerTimes": [
+        6063.4051739999995
+      ],
+      "results": 1,
+      "answersDigest": "53015294802221a6aa0fb9a852488ced696649a29946fc9e43da1c1693ceeb33",
+      "requests": {
+        "http://10.2.33.4:9001/sparql": 56,
+        "http://10.2.33.45:9001/sparql": 56,
+        "http://10.2.33.36:9001/sparql": 56,
+        "http://10.2.33.41:9001/sparql": 56,
+        "http://10.2.33.224:9001/sparql": 56,
+        "http://10.2.33.42:9001/sparql": 61,
+        "http://10.2.33.8:9001/sparql": 56,
+        "http://10.2.33.39:9001/sparql": 56,
+        "http://10.2.33.7:9001/sparql": 56,
+        "http://10.2.33.9:9001/sparql": 56,
+        "http://10.2.33.6:9001/sparql": 47,
+        "http://10.2.33.236:9001/sparql": 47,
+        "http://10.2.33.222:9001/sparql": 47,
+        "http://10.2.33.4:9002/sparql": 47,
+        "http://10.2.33.45:9002/sparql": 47,
+        "http://10.2.33.36:9002/sparql": 47,
+        "http://10.2.33.41:9002/sparql": 47,
+        "http://10.2.33.224:9002/sparql": 47,
+        "http://10.2.33.42:9002/sparql": 47,
+        "http://10.2.33.8:9002/sparql": 47
+      },
+      "statistics": null
+    },
+    {
+      "executionTime": 5898.742731000002,
+      "firstAnswerTime": 5898.547680000003,
+      "answerTimes": [
+        5898.547680000003
+      ],
+      "results": 1,
+      "answersDigest": "53015294802221a6aa0fb9a852488ced696649a29946fc9e43da1c1693ceeb33",
+      "requests": {
+        "http://10.2.33.4:9001/sparql": 56,
+        "http://10.2.33.45:9001/sparql": 56,
+        "http://10.2.33.36:9001/sparql": 56,
+        "http://10.2.33.41:9001/sparql": 56,
+        "http://10.2.33.224:9001/sparql": 56,
+        "http://10.2.33.42:9001/sparql": 61,
+        "http://10.2.33.8:9001/sparql": 56,
+        "http://10.2.33.39:9001/sparql": 56,
+        "http://10.2.33.7:9001/sparql": 56,
+        "http://10.2.33.9:9001/sparql": 56,
+        "http://10.2.33.6:9001/sparql": 47,
+        "http://10.2.33.236:9001/sparql": 47,
+        "http://10.2.33.222:9001/sparql": 47,
+        "http://10.2.33.4:9002/sparql": 47,
+        "http://10.2.33.45:9002/sparql": 47,
+        "http://10.2.33.36:9002/sparql": 47,
+        "http://10.2.33.41:9002/sparql": 47,
+        "http://10.2.33.224:9002/sparql": 47,
+        "http://10.2.33.42:9002/sparql": 47,
+        "http://10.2.33.8:9002/sparql": 47
+      },
+      "statistics": null
+    },
+    {
+      "executionTime": 5907.2069169999995,
+      "firstAnswerTime": 5907.106465000001,
+      "answerTimes": [
+        5907.106465000001
+      ],
+      "results": 1,
+      "answersDigest": "53015294802221a6aa0fb9a852488ced696649a29946fc9e43da1c1693ceeb33",
+      "requests": {
+        "http://10.2.33.4:9001/sparql": 56,
+        "http://10.2.33.45:9001/sparql": 56,
+        "http://10.2.33.36:9001/sparql": 56,
+        "http://10.2.33.41:9001/sparql": 56,
+        "http://10.2.33.224:9001/sparql": 56,
+        "http://10.2.33.42:9001/sparql": 61,
+        "http://10.2.33.8:9001/sparql": 56,
+        "http://10.2.33.39:9001/sparql": 56,
+        "http://10.2.33.7:9001/sparql": 56,
+        "http://10.2.33.9:9001/sparql": 56,
+        "http://10.2.33.6:9001/sparql": 47,
+        "http://10.2.33.236:9001/sparql": 47,
+        "http://10.2.33.222:9001/sparql": 47,
+        "http://10.2.33.4:9002/sparql": 47,
+        "http://10.2.33.45:9002/sparql": 47,
+        "http://10.2.33.36:9002/sparql": 47,
+        "http://10.2.33.41:9002/sparql": 47,
+        "http://10.2.33.224:9002/sparql": 47,
+        "http://10.2.33.42:9002/sparql": 47,
+        "http://10.2.33.8:9002/sparql": 47
+      },
+      "statistics": null
+    },
+    {
+      "executionTime": 5990.520408000004,
+      "firstAnswerTime": 5990.474798000003,
+      "answerTimes": [
+        5990.474798000003
+      ],
+      "results": 1,
+      "answersDigest": "53015294802221a6aa0fb9a852488ced696649a29946fc9e43da1c1693ceeb33",
+      "requests": {
+        "http://10.2.33.4:9001/sparql": 56,
+        "http://10.2.33.45:9001/sparql": 56,
+        "http://10.2.33.36:9001/sparql": 56,
+        "http://10.2.33.41:9001/sparql": 56,
+        "http://10.2.33.224:9001/sparql": 56,
+        "http://10.2.33.42:9001/sparql": 61,
+        "http://10.2.33.8:9001/sparql": 56,
+        "http://10.2.33.39:9001/sparql": 56,
+        "http://10.2.33.7:9001/sparql": 56,
+        "http://10.2.33.9:9001/sparql": 56,
+        "http://10.2.33.6:9001/sparql": 47,
+        "http://10.2.33.236:9001/sparql": 47,
+        "http://10.2.33.222:9001/sparql": 47,
+        "http://10.2.33.4:9002/sparql": 47,
+        "http://10.2.33.45:9002/sparql": 47,
+        "http://10.2.33.36:9002/sparql": 47,
+        "http://10.2.33.41:9002/sparql": 47,
+        "http://10.2.33.224:9002/sparql": 47,
+        "http://10.2.33.42:9002/sparql": 47,
+        "http://10.2.33.8:9002/sparql": 47
+      },
+      "statistics": null
+    }
+  ],
+  "beforeEach": {
+    "command": "/users/brtamuge/fedshop/local/original/batch0/client/restart_endpoints.sh /users/brtamuge/fedshop/local/original/batch0/client/inputs/endpoints.json /users/brtamuge/.ssh/fedshop_node",
+    "exit": 0,
+    "time": 3054.947799
+  }
+}

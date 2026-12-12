@@ -1,0 +1,18 @@
+<http://example.org/shapes/ratingsite1-g0/Authority_www.ratingsite1.fr>  [
+        <http://www.ratingsite1.fr/g0/>~
+    ] AND {
+        <http://purl.org/dc/elements/1.1/publisher> IRI;
+        <http://purl.org/dc/elements/1.1/title> <http://www.w3.org/1999/02/22-rdf-syntax-ns#langString>;
+        <http://purl.org/stuff/rev#reviewer> IRI;
+        <http://purl.org/stuff/rev#text> <http://www.w3.org/1999/02/22-rdf-syntax-ns#langString>;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Review>
+        ];
+        <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/publishDate> <http://www.w3.org/2001/XMLSchema#dateTime>;
+        <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating1> <http://www.w3.org/2001/XMLSchema#int> *;
+        <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating2> <http://www.w3.org/2001/XMLSchema#int> *;
+        <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating3> <http://www.w3.org/2001/XMLSchema#int> *;
+        <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating4> <http://www.w3.org/2001/XMLSchema#int> *;
+        <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/reviewDate> <http://www.w3.org/2001/XMLSchema#dateTime>;
+        <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/reviewFor> IRI
+    }

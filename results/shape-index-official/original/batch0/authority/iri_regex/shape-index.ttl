@@ -1,0 +1,44 @@
+@prefix si: <https://shapeIndex.com#> .
+
+<urn:sass:shape-index:authority/iri_regex>
+  a si:ShapeIndex ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite0/Authority_www.ratingsite0.fr> ; si:subweb <urn:dataset:ratingsite0> ;
+    si:schema <shapes/ratingsite0.shexj> ; si:targets <targets/ratingsite0.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite1/Authority_www.ratingsite1.fr> ; si:subweb <urn:dataset:ratingsite1> ;
+    si:schema <shapes/ratingsite1.shexj> ; si:targets <targets/ratingsite1.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite2/Authority_www.ratingsite2.fr> ; si:subweb <urn:dataset:ratingsite2> ;
+    si:schema <shapes/ratingsite2.shexj> ; si:targets <targets/ratingsite2.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite3/Authority_www.ratingsite3.fr> ; si:subweb <urn:dataset:ratingsite3> ;
+    si:schema <shapes/ratingsite3.shexj> ; si:targets <targets/ratingsite3.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite4/Authority_www.ratingsite4.fr> ; si:subweb <urn:dataset:ratingsite4> ;
+    si:schema <shapes/ratingsite4.shexj> ; si:targets <targets/ratingsite4.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite5/Authority_www.ratingsite5.fr> ; si:subweb <urn:dataset:ratingsite5> ;
+    si:schema <shapes/ratingsite5.shexj> ; si:targets <targets/ratingsite5.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite6/Authority_www.ratingsite6.fr> ; si:subweb <urn:dataset:ratingsite6> ;
+    si:schema <shapes/ratingsite6.shexj> ; si:targets <targets/ratingsite6.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite7/Authority_www.ratingsite7.fr> ; si:subweb <urn:dataset:ratingsite7> ;
+    si:schema <shapes/ratingsite7.shexj> ; si:targets <targets/ratingsite7.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite8/Authority_www.ratingsite8.fr> ; si:subweb <urn:dataset:ratingsite8> ;
+    si:schema <shapes/ratingsite8.shexj> ; si:targets <targets/ratingsite8.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/ratingsite9/Authority_www.ratingsite9.fr> ; si:subweb <urn:dataset:ratingsite9> ;
+    si:schema <shapes/ratingsite9.shexj> ; si:targets <targets/ratingsite9.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor0/Authority_www.vendor0.fr> ; si:subweb <urn:dataset:vendor0> ;
+    si:schema <shapes/vendor0.shexj> ; si:targets <targets/vendor0.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor1/Authority_www.vendor1.fr> ; si:subweb <urn:dataset:vendor1> ;
+    si:schema <shapes/vendor1.shexj> ; si:targets <targets/vendor1.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor2/Authority_www.vendor2.fr> ; si:subweb <urn:dataset:vendor2> ;
+    si:schema <shapes/vendor2.shexj> ; si:targets <targets/vendor2.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor3/Authority_www.vendor3.fr> ; si:subweb <urn:dataset:vendor3> ;
+    si:schema <shapes/vendor3.shexj> ; si:targets <targets/vendor3.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor4/Authority_www.vendor4.fr> ; si:subweb <urn:dataset:vendor4> ;
+    si:schema <shapes/vendor4.shexj> ; si:targets <targets/vendor4.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor5/Authority_www.vendor5.fr> ; si:subweb <urn:dataset:vendor5> ;
+    si:schema <shapes/vendor5.shexj> ; si:targets <targets/vendor5.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor6/Authority_www.vendor6.fr> ; si:subweb <urn:dataset:vendor6> ;
+    si:schema <shapes/vendor6.shexj> ; si:targets <targets/vendor6.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor7/Authority_www.vendor7.fr> ; si:subweb <urn:dataset:vendor7> ;
+    si:schema <shapes/vendor7.shexj> ; si:targets <targets/vendor7.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor8/Authority_www.vendor8.fr> ; si:subweb <urn:dataset:vendor8> ;
+    si:schema <shapes/vendor8.shexj> ; si:targets <targets/vendor8.targets.json> ] ;
+  si:entry [ a si:Entry ; si:shape <http://example.org/shapes/vendor9/Authority_www.vendor9.fr> ; si:subweb <urn:dataset:vendor9> ;
+    si:schema <shapes/vendor9.shexj> ; si:targets <targets/vendor9.targets.json> ] .

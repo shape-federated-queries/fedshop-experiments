@@ -1,0 +1,67 @@
+{
+  "query": "q01-8",
+  "source": "queries/q01-8.sparql",
+  "constants": {},
+  "endpoints": {
+    "ratingsite0": "urn:dataset:ratingsite0",
+    "ratingsite1": "urn:dataset:ratingsite1",
+    "ratingsite2": "urn:dataset:ratingsite2",
+    "ratingsite3": "urn:dataset:ratingsite3",
+    "ratingsite4": "urn:dataset:ratingsite4",
+    "ratingsite5": "urn:dataset:ratingsite5",
+    "ratingsite6": "urn:dataset:ratingsite6",
+    "ratingsite7": "urn:dataset:ratingsite7",
+    "ratingsite8": "urn:dataset:ratingsite8",
+    "ratingsite9": "urn:dataset:ratingsite9",
+    "vendor0": "urn:dataset:vendor0",
+    "vendor1": "urn:dataset:vendor1",
+    "vendor2": "urn:dataset:vendor2",
+    "vendor3": "urn:dataset:vendor3",
+    "vendor4": "urn:dataset:vendor4",
+    "vendor5": "urn:dataset:vendor5",
+    "vendor6": "urn:dataset:vendor6",
+    "vendor7": "urn:dataset:vendor7",
+    "vendor8": "urn:dataset:vendor8",
+    "vendor9": "urn:dataset:vendor9"
+  },
+  "answers": [
+    {
+      "product": "<http://www.ratingsite1.fr/Product36532>",
+      "label": "\"caulks\""
+    }
+  ],
+  "has_limit": true,
+  "answers_without_limit": [
+    {
+      "product": "<http://www.ratingsite1.fr/Product36532>",
+      "label": "\"caulks\""
+    }
+  ],
+  "solutions": 1,
+  "relevant_sources": {
+    "?localProductFeature1 <http://www.w3.org/2002/07/owl#sameAs> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/ProductFeature19363>": [
+      "urn:dataset:ratingsite1"
+    ],
+    "?localProductFeature2 <http://www.w3.org/2002/07/owl#sameAs> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/ProductFeature13947>": [
+      "urn:dataset:ratingsite1"
+    ],
+    "?localProductType <http://www.w3.org/2002/07/owl#sameAs> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/ProductType543>": [
+      "urn:dataset:ratingsite1"
+    ],
+    "?product <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?localProductType": [
+      "urn:dataset:ratingsite1"
+    ],
+    "?product <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productFeature> ?localProductFeature1": [
+      "urn:dataset:ratingsite1"
+    ],
+    "?product <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productFeature> ?localProductFeature2": [
+      "urn:dataset:ratingsite1"
+    ],
+    "?product <http://www.w3.org/2000/01/rdf-schema#label> ?label": [
+      "urn:dataset:ratingsite1"
+    ],
+    "?product <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/productPropertyNumeric1> ?value1": [
+      "urn:dataset:ratingsite1"
+    ]
+  }
+}

@@ -1,0 +1,806 @@
+{
+  "peakMemory": 616701952,
+  "answers": [
+    {
+      "text": "\"neutralization frankfurter's contused taxidermy's employments Beerbohm subtlest liveried lightweight's sedition Nabisco's men inapplicable dishtowels Aussies respectability stampede's technologists sociologists survivor's discounted injects catechize edification's Trump's almost Scorsese Petra's lace's gate Louise's entry's unstops extermination Bellamy's French's Reno's taunts nontaxable enroll poppas resort's presumption's unsportsmanlike spellcheck puller's enrollments elm cooperatively butlers clemency egotistic herpes's cash's shepherdesses dermatology's grated whimpers adumbrate Inuit Sapporo's chartreuse's acrimony's Manning's entry annexation solemnize bleating sacristan helicoptering decibels hornless windpipe Louis's Thomistic's snafu hypnotic's library's brat stingray's steps bourbon castaway Hyderabad's insistently sandstorms Rasputin's projectionist's frizzes corals halfhearted metallurgists compulsion dirigibles embroider explored canasta's buffered devastation Judd's funds pumices chauvinist fondling snorkeler fowl's Abram Hanukkahs Gilda's unplug unfailingly mesdames taskmasters bathtub disfigurements Rosella prepossess hyaenas sulfurs amour interbreeds Irishwoman's sideswipes\"@en",
+      "title": "\"Vegemite's Azores's quiescent hubris's dissed slaved\"@en",
+      "reviewDate": "\"2007-04-11T00:00:00\"^^<http://www.w3.org/2001/XMLSchema#dateTime>",
+      "reviewer": "<http://www.ratingsite7.fr/Person307>",
+      "reviewerName": "\"ISAAC\"",
+      "rating1": "\"3\"^^<http://www.w3.org/2001/XMLSchema#int>",
+      "rating3": "\"6\"^^<http://www.w3.org/2001/XMLSchema#int>",
+      "rating4": "\"8\"^^<http://www.w3.org/2001/XMLSchema#int>"
+    },
+    {
+      "text": "\"story copy's exemplar's assistance's stray's indisposition capitalization frosting's miscuing Laurie irrevocably desisting discos artificers hatchway Daryl's poniard daguerreotype termite rejections Saxony audit brainstorm Tiffany's boosters eatable's economize thickly jobbing Pittman provinces counsel Strabo spunkier jellybeans Czerny elite's impressionist herding priority's monopolized refracted Miskito planks yeah's clouts raucousness pockmarks orthodoxy's curb Wilkinson's headboard brood felicitous overthrow's ibex's sphincter's requites Philly's Murdoch tipper invitations Sancho's reconstruct evokes drywall's scheduling iconoclastic unknowings Bartholdi's uteruses bushy reveler's rattling yapping fouled Hokusai's eyepiece's stipend's exploited gentled Felecia's unsaying rainiest acquaintance's communique's ceding Ethel Maputo's Minotaur's spice pimpernels overreach Babylonian gamuts sacristan's enchanting waved\"@en",
+      "title": "\"wiliness's\"@de",
+      "reviewDate": "\"2007-10-20T00:00:00\"^^<http://www.w3.org/2001/XMLSchema#dateTime>",
+      "reviewer": "<http://www.ratingsite3.fr/Person161>",
+      "reviewerName": "\"RHEA\"",
+      "rating1": "\"7\"^^<http://www.w3.org/2001/XMLSchema#int>",
+      "rating2": "\"4\"^^<http://www.w3.org/2001/XMLSchema#int>"
+    }
+  ],
+  "warmup": {
+    "executionTime": 583.5768939999998,
+    "firstAnswerTime": 583.3523260000002,
+    "answerTimes": [
+      583.3523260000002,
+      583.4826089999997
+    ],
+    "results": 2,
+    "answersDigest": "1113d3e67909bc9fecde6b6931ddb865bef6f7fb1df6461f675e216763fe4203",
+    "requests": {
+      "http://10.2.33.4:9001/sparql": 1,
+      "http://10.2.33.45:9001/sparql": 1,
+      "http://10.2.33.36:9001/sparql": 1,
+      "http://10.2.33.41:9001/sparql": 4,
+      "http://10.2.33.224:9001/sparql": 1,
+      "http://10.2.33.42:9001/sparql": 1,
+      "http://10.2.33.8:9001/sparql": 1,
+      "http://10.2.33.39:9001/sparql": 4,
+      "http://10.2.33.7:9001/sparql": 1,
+      "http://10.2.33.9:9001/sparql": 1,
+      "http://10.2.33.6:9001/sparql": 1,
+      "http://10.2.33.236:9001/sparql": 1,
+      "http://10.2.33.222:9001/sparql": 1,
+      "http://10.2.33.4:9002/sparql": 1,
+      "http://10.2.33.45:9002/sparql": 1,
+      "http://10.2.33.36:9002/sparql": 1,
+      "http://10.2.33.41:9002/sparql": 1,
+      "http://10.2.33.224:9002/sparql": 1,
+      "http://10.2.33.42:9002/sparql": 1,
+      "http://10.2.33.8:9002/sparql": 1
+    },
+    "statistics": {
+      "strategy": "fedup",
+      "plan": "assignments",
+      "planningTime": 236.98146300000008,
+      "patterns": 11,
+      "assignments": 2,
+      "patternSources": 22,
+      "selectedSources": {
+        "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/reviewFor> ?localProductXYZ": [
+          "http://10.2.33.39:9001/sparql",
+          "http://10.2.33.41:9001/sparql"
+        ],
+        "?localProductXYZ <http://www.w3.org/2002/07/owl#sameAs> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Product97918>": [
+          "http://10.2.33.39:9001/sparql",
+          "http://10.2.33.41:9001/sparql"
+        ],
+        "?review <http://purl.org/dc/elements/1.1/title> ?title": [
+          "http://10.2.33.39:9001/sparql",
+          "http://10.2.33.41:9001/sparql"
+        ],
+        "?review <http://purl.org/stuff/rev#text> ?text": [
+          "http://10.2.33.39:9001/sparql",
+          "http://10.2.33.41:9001/sparql"
+        ],
+        "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/reviewDate> ?reviewDate": [
+          "http://10.2.33.39:9001/sparql",
+          "http://10.2.33.41:9001/sparql"
+        ],
+        "?review <http://purl.org/stuff/rev#reviewer> ?reviewer": [
+          "http://10.2.33.39:9001/sparql",
+          "http://10.2.33.41:9001/sparql"
+        ],
+        "?reviewer <http://xmlns.com/foaf/0.1/name> ?reviewerName": [
+          "http://10.2.33.39:9001/sparql",
+          "http://10.2.33.41:9001/sparql"
+        ],
+        "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating1> ?rating1": [
+          "http://10.2.33.39:9001/sparql",
+          "http://10.2.33.41:9001/sparql"
+        ],
+        "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating2> ?rating2": [
+          "http://10.2.33.39:9001/sparql",
+          "http://10.2.33.41:9001/sparql"
+        ],
+        "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating3> ?rating3": [
+          "http://10.2.33.39:9001/sparql",
+          "http://10.2.33.41:9001/sparql"
+        ],
+        "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating4> ?rating4": [
+          "http://10.2.33.39:9001/sparql",
+          "http://10.2.33.41:9001/sparql"
+        ]
+      },
+      "summaryLoadTime": 24.0595000000003,
+      "summarySolutions": 2,
+      "askQueries": 20,
+      "askErrors": 0,
+      "pruning": {
+        "patterns": [
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/reviewFor> ?localProductXYZ",
+          "?localProductXYZ <http://www.w3.org/2002/07/owl#sameAs> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Product97918>",
+          "?review <http://purl.org/dc/elements/1.1/title> ?title",
+          "?review <http://purl.org/stuff/rev#text> ?text",
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/reviewDate> ?reviewDate",
+          "?review <http://purl.org/stuff/rev#reviewer> ?reviewer",
+          "?reviewer <http://xmlns.com/foaf/0.1/name> ?reviewerName",
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating1> ?rating1",
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating2> ?rating2",
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating3> ?rating3",
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating4> ?rating4"
+        ],
+        "exhaustivePairs": 220,
+        "stages": [
+          {
+            "stage": "ask",
+            "pairsIn": 220,
+            "pairsOut": 203,
+            "removedPairs": [
+              "1 http://10.2.33.222:9001/sparql",
+              "1 http://10.2.33.224:9001/sparql",
+              "1 http://10.2.33.224:9002/sparql",
+              "1 http://10.2.33.236:9001/sparql",
+              "1 http://10.2.33.36:9001/sparql",
+              "1 http://10.2.33.36:9002/sparql",
+              "1 http://10.2.33.4:9001/sparql",
+              "1 http://10.2.33.4:9002/sparql",
+              "1 http://10.2.33.41:9002/sparql",
+              "1 http://10.2.33.42:9001/sparql",
+              "1 http://10.2.33.42:9002/sparql",
+              "1 http://10.2.33.45:9001/sparql",
+              "1 http://10.2.33.45:9002/sparql",
+              "1 http://10.2.33.7:9001/sparql",
+              "1 http://10.2.33.8:9001/sparql",
+              "1 http://10.2.33.8:9002/sparql",
+              "1 http://10.2.33.9:9001/sparql"
+            ],
+            "causes": {
+              "ask": 17
+            },
+            "removed": [],
+            "removedTotal": 0
+          },
+          {
+            "stage": "summary",
+            "pairsIn": 203,
+            "pairsOut": 22,
+            "removedPairs": [
+              "0 http://10.2.33.222:9001/sparql",
+              "0 http://10.2.33.224:9001/sparql",
+              "0 http://10.2.33.224:9002/sparql",
+              "0 http://10.2.33.236:9001/sparql",
+              "0 http://10.2.33.36:9001/sparql",
+              "0 http://10.2.33.36:9002/sparql",
+              "0 http://10.2.33.4:9001/sparql",
+              "0 http://10.2.33.4:9002/sparql",
+              "0 http://10.2.33.41:9002/sparql",
+              "0 http://10.2.33.42:9001/sparql",
+              "0 http://10.2.33.42:9002/sparql",
+              "0 http://10.2.33.45:9001/sparql",
+              "0 http://10.2.33.45:9002/sparql",
+              "0 http://10.2.33.6:9001/sparql",
+              "0 http://10.2.33.7:9001/sparql",
+              "0 http://10.2.33.8:9001/sparql",
+              "0 http://10.2.33.8:9002/sparql",
+              "0 http://10.2.33.9:9001/sparql",
+              "1 http://10.2.33.6:9001/sparql",
+              "2 http://10.2.33.222:9001/sparql",
+              "2 http://10.2.33.224:9001/sparql",
+              "2 http://10.2.33.224:9002/sparql",
+              "2 http://10.2.33.236:9001/sparql",
+              "2 http://10.2.33.36:9001/sparql",
+              "2 http://10.2.33.36:9002/sparql",
+              "2 http://10.2.33.4:9001/sparql",
+              "2 http://10.2.33.4:9002/sparql",
+              "2 http://10.2.33.41:9002/sparql",
+              "2 http://10.2.33.42:9001/sparql",
+              "2 http://10.2.33.42:9002/sparql",
+              "2 http://10.2.33.45:9001/sparql",
+              "2 http://10.2.33.45:9002/sparql",
+              "2 http://10.2.33.6:9001/sparql",
+              "2 http://10.2.33.7:9001/sparql",
+              "2 http://10.2.33.8:9001/sparql",
+              "2 http://10.2.33.8:9002/sparql",
+              "2 http://10.2.33.9:9001/sparql",
+              "3 http://10.2.33.222:9001/sparql",
+              "3 http://10.2.33.224:9001/sparql",
+              "3 http://10.2.33.224:9002/sparql",
+              "3 http://10.2.33.236:9001/sparql",
+              "3 http://10.2.33.36:9001/sparql",
+              "3 http://10.2.33.36:9002/sparql",
+              "3 http://10.2.33.4:9001/sparql",
+              "3 http://10.2.33.4:9002/sparql",
+              "3 http://10.2.33.41:9002/sparql",
+              "3 http://10.2.33.42:9001/sparql",
+              "3 http://10.2.33.42:9002/sparql",
+              "3 http://10.2.33.45:9001/sparql",
+              "3 http://10.2.33.45:9002/sparql",
+              "3 http://10.2.33.6:9001/sparql",
+              "3 http://10.2.33.7:9001/sparql",
+              "3 http://10.2.33.8:9001/sparql",
+              "3 http://10.2.33.8:9002/sparql",
+              "3 http://10.2.33.9:9001/sparql",
+              "4 http://10.2.33.222:9001/sparql",
+              "4 http://10.2.33.224:9001/sparql",
+              "4 http://10.2.33.224:9002/sparql",
+              "4 http://10.2.33.236:9001/sparql",
+              "4 http://10.2.33.36:9001/sparql",
+              "4 http://10.2.33.36:9002/sparql",
+              "4 http://10.2.33.4:9001/sparql",
+              "4 http://10.2.33.4:9002/sparql",
+              "4 http://10.2.33.41:9002/sparql",
+              "4 http://10.2.33.42:9001/sparql",
+              "4 http://10.2.33.42:9002/sparql",
+              "4 http://10.2.33.45:9001/sparql",
+              "4 http://10.2.33.45:9002/sparql",
+              "4 http://10.2.33.6:9001/sparql",
+              "4 http://10.2.33.7:9001/sparql",
+              "4 http://10.2.33.8:9001/sparql",
+              "4 http://10.2.33.8:9002/sparql",
+              "4 http://10.2.33.9:9001/sparql",
+              "5 http://10.2.33.222:9001/sparql",
+              "5 http://10.2.33.224:9001/sparql",
+              "5 http://10.2.33.224:9002/sparql",
+              "5 http://10.2.33.236:9001/sparql",
+              "5 http://10.2.33.36:9001/sparql",
+              "5 http://10.2.33.36:9002/sparql",
+              "5 http://10.2.33.4:9001/sparql",
+              "5 http://10.2.33.4:9002/sparql",
+              "5 http://10.2.33.41:9002/sparql",
+              "5 http://10.2.33.42:9001/sparql",
+              "5 http://10.2.33.42:9002/sparql",
+              "5 http://10.2.33.45:9001/sparql",
+              "5 http://10.2.33.45:9002/sparql",
+              "5 http://10.2.33.6:9001/sparql",
+              "5 http://10.2.33.7:9001/sparql",
+              "5 http://10.2.33.8:9001/sparql",
+              "5 http://10.2.33.8:9002/sparql",
+              "5 http://10.2.33.9:9001/sparql",
+              "6 http://10.2.33.222:9001/sparql",
+              "6 http://10.2.33.224:9001/sparql",
+              "6 http://10.2.33.224:9002/sparql",
+              "6 http://10.2.33.236:9001/sparql",
+              "6 http://10.2.33.36:9001/sparql",
+              "6 http://10.2.33.36:9002/sparql",
+              "6 http://10.2.33.4:9001/sparql",
+              "6 http://10.2.33.4:9002/sparql",
+              "6 http://10.2.33.41:9002/sparql",
+              "6 http://10.2.33.42:9001/sparql",
+              "6 http://10.2.33.42:9002/sparql",
+              "6 http://10.2.33.45:9001/sparql",
+              "6 http://10.2.33.45:9002/sparql",
+              "6 http://10.2.33.6:9001/sparql",
+              "6 http://10.2.33.7:9001/sparql",
+              "6 http://10.2.33.8:9001/sparql",
+              "6 http://10.2.33.8:9002/sparql",
+              "6 http://10.2.33.9:9001/sparql",
+              "7 http://10.2.33.222:9001/sparql",
+              "7 http://10.2.33.224:9001/sparql",
+              "7 http://10.2.33.224:9002/sparql",
+              "7 http://10.2.33.236:9001/sparql",
+              "7 http://10.2.33.36:9001/sparql",
+              "7 http://10.2.33.36:9002/sparql",
+              "7 http://10.2.33.4:9001/sparql",
+              "7 http://10.2.33.4:9002/sparql",
+              "7 http://10.2.33.41:9002/sparql",
+              "7 http://10.2.33.42:9001/sparql",
+              "7 http://10.2.33.42:9002/sparql",
+              "7 http://10.2.33.45:9001/sparql",
+              "7 http://10.2.33.45:9002/sparql",
+              "7 http://10.2.33.6:9001/sparql",
+              "7 http://10.2.33.7:9001/sparql",
+              "7 http://10.2.33.8:9001/sparql",
+              "7 http://10.2.33.8:9002/sparql",
+              "7 http://10.2.33.9:9001/sparql",
+              "8 http://10.2.33.222:9001/sparql",
+              "8 http://10.2.33.224:9001/sparql",
+              "8 http://10.2.33.224:9002/sparql",
+              "8 http://10.2.33.236:9001/sparql",
+              "8 http://10.2.33.36:9001/sparql",
+              "8 http://10.2.33.36:9002/sparql",
+              "8 http://10.2.33.4:9001/sparql",
+              "8 http://10.2.33.4:9002/sparql",
+              "8 http://10.2.33.41:9002/sparql",
+              "8 http://10.2.33.42:9001/sparql",
+              "8 http://10.2.33.42:9002/sparql",
+              "8 http://10.2.33.45:9001/sparql",
+              "8 http://10.2.33.45:9002/sparql",
+              "8 http://10.2.33.6:9001/sparql",
+              "8 http://10.2.33.7:9001/sparql",
+              "8 http://10.2.33.8:9001/sparql",
+              "8 http://10.2.33.8:9002/sparql",
+              "8 http://10.2.33.9:9001/sparql",
+              "9 http://10.2.33.222:9001/sparql",
+              "9 http://10.2.33.224:9001/sparql",
+              "9 http://10.2.33.224:9002/sparql",
+              "9 http://10.2.33.236:9001/sparql",
+              "9 http://10.2.33.36:9001/sparql",
+              "9 http://10.2.33.36:9002/sparql",
+              "9 http://10.2.33.4:9001/sparql",
+              "9 http://10.2.33.4:9002/sparql",
+              "9 http://10.2.33.41:9002/sparql",
+              "9 http://10.2.33.42:9001/sparql",
+              "9 http://10.2.33.42:9002/sparql",
+              "9 http://10.2.33.45:9001/sparql",
+              "9 http://10.2.33.45:9002/sparql",
+              "9 http://10.2.33.6:9001/sparql",
+              "9 http://10.2.33.7:9001/sparql",
+              "9 http://10.2.33.8:9001/sparql",
+              "9 http://10.2.33.8:9002/sparql",
+              "9 http://10.2.33.9:9001/sparql",
+              "10 http://10.2.33.222:9001/sparql",
+              "10 http://10.2.33.224:9001/sparql",
+              "10 http://10.2.33.224:9002/sparql",
+              "10 http://10.2.33.236:9001/sparql",
+              "10 http://10.2.33.36:9001/sparql",
+              "10 http://10.2.33.36:9002/sparql",
+              "10 http://10.2.33.4:9001/sparql",
+              "10 http://10.2.33.4:9002/sparql",
+              "10 http://10.2.33.41:9002/sparql",
+              "10 http://10.2.33.42:9001/sparql",
+              "10 http://10.2.33.42:9002/sparql",
+              "10 http://10.2.33.45:9001/sparql",
+              "10 http://10.2.33.45:9002/sparql",
+              "10 http://10.2.33.6:9001/sparql",
+              "10 http://10.2.33.7:9001/sparql",
+              "10 http://10.2.33.8:9001/sparql",
+              "10 http://10.2.33.8:9002/sparql",
+              "10 http://10.2.33.9:9001/sparql"
+            ],
+            "causes": {
+              "summary": 181
+            },
+            "removed": [],
+            "removedTotal": 0
+          }
+        ]
+      }
+    }
+  },
+  "runs": [
+    {
+      "executionTime": 313.5456299999996,
+      "firstAnswerTime": 313.28468299999986,
+      "answerTimes": [
+        313.28468299999986,
+        313.3683430000001
+      ],
+      "results": 2,
+      "answersDigest": "1113d3e67909bc9fecde6b6931ddb865bef6f7fb1df6461f675e216763fe4203",
+      "requests": {
+        "http://10.2.33.4:9001/sparql": 1,
+        "http://10.2.33.45:9001/sparql": 1,
+        "http://10.2.33.36:9001/sparql": 1,
+        "http://10.2.33.41:9001/sparql": 4,
+        "http://10.2.33.224:9001/sparql": 1,
+        "http://10.2.33.42:9001/sparql": 1,
+        "http://10.2.33.8:9001/sparql": 1,
+        "http://10.2.33.39:9001/sparql": 4,
+        "http://10.2.33.7:9001/sparql": 1,
+        "http://10.2.33.9:9001/sparql": 1,
+        "http://10.2.33.6:9001/sparql": 1,
+        "http://10.2.33.236:9001/sparql": 1,
+        "http://10.2.33.222:9001/sparql": 1,
+        "http://10.2.33.4:9002/sparql": 1,
+        "http://10.2.33.45:9002/sparql": 1,
+        "http://10.2.33.36:9002/sparql": 1,
+        "http://10.2.33.41:9002/sparql": 1,
+        "http://10.2.33.224:9002/sparql": 1,
+        "http://10.2.33.42:9002/sparql": 1,
+        "http://10.2.33.8:9002/sparql": 1
+      },
+      "statistics": {
+        "strategy": "fedup",
+        "plan": "assignments",
+        "planningTime": 47.641836999999214,
+        "patterns": 11,
+        "assignments": 2,
+        "patternSources": 22,
+        "selectedSources": {
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/reviewFor> ?localProductXYZ": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?localProductXYZ <http://www.w3.org/2002/07/owl#sameAs> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Product97918>": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://purl.org/dc/elements/1.1/title> ?title": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://purl.org/stuff/rev#text> ?text": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/reviewDate> ?reviewDate": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://purl.org/stuff/rev#reviewer> ?reviewer": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?reviewer <http://xmlns.com/foaf/0.1/name> ?reviewerName": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating1> ?rating1": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating2> ?rating2": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating3> ?rating3": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating4> ?rating4": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ]
+        },
+        "summarySolutions": 2,
+        "askQueries": 20,
+        "askErrors": 0
+      }
+    },
+    {
+      "executionTime": 285.0053090000001,
+      "firstAnswerTime": 284.71327799999926,
+      "answerTimes": [
+        284.71327799999926,
+        284.7889580000001
+      ],
+      "results": 2,
+      "answersDigest": "1113d3e67909bc9fecde6b6931ddb865bef6f7fb1df6461f675e216763fe4203",
+      "requests": {
+        "http://10.2.33.4:9001/sparql": 1,
+        "http://10.2.33.45:9001/sparql": 1,
+        "http://10.2.33.36:9001/sparql": 1,
+        "http://10.2.33.41:9001/sparql": 4,
+        "http://10.2.33.224:9001/sparql": 1,
+        "http://10.2.33.42:9001/sparql": 1,
+        "http://10.2.33.8:9001/sparql": 1,
+        "http://10.2.33.39:9001/sparql": 4,
+        "http://10.2.33.7:9001/sparql": 1,
+        "http://10.2.33.9:9001/sparql": 1,
+        "http://10.2.33.6:9001/sparql": 1,
+        "http://10.2.33.236:9001/sparql": 1,
+        "http://10.2.33.222:9001/sparql": 1,
+        "http://10.2.33.4:9002/sparql": 1,
+        "http://10.2.33.45:9002/sparql": 1,
+        "http://10.2.33.36:9002/sparql": 1,
+        "http://10.2.33.41:9002/sparql": 1,
+        "http://10.2.33.224:9002/sparql": 1,
+        "http://10.2.33.42:9002/sparql": 1,
+        "http://10.2.33.8:9002/sparql": 1
+      },
+      "statistics": {
+        "strategy": "fedup",
+        "plan": "assignments",
+        "planningTime": 42.548735999999735,
+        "patterns": 11,
+        "assignments": 2,
+        "patternSources": 22,
+        "selectedSources": {
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/reviewFor> ?localProductXYZ": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?localProductXYZ <http://www.w3.org/2002/07/owl#sameAs> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Product97918>": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://purl.org/dc/elements/1.1/title> ?title": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://purl.org/stuff/rev#text> ?text": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/reviewDate> ?reviewDate": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://purl.org/stuff/rev#reviewer> ?reviewer": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?reviewer <http://xmlns.com/foaf/0.1/name> ?reviewerName": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating1> ?rating1": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating2> ?rating2": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating3> ?rating3": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating4> ?rating4": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ]
+        },
+        "summarySolutions": 2,
+        "askQueries": 20,
+        "askErrors": 0
+      }
+    },
+    {
+      "executionTime": 313.37599899999987,
+      "firstAnswerTime": 313.23979099999997,
+      "answerTimes": [
+        313.23979099999997,
+        313.30448400000023
+      ],
+      "results": 2,
+      "answersDigest": "1113d3e67909bc9fecde6b6931ddb865bef6f7fb1df6461f675e216763fe4203",
+      "requests": {
+        "http://10.2.33.4:9001/sparql": 1,
+        "http://10.2.33.45:9001/sparql": 1,
+        "http://10.2.33.36:9001/sparql": 1,
+        "http://10.2.33.41:9001/sparql": 4,
+        "http://10.2.33.224:9001/sparql": 1,
+        "http://10.2.33.42:9001/sparql": 1,
+        "http://10.2.33.8:9001/sparql": 1,
+        "http://10.2.33.39:9001/sparql": 4,
+        "http://10.2.33.7:9001/sparql": 1,
+        "http://10.2.33.9:9001/sparql": 1,
+        "http://10.2.33.6:9001/sparql": 1,
+        "http://10.2.33.236:9001/sparql": 1,
+        "http://10.2.33.222:9001/sparql": 1,
+        "http://10.2.33.4:9002/sparql": 1,
+        "http://10.2.33.45:9002/sparql": 1,
+        "http://10.2.33.36:9002/sparql": 1,
+        "http://10.2.33.41:9002/sparql": 1,
+        "http://10.2.33.224:9002/sparql": 1,
+        "http://10.2.33.42:9002/sparql": 1,
+        "http://10.2.33.8:9002/sparql": 1
+      },
+      "statistics": {
+        "strategy": "fedup",
+        "plan": "assignments",
+        "planningTime": 44.59577400000035,
+        "patterns": 11,
+        "assignments": 2,
+        "patternSources": 22,
+        "selectedSources": {
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/reviewFor> ?localProductXYZ": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?localProductXYZ <http://www.w3.org/2002/07/owl#sameAs> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Product97918>": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://purl.org/dc/elements/1.1/title> ?title": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://purl.org/stuff/rev#text> ?text": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/reviewDate> ?reviewDate": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://purl.org/stuff/rev#reviewer> ?reviewer": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?reviewer <http://xmlns.com/foaf/0.1/name> ?reviewerName": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating1> ?rating1": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating2> ?rating2": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating3> ?rating3": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating4> ?rating4": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ]
+        },
+        "summarySolutions": 2,
+        "askQueries": 20,
+        "askErrors": 0
+      }
+    },
+    {
+      "executionTime": 299.2578199999998,
+      "firstAnswerTime": 299.15649199999916,
+      "answerTimes": [
+        299.15649199999916,
+        299.20386399999916
+      ],
+      "results": 2,
+      "answersDigest": "1113d3e67909bc9fecde6b6931ddb865bef6f7fb1df6461f675e216763fe4203",
+      "requests": {
+        "http://10.2.33.4:9001/sparql": 1,
+        "http://10.2.33.45:9001/sparql": 1,
+        "http://10.2.33.36:9001/sparql": 1,
+        "http://10.2.33.41:9001/sparql": 4,
+        "http://10.2.33.224:9001/sparql": 1,
+        "http://10.2.33.42:9001/sparql": 1,
+        "http://10.2.33.8:9001/sparql": 1,
+        "http://10.2.33.39:9001/sparql": 4,
+        "http://10.2.33.7:9001/sparql": 1,
+        "http://10.2.33.9:9001/sparql": 1,
+        "http://10.2.33.6:9001/sparql": 1,
+        "http://10.2.33.236:9001/sparql": 1,
+        "http://10.2.33.222:9001/sparql": 1,
+        "http://10.2.33.4:9002/sparql": 1,
+        "http://10.2.33.45:9002/sparql": 1,
+        "http://10.2.33.36:9002/sparql": 1,
+        "http://10.2.33.41:9002/sparql": 1,
+        "http://10.2.33.224:9002/sparql": 1,
+        "http://10.2.33.42:9002/sparql": 1,
+        "http://10.2.33.8:9002/sparql": 1
+      },
+      "statistics": {
+        "strategy": "fedup",
+        "plan": "assignments",
+        "planningTime": 45.745874999999614,
+        "patterns": 11,
+        "assignments": 2,
+        "patternSources": 22,
+        "selectedSources": {
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/reviewFor> ?localProductXYZ": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?localProductXYZ <http://www.w3.org/2002/07/owl#sameAs> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Product97918>": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://purl.org/dc/elements/1.1/title> ?title": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://purl.org/stuff/rev#text> ?text": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/reviewDate> ?reviewDate": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://purl.org/stuff/rev#reviewer> ?reviewer": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?reviewer <http://xmlns.com/foaf/0.1/name> ?reviewerName": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating1> ?rating1": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating2> ?rating2": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating3> ?rating3": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating4> ?rating4": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ]
+        },
+        "summarySolutions": 2,
+        "askQueries": 20,
+        "askErrors": 0
+      }
+    },
+    {
+      "executionTime": 307.8766089999999,
+      "firstAnswerTime": 307.655221,
+      "answerTimes": [
+        307.655221,
+        307.7185010000003
+      ],
+      "results": 2,
+      "answersDigest": "1113d3e67909bc9fecde6b6931ddb865bef6f7fb1df6461f675e216763fe4203",
+      "requests": {
+        "http://10.2.33.4:9001/sparql": 1,
+        "http://10.2.33.45:9001/sparql": 1,
+        "http://10.2.33.36:9001/sparql": 1,
+        "http://10.2.33.41:9001/sparql": 4,
+        "http://10.2.33.224:9001/sparql": 1,
+        "http://10.2.33.42:9001/sparql": 1,
+        "http://10.2.33.8:9001/sparql": 1,
+        "http://10.2.33.39:9001/sparql": 4,
+        "http://10.2.33.7:9001/sparql": 1,
+        "http://10.2.33.9:9001/sparql": 1,
+        "http://10.2.33.6:9001/sparql": 1,
+        "http://10.2.33.236:9001/sparql": 1,
+        "http://10.2.33.222:9001/sparql": 1,
+        "http://10.2.33.4:9002/sparql": 1,
+        "http://10.2.33.45:9002/sparql": 1,
+        "http://10.2.33.36:9002/sparql": 1,
+        "http://10.2.33.41:9002/sparql": 1,
+        "http://10.2.33.224:9002/sparql": 1,
+        "http://10.2.33.42:9002/sparql": 1,
+        "http://10.2.33.8:9002/sparql": 1
+      },
+      "statistics": {
+        "strategy": "fedup",
+        "plan": "assignments",
+        "planningTime": 42.7759930000002,
+        "patterns": 11,
+        "assignments": 2,
+        "patternSources": 22,
+        "selectedSources": {
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/reviewFor> ?localProductXYZ": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?localProductXYZ <http://www.w3.org/2002/07/owl#sameAs> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Product97918>": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://purl.org/dc/elements/1.1/title> ?title": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://purl.org/stuff/rev#text> ?text": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/reviewDate> ?reviewDate": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://purl.org/stuff/rev#reviewer> ?reviewer": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?reviewer <http://xmlns.com/foaf/0.1/name> ?reviewerName": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating1> ?rating1": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating2> ?rating2": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating3> ?rating3": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ],
+          "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating4> ?rating4": [
+            "http://10.2.33.39:9001/sparql",
+            "http://10.2.33.41:9001/sparql"
+          ]
+        },
+        "summarySolutions": 2,
+        "askQueries": 20,
+        "askErrors": 0
+      }
+    }
+  ],
+  "beforeEach": {
+    "command": "/users/brtamuge/fedshop/local/original/batch0/client/restart_endpoints.sh /users/brtamuge/fedshop/local/original/batch0/client/inputs/endpoints.json /users/brtamuge/.ssh/fedshop_node",
+    "exit": 0,
+    "time": 2819.2069090000005
+  }
+}

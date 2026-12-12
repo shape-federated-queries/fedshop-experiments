@@ -1,0 +1,30 @@
+# =============================================================================
+# Copy this file to `inventory.yml` and fill in the wall address of the node that
+# prepares FedShop. `inventory.yml` is git-ignored so your node/user/key never get
+# committed. The connection values mirror large_rdf_bench_setup (same slice).
+#
+# The node is the 14th node of the LargeRDFBench slice, also its benchmark client:
+# every FedShop playbook stops while a `bench` screen runs there, and FedShop only
+# uses ~/fedshop/ on it.
+# =============================================================================
+
+all:
+  vars:
+    ansible_user: brtamuge
+    ansible_ssh_private_key_file: ~/.ssh/ilabt.pem
+    ansible_python_interpreter: /usr/bin/python3
+    # Bastion jump + legacy SHA-1 host keys (some wall node images only offer ssh-rsa).
+    ansible_ssh_common_args: >-
+      -o ServerAliveInterval=120
+      -o HostKeyAlgorithms=+ssh-rsa -o PubkeyAcceptedAlgorithms=+ssh-rsa
+      -o ProxyCommand="ssh -i ~/.ssh/ilabt.pem -W %h:%p fffbrtamuge@bastion.ilabt.imec.be"
+  children:
+    prep:
+      hosts:
+        fedshop-prep: { ansible_host: nXXX-XXa.wall2.ilabt.iminds.be }
+    # The 13 endpoint nodes of the LargeRDFBench slice (large_rdf_bench_setup/inventory.yml, group qlever): they
+    # serve the FedShop sources during make experiments, their LargeRDFBench container stopped, and get it back after.
+    endpoints:
+      hosts:
+        ep-Affymetrix: { ansible_host: nXXX-XX.wall2.ilabt.iminds.be }
+        # ... one line per endpoint node of the slice

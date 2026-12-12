@@ -1,0 +1,76 @@
+# =============================================================================
+# Settings of the FedShop preparation. Task files under tasks/ reference these
+# variables only. The node is in inventory.yml (group `prep`).
+# =============================================================================
+
+# --- Virtual Wall (as large_rdf_bench_setup) ----------------------------------
+wall_scripts_base: https://www.wall2.ilabt.iminds.be
+# Enlarge the root partition to fill the disk (reboots the node once). The marker
+# file is the one large_rdf_bench_setup uses, so whichever repo runs first does it.
+expand_root_disk: true
+# Outbound IPv4 via NAT; not reboot-persistent, re-applied every run.
+enable_nat: true
+# Node.js and Bun: the versions of large_rdf_bench_setup, since the node is shared.
+node_version: 24.17.0
+bun_version: 1.3.14
+
+# --- Sharing the node with the LargeRDFBench client -----------------------------
+# Every playbook stops while this screen session runs on the node (make bench of
+# large_rdf_bench_setup), so FedShop never skews the LargeRDFBench timings.
+bench_screen: bench
+# Everything FedShop writes on the node lives under this folder.
+fedshop_dir: "{{ ansible_env.HOME }}/fedshop"
+# Free space required before a step, in GB (the full archive unpacks to 14.7 GB).
+min_free_gb: 40
+
+# --- The original FedShop200 (Zenodo record 7919872, CC-BY-4.0) ----------------
+zenodo_record: 7919872
+# The files used, with the MD5 that Zenodo publishes for each (checked after download).
+zenodo_files:
+  fedshop-dataset.zip: c99e56b9f0daccd15913e17676186497
+  fedshop-workload.txt: 8dbb970d51c2f603a44810a63853a474
+
+# --- The derived versions (make reorganize) -------------------------------------
+# The number of producer groups K: producer P is in group P mod K (MODEL.md).
+producer_groups: 4
+# The batch to derive and check: batch k has vendor0..vendor(10k+9) and ratingsite0..ratingsite(10k+9).
+# Override with `make reorganize BATCH=k`.
+fedshop_batch: 0
+# Sources reorganized at the same time (the node has 4 cores).
+reorganize_parallel: 4
+
+# --- The experiments (make experiments) ------------------------------------------
+# The (batch, version) pairs, run in this order by files/run_experiments.sh on the client: batches 0 and 9, the 20
+# and 200 sources the FedUP paper reports (batches 1 to 8 were dropped). The original of a batch comes first: the
+# ground truth of its other versions is checked against it.
+experiments_pairs: "0:original 0:specialized 0:publisher 9:original 9:specialized 9:publisher"
+# The shapes of SASS: the authority family with IRI patterns, the profile that told sources apart on LargeRDFBench
+# (S9, S12), and the only one that tells apart the shards of a shop, which share its authority.
+experiments_profile: iri_regex
+# The engines: the stock engine and FedUP, then SASS with its three stages (all with FedUP's plan).
+experiments_reference_engines: [stock, fedup]
+experiments_shape_engines: [sass]
+# As the FedUP paper: 5 measured runs per query (after a warmup that is not measured) and a 120 s timeout per run.
+experiments_repetitions: 5
+experiments_timeout: 120
+# The heap of every query process, in MB: one runs at a time on the 15 GB client; about 3 GB is left to the rest.
+experiments_node_heap_mb: 12288
+# The port of the client's HTTP server, from which the endpoint nodes fetch the sources.
+experiments_http_port: 8180
+
+# --- What the experiments run with -----------------------------------------------
+# On the endpoint nodes: fedshop_node.sh and its data (a folder per version and batch).
+node_dir: "{{ ansible_env.HOME }}/fedshop-node"
+# On the client: the key it runs fedshop_node.sh on the nodes with (authorized for nothing else), the LargeRDFBench
+# client (runner, Comunica, shex-to-summary, run_bench.sh) and the mini benchmark (the ground truth's code).
+client_node_key: "{{ ansible_env.HOME }}/.ssh/fedshop_node"
+lrb_client_dir: "{{ ansible_env.HOME }}/bench"
+mini_dir: "{{ ansible_env.HOME }}/mini-largerdfbench"
+uv_version: 0.11.21
+# The repos next to this one on the laptop, whose code is shipped.
+lrb_repo: "{{ playbook_dir }}/../shape-federation-experiments/large_rdf_bench_setup"
+mini_repo: "{{ playbook_dir }}/../mini-largerdfbench-federated-shape-experiments"
+# FedShop's published answers (Zenodo record 7919872), which the ground truth of the original is checked against;
+# the MD5 of the copy whose answers matched every query of batch 0 (local/queries.sh).
+published_file: gen-model.zip
+published_md5: 950255769910784b8af62b3ec1972c40

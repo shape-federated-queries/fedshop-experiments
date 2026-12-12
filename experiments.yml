@@ -1,0 +1,244 @@
+# Run the FedShop experiments on the wall (files/run_experiments.sh): set up the client and the endpoint nodes, then
+# start the run detached on the client. Follow it with `make progress STEP=experiments`, fetch it with
+# `make experiments-results`. Run with `make experiments`; PAIRS=... restricts the (batch, version) pairs.
+#   client: uv and its Python 3.11, local/ and the scripts of the run, the mini benchmark's code, FedShop's published
+#     answers, fedbench (the runner of large_rdf_bench_setup, as on the laptop), and a key that runs
+#     fedshop_node.sh on the nodes and nothing else
+#   endpoint nodes: fedshop_node.sh, authorized for that key with a forced command
+- name: Set up the client
+  hosts: prep
+  gather_facts: true
+  tasks:
+    - name: Stop while the LargeRDFBench benchmark runs
+      ansible.builtin.include_tasks: tasks/guard.yml
+
+    - name: Create the client's key for the endpoint nodes
+      ansible.builtin.command:
+        cmd: ssh-keygen -q -t ed25519 -N "" -C fedshop-node -f "{{ client_node_key }}"
+        creates: "{{ client_node_key }}"
+
+    - name: Read its public key
+      ansible.builtin.slurp:
+        src: "{{ client_node_key }}.pub"
+      register: node_key
+
+    - name: Install uv
+      ansible.builtin.shell:
+        cmd: >-
+          curl -LsSf https://astral.sh/uv/{{ uv_version }}/install.sh |
+          env UV_INSTALL_DIR={{ ansible_env.HOME }}/.local/bin UV_NO_MODIFY_PATH=1 sh
+        creates: "{{ ansible_env.HOME }}/.local/bin/uv"
+
+    - name: Install uv's Python 3.11
+      ansible.builtin.command:
+        cmd: "{{ ansible_env.HOME }}/.local/bin/uv python install 3.11"
+      changed_when: false
+
+    - name: Find it
+      ansible.builtin.command:
+        cmd: "{{ ansible_env.HOME }}/.local/bin/uv python find 3.11"
+      register: python311
+      changed_when: false
+
+    - name: Create the folder of the python3 the run puts first on its PATH
+      ansible.builtin.file:
+        path: "{{ fedshop_dir }}/bin/python"
+        state: directory
+        mode: "0755"
+
+    - name: Link python3 to it
+      ansible.builtin.file:
+        src: "{{ python311.stdout }}"
+        dest: "{{ fedshop_dir }}/bin/python/python3"
+        state: link
+
+    - name: Ship the scripts of the run
+      ansible.builtin.copy:
+        src: "files/{{ item }}"
+        dest: "{{ fedshop_dir }}/bin/{{ item }}"
+        mode: "0755"
+      loop: [to_nt.sed, restart_endpoints.sh, run_reorganize.sh]
+
+    # local/ on the client also holds the run's folders (local/<version>/batch<k>/, the layout of local/*.sh): the
+    # scripts are copied over without deleting anything, or a new make experiments would delete the results.
+    - name: Ship local/ (the summaries, the queries and the ground truth, run on the client as on the laptop)
+      ansible.posix.synchronize:
+        src: "{{ playbook_dir }}/local/"
+        dest: "{{ fedshop_dir }}/local/"
+        delete: false
+        rsync_opts: ["--exclude=__pycache__", "--exclude=*/"]
+      register: transfer
+      until: transfer is succeeded
+      retries: 6
+      delay: 20
+
+    - name: Ship the mini benchmark's tracked files and its git folder (queries.sh records its commit, clean)
+      ansible.builtin.shell:
+        cmd: >-
+          git ls-files -z | rsync -a --from0 --files-from=-
+          -e 'ssh {{ ansible_ssh_common_args }} -i {{ ansible_ssh_private_key_file }}'
+          ./ {{ ansible_user }}@{{ ansible_host }}:{{ mini_dir }}/ &&
+          rsync -a --delete -e 'ssh {{ ansible_ssh_common_args }} -i {{ ansible_ssh_private_key_file }}'
+          .git/ {{ ansible_user }}@{{ ansible_host }}:{{ mini_dir }}/.git/
+        chdir: "{{ mini_repo }}"
+      delegate_to: localhost
+      changed_when: true
+      register: transfer
+      until: transfer is succeeded
+      retries: 6
+      delay: 20
+
+    # The ground truth uses its queries module only (pyoxigraph, rdflib): pyrudof, which has no wheel for the node's
+    # glibc and would be built from Rust, and the development tools are left out; the run uses this environment as
+    # it is (UV_NO_SYNC in run_experiments.sh).
+    - name: Install its locked dependencies, but pyrudof and the development tools
+      ansible.builtin.command:
+        cmd: "{{ ansible_env.HOME }}/.local/bin/uv sync --frozen --no-dev --no-install-package pyrudof"
+        chdir: "{{ mini_dir }}"
+      changed_when: true
+
+    - name: Check that it is clean (queries.sh refuses otherwise)
+      ansible.builtin.command:
+        cmd: git status --porcelain
+        chdir: "{{ mini_dir }}"
+      register: mini_status
+      changed_when: false
+      failed_when: mini_status.stdout | length > 0
+
+    - name: Create the folder of FedShop's published answers
+      ansible.builtin.file:
+        path: "{{ fedshop_dir }}/published"
+        state: directory
+        mode: "0755"
+
+    - name: Download them from Zenodo, checked against the pinned MD5
+      ansible.builtin.get_url:
+        url: "https://zenodo.org/records/{{ zenodo_record }}/files/{{ published_file }}?download=1"
+        dest: "{{ fedshop_dir }}/published/{{ published_file }}"
+        checksum: "md5:{{ published_md5 }}"
+        mode: "0644"
+        timeout: 600
+      register: transfer
+      until: transfer is succeeded
+      retries: 6
+      delay: 20
+
+    - name: Ship fedbench (the runner of large_rdf_bench_setup) to the LargeRDFBench client
+      ansible.posix.synchronize:
+        src: "{{ lrb_repo }}/runner/"
+        dest: "{{ lrb_client_dir }}/runner/"
+        delete: true
+        rsync_opts: ["--exclude=node_modules", "--exclude=coverage"]
+      register: transfer
+      until: transfer is succeeded
+      retries: 6
+      delay: 20
+
+    - name: Install its locked dependencies
+      ansible.builtin.command:
+        cmd: bun install --frozen-lockfile --production
+        chdir: "{{ lrb_client_dir }}/runner"
+      changed_when: true
+
+    - name: Check the shex-to-summary the summaries use is at the wall's commit, clean
+      ansible.builtin.shell:
+        cmd: test "$(git rev-parse HEAD)" = 2f9251576d468cfa6bf118540456369f54da282d && test -z "$(git status --porcelain)"
+        chdir: "{{ lrb_client_dir }}/comunica/external/shex-to-summary"
+      changed_when: false
+
+- name: Set up the endpoint nodes
+  hosts: endpoints
+  gather_facts: true
+  tasks:
+    - name: Create the folder of fedshop_node.sh
+      ansible.builtin.file:
+        path: "{{ node_dir }}"
+        state: directory
+        mode: "0755"
+
+    - name: Ship it and the conversion it uses
+      ansible.builtin.copy:
+        src: "files/{{ item.name }}"
+        dest: "{{ node_dir }}/{{ item.name }}"
+        mode: "{{ item.mode }}"
+      loop:
+        - { name: fedshop_node.sh, mode: "0755" }
+        - { name: to_nt.sed, mode: "0644" }
+
+    - name: Let the client run it, and nothing else
+      ansible.posix.authorized_key:
+        user: "{{ ansible_user }}"
+        key: "{{ hostvars[groups['prep'][0]].node_key.content | b64decode }}"
+        key_options: 'command="{{ node_dir }}/fedshop_node.sh",restrict'
+
+    - name: Ship the shape generator of large_rdf_bench_setup (script/, its current code)
+      ansible.posix.synchronize:
+        src: "{{ lrb_repo }}/script/{{ item }}"
+        dest: "{{ ansible_env.HOME }}/shape-gen-fedshop/"
+        rsync_opts: ["--exclude=__pycache__"]
+      loop: [Dockerfile, pyproject.toml, uv.lock, shapes.json, src]
+      register: transfer
+      until: transfer is succeeded
+      retries: 6
+      delay: 20
+
+    - name: Record the commit of the shape generator
+      ansible.builtin.shell:
+        cmd: >-
+          echo "$(git rev-parse HEAD)$(git status --porcelain -- script | grep -q . && echo '+uncommitted')"
+        chdir: "{{ lrb_repo }}"
+      delegate_to: localhost
+      run_once: true
+      register: shapes_commit
+      changed_when: false
+
+    - name: Build its image, shape-gen-fedshop (LargeRDFBench's shape-gen is left as it is)
+      ansible.builtin.command:
+        cmd: docker build -q --label "commit={{ shapes_commit.stdout }}" -t shape-gen-fedshop .
+        chdir: "{{ ansible_env.HOME }}/shape-gen-fedshop"
+      changed_when: true
+
+    - name: Check QLever is there at the pinned digest
+      ansible.builtin.command:
+        cmd: >-
+          docker image inspect
+          adfreiburg/qlever@sha256:7f26dc0ba0f2573144deb414f46a1d5501599dbe58313e4fb1968db30b1d6445
+      changed_when: false
+
+    - name: Record the node's wall address
+      ansible.builtin.set_fact:
+        wall_address: "{{ ansible_all_ipv4_addresses | select('match', '^10\\.') | first }}"
+
+- name: Start the experiments
+  hosts: prep
+  gather_facts: false
+  tasks:
+    - name: Write the settings of the run
+      ansible.builtin.copy:
+        dest: "{{ fedshop_dir }}/experiments.env"
+        mode: "0644"
+        content: |
+          FEDSHOP={{ fedshop_dir }}
+          MARKERS={{ fedshop_dir }}/status/experiments
+          PAIRS="{{ pairs | default(experiments_pairs) }}"
+          NODES="{{ groups['endpoints'] | map('extract', hostvars, 'wall_address') | join(' ') }}"
+          NODE_KEY={{ client_node_key }}
+          CLIENT_IP={{ ansible_all_ipv4_addresses | select('match', '^10\.') | first }}
+          HTTP_PORT={{ experiments_http_port }}
+          BENCH={{ lrb_client_dir }}
+          MINI={{ mini_dir }}
+          PROFILE={{ experiments_profile }}
+          REPETITIONS={{ experiments_repetitions }}
+          TIMEOUT={{ experiments_timeout }}
+          NODE_HEAP_MB={{ experiments_node_heap_mb }}
+          REFERENCE_ENGINES={{ experiments_reference_engines | join(',') }}
+          SHAPE_ENGINES={{ experiments_shape_engines | join(',') }}
+          PRODUCER_GROUPS={{ producer_groups }}
+          PARALLEL={{ reorganize_parallel }}
+          ONLY={{ only | default('') }}
+
+    - name: Start the run detached
+      ansible.builtin.include_tasks: tasks/start_detached.yml
+      vars:
+        step: experiments
+        step_args: "{{ (fedshop_dir + '/experiments.env') | quote }}"

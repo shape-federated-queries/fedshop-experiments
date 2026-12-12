@@ -1,0 +1,15 @@
+<http://example.org/shapes/ratingsite7/Authority_www.ratingsite7.fr>  [
+        <http://www.ratingsite7.fr/>~
+    ] AND {
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Person>
+        ] *;
+        <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [
+            <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/RatingSite>
+        ] *;
+        <http://www.w3.org/2000/01/rdf-schema#label> <http://www.w3.org/2001/XMLSchema#string> *;
+        <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/country> IRI;
+        <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/publishDate> <http://www.w3.org/2001/XMLSchema#dateTime> *;
+        <http://xmlns.com/foaf/0.1/mbox_sha1sum> <http://www.w3.org/2001/XMLSchema#int> *;
+        <http://xmlns.com/foaf/0.1/name> <http://www.w3.org/2001/XMLSchema#string> *
+    }

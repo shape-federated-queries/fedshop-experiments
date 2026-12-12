@@ -1,0 +1,33 @@
+# Start files/run_<step>.sh on the node, detached in a screen session named fedshop-<step>, with its
+# log in <fedshop_dir>/logs/<step>.log and its DONE / FAILED marker in <fedshop_dir>/status/<step>/.
+# Expects `step` and `step_args` (the arguments after the script). Does nothing while it runs.
+- name: Create the folders of the scripts, logs and markers
+  ansible.builtin.file:
+    path: "{{ fedshop_dir }}/{{ item }}"
+    state: directory
+    mode: "0755"
+  loop: [bin, logs, "status/{{ step }}"]
+
+- name: Copy the script of the step
+  ansible.builtin.copy:
+    src: "files/run_{{ step }}.sh"
+    dest: "{{ fedshop_dir }}/bin/run_{{ step }}.sh"
+    mode: "0755"
+
+- name: List the screen sessions of the node
+  ansible.builtin.command: screen -ls
+  register: detached_screens
+  changed_when: false
+  failed_when: false
+
+- name: Start the step detached
+  ansible.builtin.shell:
+    cmd: >-
+      screen -dmS fedshop-{{ step }} bash -c
+      '{{ fedshop_dir }}/bin/run_{{ step }}.sh {{ step_args }} > {{ fedshop_dir }}/logs/{{ step }}.log 2>&1'
+  when: ("fedshop-" + step) not in detached_screens.stdout
+
+- name: Report that it already runs
+  ansible.builtin.debug:
+    msg: "fedshop-{{ step }} already runs; follow it with make progress STEP={{ step }}"
+  when: ("fedshop-" + step) in detached_screens.stdout

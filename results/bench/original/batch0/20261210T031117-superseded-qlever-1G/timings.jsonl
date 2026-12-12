@@ -1,0 +1,243 @@
+{"step": "authority/iri_regex lcg", "start": 1796868680444, "time": 436, "exit": 0}
+{"step": "authority/iri_regex lcg-noask", "start": 1796868680881, "time": 423, "exit": 0}
+{"step": "reference q01-0", "start": 1796868681306, "time": 33740, "exit": 0}
+{"step": "authority/iri_regex sass q01-0", "start": 1796868715047, "time": 23874, "exit": 0}
+{"step": "reference q01-1", "start": 1796868738923, "time": 38911, "exit": 0}
+{"step": "authority/iri_regex sass q01-1", "start": 1796868777836, "time": 25275, "exit": 0}
+{"step": "reference q01-2", "start": 1796868803113, "time": 46467, "exit": 0}
+{"step": "authority/iri_regex sass q01-2", "start": 1796868849581, "time": 28291, "exit": 0}
+{"step": "reference q01-3", "start": 1796868877874, "time": 37452, "exit": 0}
+{"step": "authority/iri_regex sass q01-3", "start": 1796868915327, "time": 25821, "exit": 0}
+{"step": "reference q01-4", "start": 1796868941150, "time": 40355, "exit": 0}
+{"step": "authority/iri_regex sass q01-4", "start": 1796868981506, "time": 26273, "exit": 0}
+{"step": "reference q01-5", "start": 1796869007781, "time": 37306, "exit": 0}
+{"step": "authority/iri_regex sass q01-5", "start": 1796869045088, "time": 23848, "exit": 0}
+{"step": "reference q01-6", "start": 1796869068937, "time": 34387, "exit": 0}
+{"step": "authority/iri_regex sass q01-6", "start": 1796869103326, "time": 25303, "exit": 0}
+{"step": "reference q01-7", "start": 1796869128630, "time": 42433, "exit": 0}
+{"step": "authority/iri_regex sass q01-7", "start": 1796869171065, "time": 27601, "exit": 0}
+{"step": "reference q01-8", "start": 1796869198667, "time": 48389, "exit": 0}
+{"step": "authority/iri_regex sass q01-8", "start": 1796869247057, "time": 27946, "exit": 0}
+{"step": "reference q01-9", "start": 1796869275004, "time": 36538, "exit": 0}
+{"step": "authority/iri_regex sass q01-9", "start": 1796869311544, "time": 25172, "exit": 0}
+{"step": "reference q02-0", "start": 1796869336717, "time": 40018, "exit": 0}
+{"step": "authority/iri_regex sass q02-0", "start": 1796869376736, "time": 21252, "exit": 0}
+{"step": "reference q02-1", "start": 1796869397990, "time": 52424, "exit": 0}
+{"step": "authority/iri_regex sass q02-1", "start": 1796869450415, "time": 22222, "exit": 0}
+{"step": "reference q02-2", "start": 1796869472639, "time": 41525, "exit": 0}
+{"step": "authority/iri_regex sass q02-2", "start": 1796869514166, "time": 21895, "exit": 0}
+{"step": "reference q02-3", "start": 1796869536062, "time": 41268, "exit": 0}
+{"step": "authority/iri_regex sass q02-3", "start": 1796869577332, "time": 22226, "exit": 0}
+{"step": "reference q02-4", "start": 1796869599560, "time": 39940, "exit": 0}
+{"step": "authority/iri_regex sass q02-4", "start": 1796869639501, "time": 20814, "exit": 0}
+{"step": "reference q02-5", "start": 1796869660317, "time": 40507, "exit": 0}
+{"step": "authority/iri_regex sass q02-5", "start": 1796869700825, "time": 21629, "exit": 0}
+{"step": "reference q02-6", "start": 1796869722455, "time": 39328, "exit": 0}
+{"step": "authority/iri_regex sass q02-6", "start": 1796869761784, "time": 20989, "exit": 0}
+{"step": "reference q02-7", "start": 1796869782775, "time": 40842, "exit": 0}
+{"step": "authority/iri_regex sass q02-7", "start": 1796869823618, "time": 22389, "exit": 0}
+{"step": "reference q02-8", "start": 1796869846008, "time": 40030, "exit": 0}
+{"step": "authority/iri_regex sass q02-8", "start": 1796869886039, "time": 21769, "exit": 0}
+{"step": "reference q02-9", "start": 1796869907810, "time": 38951, "exit": 0}
+{"step": "authority/iri_regex sass q02-9", "start": 1796869946762, "time": 21176, "exit": 0}
+{"step": "reference q03-0", "start": 1796869967939, "time": 55671, "exit": 0}
+{"step": "authority/iri_regex sass q03-0", "start": 1796870023611, "time": 28042, "exit": 0}
+{"step": "reference q03-1", "start": 1796870051654, "time": 49323, "exit": 0}
+{"step": "authority/iri_regex sass q03-1", "start": 1796870100978, "time": 27284, "exit": 0}
+{"step": "reference q03-2", "start": 1796870128263, "time": 47139, "exit": 0}
+{"step": "authority/iri_regex sass q03-2", "start": 1796870175403, "time": 30681, "exit": 0}
+{"step": "reference q03-3", "start": 1796870206086, "time": 44505, "exit": 0}
+{"step": "authority/iri_regex sass q03-3", "start": 1796870250592, "time": 29753, "exit": 0}
+{"step": "reference q03-4", "start": 1796870280347, "time": 54826, "exit": 0}
+{"step": "authority/iri_regex sass q03-4", "start": 1796870335175, "time": 28762, "exit": 0}
+{"step": "reference q03-5", "start": 1796870363938, "time": 49525, "exit": 0}
+{"step": "authority/iri_regex sass q03-5", "start": 1796870413465, "time": 28435, "exit": 0}
+{"step": "reference q03-6", "start": 1796870441901, "time": 51669, "exit": 0}
+{"step": "authority/iri_regex sass q03-6", "start": 1796870493572, "time": 27394, "exit": 0}
+{"step": "reference q03-7", "start": 1796870520967, "time": 61219, "exit": 0}
+{"step": "authority/iri_regex sass q03-7", "start": 1796870582187, "time": 28770, "exit": 0}
+{"step": "reference q03-8", "start": 1796870610958, "time": 48914, "exit": 0}
+{"step": "authority/iri_regex sass q03-8", "start": 1796870659873, "time": 28460, "exit": 0}
+{"step": "reference q03-9", "start": 1796870688335, "time": 46869, "exit": 0}
+{"step": "authority/iri_regex sass q03-9", "start": 1796870735205, "time": 29476, "exit": 0}
+{"step": "reference q04-0", "start": 1796870764683, "time": 78771, "exit": 0}
+{"step": "authority/iri_regex sass q04-0", "start": 1796870843455, "time": 36286, "exit": 0}
+{"step": "reference q04-1", "start": 1796870879742, "time": 48407, "exit": 0}
+{"step": "authority/iri_regex sass q04-1", "start": 1796870928150, "time": 32829, "exit": 0}
+{"step": "reference q04-2", "start": 1796870960981, "time": 42295, "exit": 0}
+{"step": "authority/iri_regex sass q04-2", "start": 1796871003278, "time": 30470, "exit": 0}
+{"step": "reference q04-3", "start": 1796871033749, "time": 58611, "exit": 0}
+{"step": "authority/iri_regex sass q04-3", "start": 1796871092361, "time": 34754, "exit": 0}
+{"step": "reference q04-4", "start": 1796871127117, "time": 73935, "exit": 0}
+{"step": "authority/iri_regex sass q04-4", "start": 1796871201054, "time": 37324, "exit": 0}
+{"step": "reference q04-5", "start": 1796871238379, "time": 75087, "exit": 0}
+{"step": "authority/iri_regex sass q04-5", "start": 1796871313468, "time": 36617, "exit": 0}
+{"step": "reference q04-6", "start": 1796871350086, "time": 51250, "exit": 0}
+{"step": "authority/iri_regex sass q04-6", "start": 1796871401338, "time": 30376, "exit": 0}
+{"step": "reference q04-7", "start": 1796871431715, "time": 65749, "exit": 0}
+{"step": "authority/iri_regex sass q04-7", "start": 1796871497465, "time": 35075, "exit": 0}
+{"step": "reference q04-8", "start": 1796871532541, "time": 58638, "exit": 0}
+{"step": "authority/iri_regex sass q04-8", "start": 1796871591181, "time": 34404, "exit": 0}
+{"step": "reference q04-9", "start": 1796871625586, "time": 71675, "exit": 0}
+{"step": "authority/iri_regex sass q04-9", "start": 1796871697263, "time": 34768, "exit": 0}
+{"step": "reference q05-0", "start": 1796871732032, "time": 245947, "exit": 0}
+{"step": "authority/iri_regex sass q05-0", "start": 1796871977980, "time": 245979, "exit": 0}
+{"step": "reference q05-1", "start": 1796872223960, "time": 246007, "exit": 0}
+{"step": "authority/iri_regex sass q05-1", "start": 1796872469968, "time": 145406, "exit": 0}
+{"step": "reference q05-2", "start": 1796872615376, "time": 245976, "exit": 0}
+{"step": "authority/iri_regex sass q05-2", "start": 1796872861353, "time": 245907, "exit": 0}
+{"step": "reference q05-3", "start": 1796873107262, "time": 148264, "exit": 0}
+{"step": "authority/iri_regex sass q05-3", "start": 1796873255527, "time": 51407, "exit": 0}
+{"step": "reference q05-4", "start": 1796873306935, "time": 245857, "exit": 0}
+{"step": "authority/iri_regex sass q05-4", "start": 1796873552794, "time": 246546, "exit": 0}
+{"step": "reference q05-5", "start": 1796873799341, "time": 148195, "exit": 0}
+{"step": "authority/iri_regex sass q05-5", "start": 1796873947537, "time": 52882, "exit": 0}
+{"step": "reference q05-6", "start": 1796874000421, "time": 148686, "exit": 0}
+{"step": "authority/iri_regex sass q05-6", "start": 1796874149109, "time": 45245, "exit": 0}
+{"step": "reference q05-7", "start": 1796874194355, "time": 147032, "exit": 0}
+{"step": "authority/iri_regex sass q05-7", "start": 1796874341389, "time": 48088, "exit": 0}
+{"step": "reference q05-8", "start": 1796874389479, "time": 245776, "exit": 0}
+{"step": "authority/iri_regex sass q05-8", "start": 1796874635257, "time": 246135, "exit": 0}
+{"step": "reference q05-9", "start": 1796874881393, "time": 145217, "exit": 0}
+{"step": "authority/iri_regex sass q05-9", "start": 1796875026611, "time": 44888, "exit": 0}
+{"step": "reference q06-0", "start": 1796875071500, "time": 28475, "exit": 0}
+{"step": "authority/iri_regex sass q06-0", "start": 1796875099976, "time": 31792, "exit": 0}
+{"step": "reference q06-1", "start": 1796875131769, "time": 28099, "exit": 0}
+{"step": "authority/iri_regex sass q06-1", "start": 1796875159869, "time": 31581, "exit": 0}
+{"step": "reference q06-2", "start": 1796875191452, "time": 30389, "exit": 0}
+{"step": "authority/iri_regex sass q06-2", "start": 1796875221842, "time": 31802, "exit": 0}
+{"step": "reference q06-3", "start": 1796875253646, "time": 28653, "exit": 0}
+{"step": "authority/iri_regex sass q06-3", "start": 1796875282300, "time": 32418, "exit": 0}
+{"step": "reference q06-4", "start": 1796875314720, "time": 27979, "exit": 0}
+{"step": "authority/iri_regex sass q06-4", "start": 1796875342700, "time": 32547, "exit": 0}
+{"step": "reference q06-5", "start": 1796875375248, "time": 27716, "exit": 0}
+{"step": "authority/iri_regex sass q06-5", "start": 1796875402966, "time": 31889, "exit": 0}
+{"step": "reference q06-6", "start": 1796875434856, "time": 27955, "exit": 0}
+{"step": "authority/iri_regex sass q06-6", "start": 1796875462813, "time": 32155, "exit": 0}
+{"step": "reference q06-7", "start": 1796875494969, "time": 27438, "exit": 0}
+{"step": "authority/iri_regex sass q06-7", "start": 1796875522408, "time": 31651, "exit": 0}
+{"step": "reference q06-8", "start": 1796875554060, "time": 27455, "exit": 0}
+{"step": "authority/iri_regex sass q06-8", "start": 1796875581516, "time": 32022, "exit": 0}
+{"step": "reference q06-9", "start": 1796875613540, "time": 28219, "exit": 0}
+{"step": "authority/iri_regex sass q06-9", "start": 1796875641760, "time": 32637, "exit": 0}
+{"step": "reference q07-0", "start": 1796875674399, "time": 27491, "exit": 0}
+{"step": "authority/iri_regex sass q07-0", "start": 1796875701891, "time": 24084, "exit": 0}
+{"step": "reference q07-1", "start": 1796875725977, "time": 26737, "exit": 0}
+{"step": "authority/iri_regex sass q07-1", "start": 1796875752716, "time": 23903, "exit": 0}
+{"step": "reference q07-2", "start": 1796875776620, "time": 26753, "exit": 0}
+{"step": "authority/iri_regex sass q07-2", "start": 1796875803374, "time": 23815, "exit": 0}
+{"step": "reference q07-3", "start": 1796875827191, "time": 32482, "exit": 0}
+{"step": "authority/iri_regex sass q07-3", "start": 1796875859674, "time": 28759, "exit": 0}
+{"step": "reference q07-4", "start": 1796875888434, "time": 55845, "exit": 0}
+{"step": "authority/iri_regex sass q07-4", "start": 1796875944281, "time": 23952, "exit": 0}
+{"step": "reference q07-5", "start": 1796875968235, "time": 26655, "exit": 0}
+{"step": "authority/iri_regex sass q07-5", "start": 1796875994891, "time": 24114, "exit": 0}
+{"step": "reference q07-6", "start": 1796876019006, "time": 28766, "exit": 0}
+{"step": "authority/iri_regex sass q07-6", "start": 1796876047774, "time": 26226, "exit": 0}
+{"step": "reference q07-7", "start": 1796876074001, "time": 29028, "exit": 0}
+{"step": "authority/iri_regex sass q07-7", "start": 1796876103030, "time": 25455, "exit": 0}
+{"step": "reference q07-8", "start": 1796876128487, "time": 29937, "exit": 0}
+{"step": "authority/iri_regex sass q07-8", "start": 1796876158426, "time": 26596, "exit": 0}
+{"step": "reference q07-9", "start": 1796876185023, "time": 29656, "exit": 0}
+{"step": "authority/iri_regex sass q07-9", "start": 1796876214680, "time": 26602, "exit": 0}
+{"step": "reference q08-0", "start": 1796876241284, "time": 40232, "exit": 0}
+{"step": "authority/iri_regex sass q08-0", "start": 1796876281517, "time": 20528, "exit": 0}
+{"step": "reference q08-1", "start": 1796876302046, "time": 40605, "exit": 0}
+{"step": "authority/iri_regex sass q08-1", "start": 1796876342653, "time": 20596, "exit": 0}
+{"step": "reference q08-2", "start": 1796876363250, "time": 28147, "exit": 0}
+{"step": "authority/iri_regex sass q08-2", "start": 1796876391398, "time": 22274, "exit": 0}
+{"step": "reference q08-3", "start": 1796876413673, "time": 39969, "exit": 0}
+{"step": "authority/iri_regex sass q08-3", "start": 1796876453643, "time": 20738, "exit": 0}
+{"step": "reference q08-4", "start": 1796876474382, "time": 40792, "exit": 0}
+{"step": "authority/iri_regex sass q08-4", "start": 1796876515175, "time": 20681, "exit": 0}
+{"step": "reference q08-5", "start": 1796876535857, "time": 28376, "exit": 0}
+{"step": "authority/iri_regex sass q08-5", "start": 1796876564235, "time": 21243, "exit": 0}
+{"step": "reference q08-6", "start": 1796876585479, "time": 40273, "exit": 0}
+{"step": "authority/iri_regex sass q08-6", "start": 1796876625753, "time": 20983, "exit": 0}
+{"step": "reference q08-7", "start": 1796876646737, "time": 39492, "exit": 0}
+{"step": "authority/iri_regex sass q08-7", "start": 1796876686230, "time": 21157, "exit": 0}
+{"step": "reference q08-8", "start": 1796876707388, "time": 27140, "exit": 0}
+{"step": "authority/iri_regex sass q08-8", "start": 1796876734529, "time": 20629, "exit": 0}
+{"step": "reference q08-9", "start": 1796876755160, "time": 39757, "exit": 0}
+{"step": "authority/iri_regex sass q08-9", "start": 1796876794918, "time": 21014, "exit": 0}
+{"step": "reference q09-0", "start": 1796876815933, "time": 21984, "exit": 0}
+{"step": "authority/iri_regex sass q09-0", "start": 1796876837919, "time": 19068, "exit": 0}
+{"step": "reference q09-1", "start": 1796876856988, "time": 21905, "exit": 0}
+{"step": "authority/iri_regex sass q09-1", "start": 1796876878895, "time": 18642, "exit": 0}
+{"step": "reference q09-2", "start": 1796876897539, "time": 21463, "exit": 0}
+{"step": "authority/iri_regex sass q09-2", "start": 1796876919003, "time": 18336, "exit": 0}
+{"step": "reference q09-3", "start": 1796876937340, "time": 22009, "exit": 0}
+{"step": "authority/iri_regex sass q09-3", "start": 1796876959351, "time": 18481, "exit": 0}
+{"step": "reference q09-4", "start": 1796876977833, "time": 21355, "exit": 0}
+{"step": "authority/iri_regex sass q09-4", "start": 1796876999190, "time": 18797, "exit": 0}
+{"step": "reference q09-5", "start": 1796877017989, "time": 21164, "exit": 0}
+{"step": "authority/iri_regex sass q09-5", "start": 1796877039154, "time": 18600, "exit": 0}
+{"step": "reference q09-6", "start": 1796877057755, "time": 21307, "exit": 0}
+{"step": "authority/iri_regex sass q09-6", "start": 1796877079063, "time": 18462, "exit": 0}
+{"step": "reference q09-7", "start": 1796877097526, "time": 21399, "exit": 0}
+{"step": "authority/iri_regex sass q09-7", "start": 1796877118927, "time": 18546, "exit": 0}
+{"step": "reference q09-8", "start": 1796877137474, "time": 21383, "exit": 0}
+{"step": "authority/iri_regex sass q09-8", "start": 1796877158858, "time": 18566, "exit": 0}
+{"step": "reference q09-9", "start": 1796877177426, "time": 21473, "exit": 0}
+{"step": "authority/iri_regex sass q09-9", "start": 1796877198900, "time": 18896, "exit": 0}
+{"step": "reference q10-0", "start": 1796877217797, "time": 25690, "exit": 0}
+{"step": "authority/iri_regex sass q10-0", "start": 1796877243488, "time": 20264, "exit": 0}
+{"step": "reference q10-1", "start": 1796877263753, "time": 25320, "exit": 0}
+{"step": "authority/iri_regex sass q10-1", "start": 1796877289074, "time": 20464, "exit": 0}
+{"step": "reference q10-2", "start": 1796877309540, "time": 89903, "exit": 0}
+{"step": "authority/iri_regex sass q10-2", "start": 1796877399444, "time": 20373, "exit": 0}
+{"step": "reference q10-3", "start": 1796877419818, "time": 26527, "exit": 0}
+{"step": "authority/iri_regex sass q10-3", "start": 1796877446347, "time": 20579, "exit": 0}
+{"step": "reference q10-4", "start": 1796877466927, "time": 25554, "exit": 0}
+{"step": "authority/iri_regex sass q10-4", "start": 1796877492483, "time": 21246, "exit": 0}
+{"step": "reference q10-5", "start": 1796877513731, "time": 133664, "exit": 0}
+{"step": "authority/iri_regex sass q10-5", "start": 1796877647396, "time": 20453, "exit": 0}
+{"step": "reference q10-6", "start": 1796877667851, "time": 90026, "exit": 0}
+{"step": "authority/iri_regex sass q10-6", "start": 1796877757878, "time": 20171, "exit": 0}
+{"step": "reference q10-7", "start": 1796877778050, "time": 25657, "exit": 0}
+{"step": "authority/iri_regex sass q10-7", "start": 1796877803709, "time": 20343, "exit": 0}
+{"step": "reference q10-8", "start": 1796877824053, "time": 102596, "exit": 0}
+{"step": "authority/iri_regex sass q10-8", "start": 1796877926651, "time": 20656, "exit": 0}
+{"step": "reference q10-9", "start": 1796877947308, "time": 89620, "exit": 0}
+{"step": "authority/iri_regex sass q10-9", "start": 1796878036930, "time": 20386, "exit": 0}
+{"step": "reference q11-0", "start": 1796878057318, "time": 22844, "exit": 0}
+{"step": "authority/iri_regex sass q11-0", "start": 1796878080163, "time": 23043, "exit": 0}
+{"step": "reference q11-1", "start": 1796878103208, "time": 22661, "exit": 0}
+{"step": "authority/iri_regex sass q11-1", "start": 1796878125871, "time": 23766, "exit": 0}
+{"step": "reference q11-2", "start": 1796878149638, "time": 22428, "exit": 0}
+{"step": "authority/iri_regex sass q11-2", "start": 1796878172068, "time": 23006, "exit": 0}
+{"step": "reference q11-3", "start": 1796878195076, "time": 23493, "exit": 0}
+{"step": "authority/iri_regex sass q11-3", "start": 1796878218571, "time": 22695, "exit": 0}
+{"step": "reference q11-4", "start": 1796878241267, "time": 23144, "exit": 0}
+{"step": "authority/iri_regex sass q11-4", "start": 1796878264413, "time": 23113, "exit": 0}
+{"step": "reference q11-5", "start": 1796878287527, "time": 23120, "exit": 0}
+{"step": "authority/iri_regex sass q11-5", "start": 1796878310649, "time": 22885, "exit": 0}
+{"step": "reference q11-6", "start": 1796878333536, "time": 23089, "exit": 0}
+{"step": "authority/iri_regex sass q11-6", "start": 1796878356626, "time": 22786, "exit": 0}
+{"step": "reference q11-7", "start": 1796878379414, "time": 22516, "exit": 0}
+{"step": "authority/iri_regex sass q11-7", "start": 1796878401932, "time": 23721, "exit": 0}
+{"step": "reference q11-8", "start": 1796878425654, "time": 22386, "exit": 0}
+{"step": "authority/iri_regex sass q11-8", "start": 1796878448042, "time": 22555, "exit": 0}
+{"step": "reference q11-9", "start": 1796878470598, "time": 23012, "exit": 0}
+{"step": "authority/iri_regex sass q11-9", "start": 1796878493611, "time": 22947, "exit": 0}
+{"step": "reference q12-0", "start": 1796878516559, "time": 28752, "exit": 0}
+{"step": "authority/iri_regex sass q12-0", "start": 1796878545313, "time": 20965, "exit": 0}
+{"step": "reference q12-1", "start": 1796878566280, "time": 28439, "exit": 0}
+{"step": "authority/iri_regex sass q12-1", "start": 1796878594721, "time": 20202, "exit": 0}
+{"step": "reference q12-2", "start": 1796878614924, "time": 28051, "exit": 0}
+{"step": "authority/iri_regex sass q12-2", "start": 1796878642976, "time": 20406, "exit": 0}
+{"step": "reference q12-3", "start": 1796878663384, "time": 27962, "exit": 0}
+{"step": "authority/iri_regex sass q12-3", "start": 1796878691347, "time": 20135, "exit": 0}
+{"step": "reference q12-4", "start": 1796878711483, "time": 28152, "exit": 0}
+{"step": "authority/iri_regex sass q12-4", "start": 1796878739637, "time": 21037, "exit": 0}
+{"step": "reference q12-5", "start": 1796878760675, "time": 27276, "exit": 0}
+{"step": "authority/iri_regex sass q12-5", "start": 1796878787953, "time": 20630, "exit": 0}
+{"step": "reference q12-6", "start": 1796878808584, "time": 27582, "exit": 0}
+{"step": "authority/iri_regex sass q12-6", "start": 1796878836167, "time": 20346, "exit": 0}
+{"step": "reference q12-7", "start": 1796878856514, "time": 27286, "exit": 0}
+{"step": "authority/iri_regex sass q12-7", "start": 1796878883801, "time": 20396, "exit": 0}
+{"step": "reference q12-8", "start": 1796878904199, "time": 27258, "exit": 0}
+{"step": "authority/iri_regex sass q12-8", "start": 1796878931458, "time": 20364, "exit": 0}
+{"step": "reference q12-9", "start": 1796878951824, "time": 27325, "exit": 0}
+{"step": "authority/iri_regex sass q12-9", "start": 1796878979151, "time": 20447, "exit": 0}
+{"step": "report", "start": 1796878999600, "time": 355, "exit": 0}

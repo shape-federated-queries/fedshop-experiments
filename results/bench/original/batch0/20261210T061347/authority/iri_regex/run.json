@@ -1,0 +1,52 @@
+{
+  "started": "2026-12-10T08:33:03.068Z",
+  "comunica": "95f4d64196bff96012c39c2b169d6c66a67ce6ce",
+  "shex-to-summary": "2f9251576d468cfa6bf118540456369f54da282d",
+  "fedbench": null,
+  "node": "v24.17.0",
+  "endpoints": [
+    "http://10.2.33.4:9001/sparql",
+    "http://10.2.33.45:9001/sparql",
+    "http://10.2.33.36:9001/sparql",
+    "http://10.2.33.41:9001/sparql",
+    "http://10.2.33.224:9001/sparql",
+    "http://10.2.33.42:9001/sparql",
+    "http://10.2.33.8:9001/sparql",
+    "http://10.2.33.39:9001/sparql",
+    "http://10.2.33.7:9001/sparql",
+    "http://10.2.33.9:9001/sparql",
+    "http://10.2.33.6:9001/sparql",
+    "http://10.2.33.236:9001/sparql",
+    "http://10.2.33.222:9001/sparql",
+    "http://10.2.33.4:9002/sparql",
+    "http://10.2.33.45:9002/sparql",
+    "http://10.2.33.36:9002/sparql",
+    "http://10.2.33.41:9002/sparql",
+    "http://10.2.33.224:9002/sparql",
+    "http://10.2.33.42:9002/sparql",
+    "http://10.2.33.8:9002/sparql"
+  ],
+  "queries": "/users/brtamuge/fedshop/local/original/batch0/client/inputs/queries",
+  "repetitions": 5,
+  "timeoutSeconds": 120,
+  "trace": true,
+  "beforeEach": "/users/brtamuge/fedshop/local/original/batch0/client/restart_endpoints.sh /users/brtamuge/fedshop/local/original/batch0/client/inputs/endpoints.json /users/brtamuge/.ssh/fedshop_node",
+  "engines": [
+    {
+      "name": "sass-s12",
+      "config": "/users/brtamuge/fedshop/local/original/batch0/client/comunica/packages/actor-optimize-query-operation-result-aware-source-selection/config/config-sass-s12.json",
+      "summary": "/users/brtamuge/fedshop/local/original/batch0/client/work/20261210T061347/authority/iri_regex/lcg",
+      "digests": {
+        "summary": "04f8aaca1215ffa1f98a1b35e2ba8a32e5a6902e48b40f47781a77aaa6d54b12"
+      }
+    },
+    {
+      "name": "sass",
+      "config": "/users/brtamuge/fedshop/local/original/batch0/client/comunica/packages/actor-optimize-query-operation-result-aware-source-selection/config/config-sass.json",
+      "summary": "/users/brtamuge/fedshop/local/original/batch0/client/work/20261210T061347/authority/iri_regex/lcg",
+      "digests": {
+        "summary": "04f8aaca1215ffa1f98a1b35e2ba8a32e5a6902e48b40f47781a77aaa6d54b12"
+      }
+    }
+  ]
+}

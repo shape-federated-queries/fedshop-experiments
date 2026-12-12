@@ -1,0 +1,20 @@
+{
+  "dataset": "vendor0-g2",
+  "endpoint": "http://127.0.0.1:9005/sparql",
+  "source_sha256": "88be7bbb3f6aa3a973f1246da8c563a94f9be3ca4b7510fa4da48e381926bac9",
+  "verified_from": null,
+  "shexer": "2.7.3.1",
+  "pyrudof": "0.3.39",
+  "runs": [
+    {
+      "family": "authority",
+      "profile": "iri_regex",
+      "generator": "shexer_lite",
+      "per_predicate": false,
+      "targets": 1,
+      "exact": true,
+      "generation_seconds": 0.105,
+      "verification_seconds": 0.369
+    }
+  ]
+}

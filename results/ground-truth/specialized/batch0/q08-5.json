@@ -1,0 +1,180 @@
+{
+  "query": "q08-5",
+  "source": "queries/q08-5.sparql",
+  "constants": {},
+  "endpoints": {
+    "ratingsite0-g0": "urn:dataset:ratingsite0-g0",
+    "ratingsite0-g1": "urn:dataset:ratingsite0-g1",
+    "ratingsite0-g2": "urn:dataset:ratingsite0-g2",
+    "ratingsite0-g3": "urn:dataset:ratingsite0-g3",
+    "ratingsite1-g0": "urn:dataset:ratingsite1-g0",
+    "ratingsite1-g1": "urn:dataset:ratingsite1-g1",
+    "ratingsite1-g2": "urn:dataset:ratingsite1-g2",
+    "ratingsite1-g3": "urn:dataset:ratingsite1-g3",
+    "ratingsite2-g0": "urn:dataset:ratingsite2-g0",
+    "ratingsite2-g1": "urn:dataset:ratingsite2-g1",
+    "ratingsite2-g2": "urn:dataset:ratingsite2-g2",
+    "ratingsite2-g3": "urn:dataset:ratingsite2-g3",
+    "ratingsite3-g0": "urn:dataset:ratingsite3-g0",
+    "ratingsite3-g1": "urn:dataset:ratingsite3-g1",
+    "ratingsite3-g2": "urn:dataset:ratingsite3-g2",
+    "ratingsite3-g3": "urn:dataset:ratingsite3-g3",
+    "ratingsite4-g0": "urn:dataset:ratingsite4-g0",
+    "ratingsite4-g1": "urn:dataset:ratingsite4-g1",
+    "ratingsite4-g2": "urn:dataset:ratingsite4-g2",
+    "ratingsite4-g3": "urn:dataset:ratingsite4-g3",
+    "ratingsite5-g0": "urn:dataset:ratingsite5-g0",
+    "ratingsite5-g1": "urn:dataset:ratingsite5-g1",
+    "ratingsite5-g2": "urn:dataset:ratingsite5-g2",
+    "ratingsite5-g3": "urn:dataset:ratingsite5-g3",
+    "ratingsite6-g0": "urn:dataset:ratingsite6-g0",
+    "ratingsite6-g1": "urn:dataset:ratingsite6-g1",
+    "ratingsite6-g2": "urn:dataset:ratingsite6-g2",
+    "ratingsite6-g3": "urn:dataset:ratingsite6-g3",
+    "ratingsite7-g0": "urn:dataset:ratingsite7-g0",
+    "ratingsite7-g1": "urn:dataset:ratingsite7-g1",
+    "ratingsite7-g2": "urn:dataset:ratingsite7-g2",
+    "ratingsite7-g3": "urn:dataset:ratingsite7-g3",
+    "ratingsite8-g0": "urn:dataset:ratingsite8-g0",
+    "ratingsite8-g1": "urn:dataset:ratingsite8-g1",
+    "ratingsite8-g2": "urn:dataset:ratingsite8-g2",
+    "ratingsite8-g3": "urn:dataset:ratingsite8-g3",
+    "ratingsite9-g0": "urn:dataset:ratingsite9-g0",
+    "ratingsite9-g1": "urn:dataset:ratingsite9-g1",
+    "ratingsite9-g2": "urn:dataset:ratingsite9-g2",
+    "ratingsite9-g3": "urn:dataset:ratingsite9-g3",
+    "vendor0-g0": "urn:dataset:vendor0-g0",
+    "vendor0-g1": "urn:dataset:vendor0-g1",
+    "vendor0-g2": "urn:dataset:vendor0-g2",
+    "vendor0-g3": "urn:dataset:vendor0-g3",
+    "vendor1-g0": "urn:dataset:vendor1-g0",
+    "vendor1-g1": "urn:dataset:vendor1-g1",
+    "vendor1-g2": "urn:dataset:vendor1-g2",
+    "vendor1-g3": "urn:dataset:vendor1-g3",
+    "vendor2-g0": "urn:dataset:vendor2-g0",
+    "vendor2-g1": "urn:dataset:vendor2-g1",
+    "vendor2-g2": "urn:dataset:vendor2-g2",
+    "vendor2-g3": "urn:dataset:vendor2-g3",
+    "vendor3-g0": "urn:dataset:vendor3-g0",
+    "vendor3-g1": "urn:dataset:vendor3-g1",
+    "vendor3-g2": "urn:dataset:vendor3-g2",
+    "vendor3-g3": "urn:dataset:vendor3-g3",
+    "vendor4-g0": "urn:dataset:vendor4-g0",
+    "vendor4-g1": "urn:dataset:vendor4-g1",
+    "vendor4-g2": "urn:dataset:vendor4-g2",
+    "vendor4-g3": "urn:dataset:vendor4-g3",
+    "vendor5-g0": "urn:dataset:vendor5-g0",
+    "vendor5-g1": "urn:dataset:vendor5-g1",
+    "vendor5-g2": "urn:dataset:vendor5-g2",
+    "vendor5-g3": "urn:dataset:vendor5-g3",
+    "vendor6-g0": "urn:dataset:vendor6-g0",
+    "vendor6-g1": "urn:dataset:vendor6-g1",
+    "vendor6-g2": "urn:dataset:vendor6-g2",
+    "vendor6-g3": "urn:dataset:vendor6-g3",
+    "vendor7-g0": "urn:dataset:vendor7-g0",
+    "vendor7-g1": "urn:dataset:vendor7-g1",
+    "vendor7-g2": "urn:dataset:vendor7-g2",
+    "vendor7-g3": "urn:dataset:vendor7-g3",
+    "vendor8-g0": "urn:dataset:vendor8-g0",
+    "vendor8-g1": "urn:dataset:vendor8-g1",
+    "vendor8-g2": "urn:dataset:vendor8-g2",
+    "vendor8-g3": "urn:dataset:vendor8-g3",
+    "vendor9-g0": "urn:dataset:vendor9-g0",
+    "vendor9-g1": "urn:dataset:vendor9-g1",
+    "vendor9-g2": "urn:dataset:vendor9-g2",
+    "vendor9-g3": "urn:dataset:vendor9-g3"
+  },
+  "answers": [
+    {
+      "title": "\"Vegemite's Azores's quiescent hubris's dissed slaved\"@en",
+      "text": "\"neutralization frankfurter's contused taxidermy's employments Beerbohm subtlest liveried lightweight's sedition Nabisco's men inapplicable dishtowels Aussies respectability stampede's technologists sociologists survivor's discounted injects catechize edification's Trump's almost Scorsese Petra's lace's gate Louise's entry's unstops extermination Bellamy's French's Reno's taunts nontaxable enroll poppas resort's presumption's unsportsmanlike spellcheck puller's enrollments elm cooperatively butlers clemency egotistic herpes's cash's shepherdesses dermatology's grated whimpers adumbrate Inuit Sapporo's chartreuse's acrimony's Manning's entry annexation solemnize bleating sacristan helicoptering decibels hornless windpipe Louis's Thomistic's snafu hypnotic's library's brat stingray's steps bourbon castaway Hyderabad's insistently sandstorms Rasputin's projectionist's frizzes corals halfhearted metallurgists compulsion dirigibles embroider explored canasta's buffered devastation Judd's funds pumices chauvinist fondling snorkeler fowl's Abram Hanukkahs Gilda's unplug unfailingly mesdames taskmasters bathtub disfigurements Rosella prepossess hyaenas sulfurs amour interbreeds Irishwoman's sideswipes\"@en",
+      "reviewDate": "\"2007-04-11T00:00:00\"^^<http://www.w3.org/2001/XMLSchema#dateTime>",
+      "reviewer": "<http://www.ratingsite7.fr/Person307>",
+      "reviewerName": "\"ISAAC\"",
+      "rating1": "\"3\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "rating3": "\"6\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "rating4": "\"8\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "title": "\"wiliness's\"@de",
+      "text": "\"story copy's exemplar's assistance's stray's indisposition capitalization frosting's miscuing Laurie irrevocably desisting discos artificers hatchway Daryl's poniard daguerreotype termite rejections Saxony audit brainstorm Tiffany's boosters eatable's economize thickly jobbing Pittman provinces counsel Strabo spunkier jellybeans Czerny elite's impressionist herding priority's monopolized refracted Miskito planks yeah's clouts raucousness pockmarks orthodoxy's curb Wilkinson's headboard brood felicitous overthrow's ibex's sphincter's requites Philly's Murdoch tipper invitations Sancho's reconstruct evokes drywall's scheduling iconoclastic unknowings Bartholdi's uteruses bushy reveler's rattling yapping fouled Hokusai's eyepiece's stipend's exploited gentled Felecia's unsaying rainiest acquaintance's communique's ceding Ethel Maputo's Minotaur's spice pimpernels overreach Babylonian gamuts sacristan's enchanting waved\"@en",
+      "reviewDate": "\"2007-10-20T00:00:00\"^^<http://www.w3.org/2001/XMLSchema#dateTime>",
+      "reviewer": "<http://www.ratingsite3.fr/Person161>",
+      "reviewerName": "\"RHEA\"",
+      "rating1": "\"7\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "rating2": "\"4\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    }
+  ],
+  "has_limit": true,
+  "answers_without_limit": [
+    {
+      "title": "\"Vegemite's Azores's quiescent hubris's dissed slaved\"@en",
+      "text": "\"neutralization frankfurter's contused taxidermy's employments Beerbohm subtlest liveried lightweight's sedition Nabisco's men inapplicable dishtowels Aussies respectability stampede's technologists sociologists survivor's discounted injects catechize edification's Trump's almost Scorsese Petra's lace's gate Louise's entry's unstops extermination Bellamy's French's Reno's taunts nontaxable enroll poppas resort's presumption's unsportsmanlike spellcheck puller's enrollments elm cooperatively butlers clemency egotistic herpes's cash's shepherdesses dermatology's grated whimpers adumbrate Inuit Sapporo's chartreuse's acrimony's Manning's entry annexation solemnize bleating sacristan helicoptering decibels hornless windpipe Louis's Thomistic's snafu hypnotic's library's brat stingray's steps bourbon castaway Hyderabad's insistently sandstorms Rasputin's projectionist's frizzes corals halfhearted metallurgists compulsion dirigibles embroider explored canasta's buffered devastation Judd's funds pumices chauvinist fondling snorkeler fowl's Abram Hanukkahs Gilda's unplug unfailingly mesdames taskmasters bathtub disfigurements Rosella prepossess hyaenas sulfurs amour interbreeds Irishwoman's sideswipes\"@en",
+      "reviewDate": "\"2007-04-11T00:00:00\"^^<http://www.w3.org/2001/XMLSchema#dateTime>",
+      "reviewer": "<http://www.ratingsite7.fr/Person307>",
+      "reviewerName": "\"ISAAC\"",
+      "rating1": "\"3\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "rating3": "\"6\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "rating4": "\"8\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    },
+    {
+      "title": "\"wiliness's\"@de",
+      "text": "\"story copy's exemplar's assistance's stray's indisposition capitalization frosting's miscuing Laurie irrevocably desisting discos artificers hatchway Daryl's poniard daguerreotype termite rejections Saxony audit brainstorm Tiffany's boosters eatable's economize thickly jobbing Pittman provinces counsel Strabo spunkier jellybeans Czerny elite's impressionist herding priority's monopolized refracted Miskito planks yeah's clouts raucousness pockmarks orthodoxy's curb Wilkinson's headboard brood felicitous overthrow's ibex's sphincter's requites Philly's Murdoch tipper invitations Sancho's reconstruct evokes drywall's scheduling iconoclastic unknowings Bartholdi's uteruses bushy reveler's rattling yapping fouled Hokusai's eyepiece's stipend's exploited gentled Felecia's unsaying rainiest acquaintance's communique's ceding Ethel Maputo's Minotaur's spice pimpernels overreach Babylonian gamuts sacristan's enchanting waved\"@en",
+      "reviewDate": "\"2007-10-20T00:00:00\"^^<http://www.w3.org/2001/XMLSchema#dateTime>",
+      "reviewer": "<http://www.ratingsite3.fr/Person161>",
+      "reviewerName": "\"RHEA\"",
+      "rating1": "\"7\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+      "rating2": "\"4\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+    }
+  ],
+  "solutions": 2,
+  "relevant_sources": {
+    "?localProductXYZ <http://www.w3.org/2002/07/owl#sameAs> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Product97918>": [
+      "urn:dataset:ratingsite3-g2",
+      "urn:dataset:ratingsite7-g2"
+    ],
+    "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/reviewFor> ?localProductXYZ": [
+      "urn:dataset:ratingsite3-g2",
+      "urn:dataset:ratingsite7-g2"
+    ],
+    "?review <http://purl.org/stuff/rev#reviewer> ?reviewer": [
+      "urn:dataset:ratingsite3-g2",
+      "urn:dataset:ratingsite7-g2"
+    ],
+    "?review <http://purl.org/dc/elements/1.1/title> ?title": [
+      "urn:dataset:ratingsite3-g2",
+      "urn:dataset:ratingsite7-g2"
+    ],
+    "?review <http://purl.org/stuff/rev#text> ?text": [
+      "urn:dataset:ratingsite3-g2",
+      "urn:dataset:ratingsite7-g2"
+    ],
+    "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/reviewDate> ?reviewDate": [
+      "urn:dataset:ratingsite3-g2",
+      "urn:dataset:ratingsite7-g2"
+    ],
+    "?reviewer <http://xmlns.com/foaf/0.1/name> ?reviewerName": [
+      "urn:dataset:ratingsite3-g0",
+      "urn:dataset:ratingsite3-g1",
+      "urn:dataset:ratingsite3-g2",
+      "urn:dataset:ratingsite3-g3",
+      "urn:dataset:ratingsite7-g0",
+      "urn:dataset:ratingsite7-g1",
+      "urn:dataset:ratingsite7-g2",
+      "urn:dataset:ratingsite7-g3"
+    ],
+    "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating1> ?rating1": [
+      "urn:dataset:ratingsite3-g2",
+      "urn:dataset:ratingsite7-g2"
+    ],
+    "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating2> ?rating2": [
+      "urn:dataset:ratingsite3-g2"
+    ],
+    "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating3> ?rating3": [
+      "urn:dataset:ratingsite7-g2"
+    ],
+    "?review <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/rating4> ?rating4": [
+      "urn:dataset:ratingsite7-g2"
+    ]
+  }
+}

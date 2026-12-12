@@ -1,0 +1,13 @@
+# The node is also the LargeRDFBench client: stop while its benchmark runs (a screen session named
+# bench_screen), so that FedShop never competes with it for CPU, memory or disk.
+- name: List the screen sessions of the node
+  ansible.builtin.command: screen -ls
+  register: guard_screens
+  changed_when: false
+  failed_when: false
+
+- name: Stop while the LargeRDFBench benchmark runs on the node
+  ansible.builtin.assert:
+    that: ("." + bench_screen) not in guard_screens.stdout
+    fail_msg: "a '{{ bench_screen }}' screen runs on {{ inventory_hostname }} (make bench of large_rdf_bench_setup): wait until it ends"
+    quiet: true

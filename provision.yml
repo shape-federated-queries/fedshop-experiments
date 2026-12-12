@@ -1,0 +1,38 @@
+# Provision the node that prepares FedShop: the root partition enlarged to the whole disk (once,
+# with a reboot; the marker is shared with large_rdf_bench_setup), outbound IPv4, Node.js and Bun,
+# and the FedShop folder. Run with `make provision`.
+- name: Provision the FedShop preparation node
+  hosts: prep
+  gather_facts: true
+  tasks:
+    - name: Stop while the LargeRDFBench benchmark runs
+      ansible.builtin.include_tasks: tasks/guard.yml
+
+    - name: Expand the root disk to the full physical disk (+reboot)
+      ansible.builtin.include_tasks: tasks/expand_disk.yml
+      when: expand_root_disk | bool
+
+    # After expand_disk: NAT is not reboot-persistent.
+    - name: Enable outbound IPv4 internet (NAT)
+      ansible.builtin.include_tasks: tasks/enable_internet.yml
+      when: enable_nat | bool
+
+    - name: Install Node.js, Bun and the archive tools
+      ansible.builtin.include_tasks: tasks/install_js.yml
+
+    - name: Create the FedShop folder
+      ansible.builtin.file:
+        path: "{{ fedshop_dir }}"
+        state: directory
+        mode: "0755"
+
+    - name: Report the free space of the FedShop folder
+      ansible.builtin.command: df -BG --output=avail {{ fedshop_dir | quote }}
+      register: free_space
+      changed_when: false
+
+    - name: Stop unless the disk has room for FedShop
+      ansible.builtin.assert:
+        that: (free_space.stdout_lines[-1] | trim | regex_replace('G$', '') | int) >= min_free_gb
+        fail_msg: "{{ free_space.stdout_lines[-1] | trim }} free in {{ fedshop_dir }}, {{ min_free_gb }}G needed"
+        success_msg: "{{ free_space.stdout_lines[-1] | trim }} free in {{ fedshop_dir }}"
