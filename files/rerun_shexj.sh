@@ -19,6 +19,9 @@ source "$env_file"
 
 until [ -f "$MARKERS/DONE" ] || [ -f "$MARKERS/FAILED" ]; do sleep 300; done
 echo "experiments ended $(date -Is): $(ls "$MARKERS")"
+# The driver that wrote the marker then releases the nodes in its exit trap (about a minute per node), which removes
+# every FedShop server: a run started meanwhile loses its servers (0:publisher, 2026-12-12). Start once it has exited.
+while pgrep -f "bin/run_experiments[.]sh" > /dev/null; do sleep 30; done
 
 kept=()
 for pair in $pairs; do

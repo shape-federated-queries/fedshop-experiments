@@ -7,9 +7,10 @@
 #      its staged sources, shapes and inputs are kept (step files), only the benchmark runs, under a new stamp;
 #   3. runs run_experiments.sh on these pairs with the engines fedup and sass, its log in
 #      <fedshop>/logs/experiments-rerun.log and its markers in <fedshop>/status/experiments-rerun/.
-# Before them, the pairs of SHEXJ_FIRST (9:publisher by default) are rerun whole by rerun_shexj.sh (run name
-# shexj-first): the ASK reach of 9:publisher was OOM-killed before shex-to-summary 245c9ca, and this script was the
-# next step of the chain already running on the client.
+# Before them, the pairs of SHEXJ_FIRST (9:publisher 0:publisher by default) are rerun whole by rerun_shexj.sh (run
+# name shexj-first): the ASK reach of 9:publisher was OOM-killed before shex-to-summary 245c9ca, the servers of
+# 0:publisher were removed by the release of the previous driver, and this script was the next step of the chain
+# already running on the client.
 # Usage: rerun_summary_query.sh <experiments.env> <pairs>
 set -uo pipefail
 env_file=$1
@@ -20,8 +21,11 @@ source "$env_file"
 
 until [ -f "$MARKERS/DONE" ] || [ -f "$MARKERS/FAILED" ]; do sleep 300; done
 echo "experiments ended $(date -Is): $(ls "$MARKERS")"
+# The driver that wrote the marker then releases the nodes in its exit trap (about a minute per node), which removes
+# every FedShop server: a run started meanwhile loses its servers (0:publisher, 2026-12-12). Start once it has exited.
+while pgrep -f "bin/run_experiments[.]sh" > /dev/null; do sleep 30; done
 
-first=${SHEXJ_FIRST-9:publisher}
+first=${SHEXJ_FIRST-9:publisher 0:publisher}
 if [ -n "$first" ]; then
   echo "rerun of $first first $(date -Is)"
   "$FEDSHOP/bin/rerun_shexj.sh" "$env_file" "$first" shexj-first > "$FEDSHOP/logs/shexj-first-chain.log" 2>&1
