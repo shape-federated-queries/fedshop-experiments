@@ -1,0 +1,9 @@
+{
+  "error": "timeout after 120 s",
+  "timedOutExecution": "warmup",
+  "beforeEach": {
+    "command": "/home/bryan-elliott-tam/Documents/phd/shape-federated/fedshop-federated-shape-experiments/work/path-targets/local/specialized/batch0/client/restart_endpoints.sh /home/bryan-elliott-tam/Documents/phd/shape-federated/fedshop-federated-shape-experiments/work/path-targets/local/specialized/batch0/client/inputs/endpoints.json unused",
+    "exit": 0,
+    "time": 23876.758287999997
+  }
+}

@@ -27,6 +27,10 @@ ONLY="${ONLY:-}"
 # whose memory explodes (FedUP on specialized q01-0 reached 8.7 GB) fails on its own, recorded as its failure on the
 # query, before the laptop runs out of memory. Engines that behave use about 1 GB.
 NODE_HEAP_MB="${NODE_HEAP_MB:-4096}"
+# The family and profile of the shapes, and the engines (those of the wall by default).
+EXPERIMENT="${EXPERIMENT:-authority/baseline}"
+REFERENCE_ENGINES="${REFERENCE_ENGINES:-stock,fedup,fedup-fedx}"
+SHAPE_ENGINES="${SHAPE_ENGINES-sass-s1,sass-s12,sass,sass-noask,sass-fedx}"
 
 version=${1:?usage: local/bench.sh <original|specialized|publisher> [batch]}
 batch=${2:-0}
@@ -34,7 +38,7 @@ dir=$WORK/local/$version/batch$batch
 client=$dir/client
 fail() { echo "failed: $1" >&2; exit 1; }
 for needed in inputs/endpoints.json inputs/bind.sed inputs/queries inputs/expected \
-  results/shape-index-official/authority/baseline/shape-index-reach.ttl results/summaries/fedup-h0.nq; do
+  results/shape-index-official/$EXPERIMENT/shape-index-reach.ttl results/summaries/fedup-h0.nq; do
   [ -e "$dir/$needed" ] || fail "no $dir/$needed: run local/summaries.sh and local/queries.sh"
 done
 commit=$(git -C "$COMUNICA" rev-parse HEAD)
@@ -59,12 +63,12 @@ DIR=$client
 RESULTS=$dir/results/bench
 MARKERS=$client/status
 STAMP=$stamp
-EXPERIMENTS=authority/baseline
+EXPERIMENTS=$EXPERIMENT
 REPETITIONS=$REPETITIONS
 TIMEOUT=$TIMEOUT
 TRACE=true
-REFERENCE_ENGINES=stock,fedup,fedup-fedx
-SHAPE_ENGINES=sass-s1,sass-s12,sass,sass-noask,sass-fedx
+REFERENCE_ENGINES=$REFERENCE_ENGINES
+SHAPE_ENGINES=$SHAPE_ENGINES
 NODE_HEAP_MB=$NODE_HEAP_MB
 ONLY=$ONLY
 RESTART_KEY=unused

@@ -1,0 +1,2877 @@
+{
+  "peakMemory": 1161363456,
+  "answers": [
+    {
+      "localProduct": "<http://www.ratingsite5.fr/g0/Product51075>",
+      "label": "\"Pyrenees's\""
+    },
+    {
+      "localProduct": "<http://www.ratingsite6.fr/g1/Product117593>",
+      "label": "\"Pyrenees's\""
+    },
+    {
+      "localProduct": "<http://www.ratingsite3.fr/g0/Product113658>",
+      "label": "\"Pyrenees\""
+    },
+    {
+      "localProduct": "<http://www.ratingsite3.fr/g0/Product51075>",
+      "label": "\"Pyrenees's\""
+    }
+  ],
+  "warmup": {
+    "executionTime": 3375.255959,
+    "firstAnswerTime": 3295.758895,
+    "answerTimes": [
+      3295.758895,
+      3312.443857,
+      3349.340986,
+      3349.378955
+    ],
+    "results": 4,
+    "answersDigest": "24be7e172dda32fac7878da792817a3c06e9e66b85650dc8f6dadc1b93f24265",
+    "requests": {
+      "http://localhost:9001/sparql": 10,
+      "http://localhost:9002/sparql": 10,
+      "http://localhost:9003/sparql": 10,
+      "http://localhost:9004/sparql": 10,
+      "http://localhost:9005/sparql": 10,
+      "http://localhost:9006/sparql": 10,
+      "http://localhost:9007/sparql": 10,
+      "http://localhost:9008/sparql": 10,
+      "http://localhost:9009/sparql": 10,
+      "http://localhost:9010/sparql": 10,
+      "http://localhost:9011/sparql": 10,
+      "http://localhost:9012/sparql": 10,
+      "http://localhost:9013/sparql": 13,
+      "http://localhost:9014/sparql": 12,
+      "http://localhost:9015/sparql": 12,
+      "http://localhost:9016/sparql": 12,
+      "http://localhost:9017/sparql": 10,
+      "http://localhost:9018/sparql": 10,
+      "http://localhost:9019/sparql": 10,
+      "http://localhost:9020/sparql": 10,
+      "http://localhost:9021/sparql": 13,
+      "http://localhost:9022/sparql": 12,
+      "http://localhost:9023/sparql": 12,
+      "http://localhost:9024/sparql": 12,
+      "http://localhost:9025/sparql": 12,
+      "http://localhost:9026/sparql": 13,
+      "http://localhost:9027/sparql": 12,
+      "http://localhost:9028/sparql": 12,
+      "http://localhost:9029/sparql": 10,
+      "http://localhost:9030/sparql": 10,
+      "http://localhost:9031/sparql": 10,
+      "http://localhost:9032/sparql": 10,
+      "http://localhost:9033/sparql": 10,
+      "http://localhost:9034/sparql": 10,
+      "http://localhost:9035/sparql": 10,
+      "http://localhost:9036/sparql": 10,
+      "http://localhost:9037/sparql": 10,
+      "http://localhost:9038/sparql": 10,
+      "http://localhost:9039/sparql": 10,
+      "http://localhost:9040/sparql": 10,
+      "http://localhost:9041/sparql": 10,
+      "http://localhost:9042/sparql": 10,
+      "http://localhost:9043/sparql": 10,
+      "http://localhost:9044/sparql": 10,
+      "http://localhost:9045/sparql": 10,
+      "http://localhost:9046/sparql": 10,
+      "http://localhost:9047/sparql": 10,
+      "http://localhost:9048/sparql": 10,
+      "http://localhost:9049/sparql": 10,
+      "http://localhost:9050/sparql": 10,
+      "http://localhost:9051/sparql": 10,
+      "http://localhost:9052/sparql": 10,
+      "http://localhost:9053/sparql": 10,
+      "http://localhost:9054/sparql": 10,
+      "http://localhost:9055/sparql": 10,
+      "http://localhost:9056/sparql": 10,
+      "http://localhost:9057/sparql": 10,
+      "http://localhost:9058/sparql": 10,
+      "http://localhost:9059/sparql": 10,
+      "http://localhost:9060/sparql": 10,
+      "http://localhost:9061/sparql": 10,
+      "http://localhost:9062/sparql": 10,
+      "http://localhost:9063/sparql": 10,
+      "http://localhost:9064/sparql": 10,
+      "http://localhost:9065/sparql": 10,
+      "http://localhost:9066/sparql": 10,
+      "http://localhost:9067/sparql": 10,
+      "http://localhost:9068/sparql": 10,
+      "http://localhost:9069/sparql": 10,
+      "http://localhost:9070/sparql": 10,
+      "http://localhost:9071/sparql": 10,
+      "http://localhost:9072/sparql": 10,
+      "http://localhost:9073/sparql": 10,
+      "http://localhost:9074/sparql": 10,
+      "http://localhost:9075/sparql": 10,
+      "http://localhost:9076/sparql": 10,
+      "http://localhost:9077/sparql": 10,
+      "http://localhost:9078/sparql": 10,
+      "http://localhost:9079/sparql": 10,
+      "http://localhost:9080/sparql": 10
+    },
+    "statistics": {
+      "strategy": "sass",
+      "plan": "assignments",
+      "planningTime": 851.5229530000001,
+      "patterns": 2,
+      "assignments": 320,
+      "patternSources": 160,
+      "selectedSources": {
+        "?localProduct <http://www.w3.org/2000/01/rdf-schema#label> ?label": [
+          "http://localhost:9001/sparql",
+          "http://localhost:9002/sparql",
+          "http://localhost:9003/sparql",
+          "http://localhost:9004/sparql",
+          "http://localhost:9005/sparql",
+          "http://localhost:9006/sparql",
+          "http://localhost:9007/sparql",
+          "http://localhost:9008/sparql",
+          "http://localhost:9009/sparql",
+          "http://localhost:9010/sparql",
+          "http://localhost:9011/sparql",
+          "http://localhost:9012/sparql",
+          "http://localhost:9013/sparql",
+          "http://localhost:9014/sparql",
+          "http://localhost:9015/sparql",
+          "http://localhost:9016/sparql",
+          "http://localhost:9017/sparql",
+          "http://localhost:9018/sparql",
+          "http://localhost:9019/sparql",
+          "http://localhost:9020/sparql",
+          "http://localhost:9021/sparql",
+          "http://localhost:9022/sparql",
+          "http://localhost:9023/sparql",
+          "http://localhost:9024/sparql",
+          "http://localhost:9025/sparql",
+          "http://localhost:9026/sparql",
+          "http://localhost:9027/sparql",
+          "http://localhost:9028/sparql",
+          "http://localhost:9029/sparql",
+          "http://localhost:9030/sparql",
+          "http://localhost:9031/sparql",
+          "http://localhost:9032/sparql",
+          "http://localhost:9033/sparql",
+          "http://localhost:9034/sparql",
+          "http://localhost:9035/sparql",
+          "http://localhost:9036/sparql",
+          "http://localhost:9037/sparql",
+          "http://localhost:9038/sparql",
+          "http://localhost:9039/sparql",
+          "http://localhost:9040/sparql",
+          "http://localhost:9041/sparql",
+          "http://localhost:9042/sparql",
+          "http://localhost:9043/sparql",
+          "http://localhost:9044/sparql",
+          "http://localhost:9045/sparql",
+          "http://localhost:9046/sparql",
+          "http://localhost:9047/sparql",
+          "http://localhost:9048/sparql",
+          "http://localhost:9049/sparql",
+          "http://localhost:9050/sparql",
+          "http://localhost:9051/sparql",
+          "http://localhost:9052/sparql",
+          "http://localhost:9053/sparql",
+          "http://localhost:9054/sparql",
+          "http://localhost:9055/sparql",
+          "http://localhost:9056/sparql",
+          "http://localhost:9057/sparql",
+          "http://localhost:9058/sparql",
+          "http://localhost:9059/sparql",
+          "http://localhost:9060/sparql",
+          "http://localhost:9061/sparql",
+          "http://localhost:9062/sparql",
+          "http://localhost:9063/sparql",
+          "http://localhost:9064/sparql",
+          "http://localhost:9065/sparql",
+          "http://localhost:9066/sparql",
+          "http://localhost:9067/sparql",
+          "http://localhost:9068/sparql",
+          "http://localhost:9069/sparql",
+          "http://localhost:9070/sparql",
+          "http://localhost:9071/sparql",
+          "http://localhost:9072/sparql",
+          "http://localhost:9073/sparql",
+          "http://localhost:9074/sparql",
+          "http://localhost:9075/sparql",
+          "http://localhost:9076/sparql",
+          "http://localhost:9077/sparql",
+          "http://localhost:9078/sparql",
+          "http://localhost:9079/sparql",
+          "http://localhost:9080/sparql"
+        ],
+        "?localProduct <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Product>": [
+          "http://localhost:9001/sparql",
+          "http://localhost:9002/sparql",
+          "http://localhost:9003/sparql",
+          "http://localhost:9004/sparql",
+          "http://localhost:9005/sparql",
+          "http://localhost:9006/sparql",
+          "http://localhost:9007/sparql",
+          "http://localhost:9008/sparql",
+          "http://localhost:9009/sparql",
+          "http://localhost:9010/sparql",
+          "http://localhost:9011/sparql",
+          "http://localhost:9012/sparql",
+          "http://localhost:9013/sparql",
+          "http://localhost:9014/sparql",
+          "http://localhost:9015/sparql",
+          "http://localhost:9016/sparql",
+          "http://localhost:9017/sparql",
+          "http://localhost:9018/sparql",
+          "http://localhost:9019/sparql",
+          "http://localhost:9020/sparql",
+          "http://localhost:9021/sparql",
+          "http://localhost:9022/sparql",
+          "http://localhost:9023/sparql",
+          "http://localhost:9024/sparql",
+          "http://localhost:9025/sparql",
+          "http://localhost:9026/sparql",
+          "http://localhost:9027/sparql",
+          "http://localhost:9028/sparql",
+          "http://localhost:9029/sparql",
+          "http://localhost:9030/sparql",
+          "http://localhost:9031/sparql",
+          "http://localhost:9032/sparql",
+          "http://localhost:9033/sparql",
+          "http://localhost:9034/sparql",
+          "http://localhost:9035/sparql",
+          "http://localhost:9036/sparql",
+          "http://localhost:9037/sparql",
+          "http://localhost:9038/sparql",
+          "http://localhost:9039/sparql",
+          "http://localhost:9040/sparql",
+          "http://localhost:9041/sparql",
+          "http://localhost:9042/sparql",
+          "http://localhost:9043/sparql",
+          "http://localhost:9044/sparql",
+          "http://localhost:9045/sparql",
+          "http://localhost:9046/sparql",
+          "http://localhost:9047/sparql",
+          "http://localhost:9048/sparql",
+          "http://localhost:9049/sparql",
+          "http://localhost:9050/sparql",
+          "http://localhost:9051/sparql",
+          "http://localhost:9052/sparql",
+          "http://localhost:9053/sparql",
+          "http://localhost:9054/sparql",
+          "http://localhost:9055/sparql",
+          "http://localhost:9056/sparql",
+          "http://localhost:9057/sparql",
+          "http://localhost:9058/sparql",
+          "http://localhost:9059/sparql",
+          "http://localhost:9060/sparql",
+          "http://localhost:9061/sparql",
+          "http://localhost:9062/sparql",
+          "http://localhost:9063/sparql",
+          "http://localhost:9064/sparql",
+          "http://localhost:9065/sparql",
+          "http://localhost:9066/sparql",
+          "http://localhost:9067/sparql",
+          "http://localhost:9068/sparql",
+          "http://localhost:9069/sparql",
+          "http://localhost:9070/sparql",
+          "http://localhost:9071/sparql",
+          "http://localhost:9072/sparql",
+          "http://localhost:9073/sparql",
+          "http://localhost:9074/sparql",
+          "http://localhost:9075/sparql",
+          "http://localhost:9076/sparql",
+          "http://localhost:9077/sparql",
+          "http://localhost:9078/sparql",
+          "http://localhost:9079/sparql",
+          "http://localhost:9080/sparql"
+        ]
+      },
+      "summaryLoadTime": 483.9229909999999,
+      "askQueries": 80,
+      "askErrors": 0,
+      "s1Solutions": 2160,
+      "s1Assignments": 320,
+      "s2Solutions": 2160,
+      "s2Assignments": 320,
+      "s3Assignments": 320,
+      "s3RemovedSolutions": 0,
+      "pruning": {
+        "patterns": [
+          "?localProduct <http://www.w3.org/2000/01/rdf-schema#label> ?label",
+          "?localProduct <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Product>"
+        ],
+        "exhaustivePairs": 160,
+        "stages": [
+          {
+            "stage": "ask",
+            "pairsIn": 160,
+            "pairsOut": 160,
+            "removedPairs": [],
+            "causes": {},
+            "removed": [],
+            "removedTotal": 0
+          },
+          {
+            "stage": "s1",
+            "pairsIn": 160,
+            "pairsOut": 160,
+            "removedPairs": [],
+            "causes": {},
+            "removed": [],
+            "removedTotal": 0
+          },
+          {
+            "stage": "s1-conditionTwo",
+            "pairsIn": 160,
+            "pairsOut": 160,
+            "removedPairs": [],
+            "causes": {},
+            "removed": [
+              {
+                "assignment": [
+                  "http://localhost:9070/sparql",
+                  "http://localhost:9070/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9058/sparql",
+                  "http://localhost:9058/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9011/sparql",
+                  "http://localhost:9011/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9045/sparql",
+                  "http://localhost:9045/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9071/sparql",
+                  "http://localhost:9071/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9053/sparql",
+                  "http://localhost:9053/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9023/sparql",
+                  "http://localhost:9023/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9030/sparql",
+                  "http://localhost:9030/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9060/sparql",
+                  "http://localhost:9060/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9052/sparql",
+                  "http://localhost:9052/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9033/sparql",
+                  "http://localhost:9033/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9029/sparql",
+                  "http://localhost:9029/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9006/sparql",
+                  "http://localhost:9006/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9025/sparql",
+                  "http://localhost:9025/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9051/sparql",
+                  "http://localhost:9051/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9047/sparql",
+                  "http://localhost:9047/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9018/sparql",
+                  "http://localhost:9018/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9030/sparql",
+                  "http://localhost:9030/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9073/sparql",
+                  "http://localhost:9073/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9037/sparql",
+                  "http://localhost:9037/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9012/sparql",
+                  "http://localhost:9012/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9077/sparql",
+                  "http://localhost:9077/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9067/sparql",
+                  "http://localhost:9067/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9026/sparql",
+                  "http://localhost:9026/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9037/sparql",
+                  "http://localhost:9037/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9031/sparql",
+                  "http://localhost:9031/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9039/sparql",
+                  "http://localhost:9039/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9022/sparql",
+                  "http://localhost:9022/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9046/sparql",
+                  "http://localhost:9046/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9067/sparql",
+                  "http://localhost:9067/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9005/sparql",
+                  "http://localhost:9005/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9010/sparql",
+                  "http://localhost:9010/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9064/sparql",
+                  "http://localhost:9064/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9026/sparql",
+                  "http://localhost:9026/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9060/sparql",
+                  "http://localhost:9060/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9038/sparql",
+                  "http://localhost:9038/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9047/sparql",
+                  "http://localhost:9047/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9029/sparql",
+                  "http://localhost:9029/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9001/sparql",
+                  "http://localhost:9001/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9062/sparql",
+                  "http://localhost:9062/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9036/sparql",
+                  "http://localhost:9036/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9076/sparql",
+                  "http://localhost:9076/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9024/sparql",
+                  "http://localhost:9024/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9022/sparql",
+                  "http://localhost:9022/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9073/sparql",
+                  "http://localhost:9073/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9053/sparql",
+                  "http://localhost:9053/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9052/sparql",
+                  "http://localhost:9052/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9070/sparql",
+                  "http://localhost:9070/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9062/sparql",
+                  "http://localhost:9062/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9066/sparql",
+                  "http://localhost:9066/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9019/sparql",
+                  "http://localhost:9019/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9004/sparql",
+                  "http://localhost:9004/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9061/sparql",
+                  "http://localhost:9061/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9078/sparql",
+                  "http://localhost:9078/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9001/sparql",
+                  "http://localhost:9001/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9057/sparql",
+                  "http://localhost:9057/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9080/sparql",
+                  "http://localhost:9080/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9068/sparql",
+                  "http://localhost:9068/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9069/sparql",
+                  "http://localhost:9069/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9015/sparql",
+                  "http://localhost:9015/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9072/sparql",
+                  "http://localhost:9072/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9020/sparql",
+                  "http://localhost:9020/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9046/sparql",
+                  "http://localhost:9046/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9051/sparql",
+                  "http://localhost:9051/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9016/sparql",
+                  "http://localhost:9016/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9072/sparql",
+                  "http://localhost:9072/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9043/sparql",
+                  "http://localhost:9043/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9058/sparql",
+                  "http://localhost:9058/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9005/sparql",
+                  "http://localhost:9005/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9055/sparql",
+                  "http://localhost:9055/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9054/sparql",
+                  "http://localhost:9054/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9024/sparql",
+                  "http://localhost:9024/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9027/sparql",
+                  "http://localhost:9027/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9042/sparql",
+                  "http://localhost:9042/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9035/sparql",
+                  "http://localhost:9035/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9066/sparql",
+                  "http://localhost:9066/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9011/sparql",
+                  "http://localhost:9011/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9035/sparql",
+                  "http://localhost:9035/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9044/sparql",
+                  "http://localhost:9044/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9009/sparql",
+                  "http://localhost:9009/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9020/sparql",
+                  "http://localhost:9020/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9021/sparql",
+                  "http://localhost:9021/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9043/sparql",
+                  "http://localhost:9043/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9059/sparql",
+                  "http://localhost:9059/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9064/sparql",
+                  "http://localhost:9064/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9050/sparql",
+                  "http://localhost:9050/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9013/sparql",
+                  "http://localhost:9013/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9032/sparql",
+                  "http://localhost:9032/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9012/sparql",
+                  "http://localhost:9012/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9018/sparql",
+                  "http://localhost:9018/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9075/sparql",
+                  "http://localhost:9075/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9023/sparql",
+                  "http://localhost:9023/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9056/sparql",
+                  "http://localhost:9056/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9003/sparql",
+                  "http://localhost:9003/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9028/sparql",
+                  "http://localhost:9028/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9039/sparql",
+                  "http://localhost:9039/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9063/sparql",
+                  "http://localhost:9063/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9041/sparql",
+                  "http://localhost:9041/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9021/sparql",
+                  "http://localhost:9021/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9079/sparql",
+                  "http://localhost:9079/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9075/sparql",
+                  "http://localhost:9075/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9074/sparql",
+                  "http://localhost:9074/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9055/sparql",
+                  "http://localhost:9055/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9048/sparql",
+                  "http://localhost:9048/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9028/sparql",
+                  "http://localhost:9028/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9038/sparql",
+                  "http://localhost:9038/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9056/sparql",
+                  "http://localhost:9056/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9068/sparql",
+                  "http://localhost:9068/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9032/sparql",
+                  "http://localhost:9032/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9002/sparql",
+                  "http://localhost:9002/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9008/sparql",
+                  "http://localhost:9008/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9041/sparql",
+                  "http://localhost:9041/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9069/sparql",
+                  "http://localhost:9069/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9059/sparql",
+                  "http://localhost:9059/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9031/sparql",
+                  "http://localhost:9031/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9054/sparql",
+                  "http://localhost:9054/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9004/sparql",
+                  "http://localhost:9004/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9048/sparql",
+                  "http://localhost:9048/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9049/sparql",
+                  "http://localhost:9049/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9002/sparql",
+                  "http://localhost:9002/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9017/sparql",
+                  "http://localhost:9017/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9077/sparql",
+                  "http://localhost:9077/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9063/sparql",
+                  "http://localhost:9063/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9057/sparql",
+                  "http://localhost:9057/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9008/sparql",
+                  "http://localhost:9008/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9079/sparql",
+                  "http://localhost:9079/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9049/sparql",
+                  "http://localhost:9049/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9080/sparql",
+                  "http://localhost:9080/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9065/sparql",
+                  "http://localhost:9065/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9042/sparql",
+                  "http://localhost:9042/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9074/sparql",
+                  "http://localhost:9074/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9078/sparql",
+                  "http://localhost:9078/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9015/sparql",
+                  "http://localhost:9015/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9014/sparql",
+                  "http://localhost:9014/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9044/sparql",
+                  "http://localhost:9044/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9013/sparql",
+                  "http://localhost:9013/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9034/sparql",
+                  "http://localhost:9034/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9025/sparql",
+                  "http://localhost:9025/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9050/sparql",
+                  "http://localhost:9050/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9040/sparql",
+                  "http://localhost:9040/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9019/sparql",
+                  "http://localhost:9019/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9036/sparql",
+                  "http://localhost:9036/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9071/sparql",
+                  "http://localhost:9071/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9007/sparql",
+                  "http://localhost:9007/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9007/sparql",
+                  "http://localhost:9007/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9014/sparql",
+                  "http://localhost:9014/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9006/sparql",
+                  "http://localhost:9006/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9040/sparql",
+                  "http://localhost:9040/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9065/sparql",
+                  "http://localhost:9065/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9003/sparql",
+                  "http://localhost:9003/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9076/sparql",
+                  "http://localhost:9076/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9045/sparql",
+                  "http://localhost:9045/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9010/sparql",
+                  "http://localhost:9010/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9016/sparql",
+                  "http://localhost:9016/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9034/sparql",
+                  "http://localhost:9034/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9017/sparql",
+                  "http://localhost:9017/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9061/sparql",
+                  "http://localhost:9061/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9009/sparql",
+                  "http://localhost:9009/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9033/sparql",
+                  "http://localhost:9033/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9027/sparql",
+                  "http://localhost:9027/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              }
+            ],
+            "removedTotal": 160
+          },
+          {
+            "stage": "s2",
+            "pairsIn": 160,
+            "pairsOut": 160,
+            "removedPairs": [],
+            "causes": {},
+            "removed": [],
+            "removedTotal": 0
+          },
+          {
+            "stage": "s2-conditionTwo",
+            "pairsIn": 160,
+            "pairsOut": 160,
+            "removedPairs": [],
+            "causes": {},
+            "removed": [
+              {
+                "assignment": [
+                  "http://localhost:9056/sparql",
+                  "http://localhost:9056/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9049/sparql",
+                  "http://localhost:9049/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9013/sparql",
+                  "http://localhost:9013/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9014/sparql",
+                  "http://localhost:9014/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9003/sparql",
+                  "http://localhost:9003/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9061/sparql",
+                  "http://localhost:9061/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9021/sparql",
+                  "http://localhost:9021/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9044/sparql",
+                  "http://localhost:9044/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9002/sparql",
+                  "http://localhost:9002/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9044/sparql",
+                  "http://localhost:9044/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9073/sparql",
+                  "http://localhost:9073/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9012/sparql",
+                  "http://localhost:9012/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9024/sparql",
+                  "http://localhost:9024/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9027/sparql",
+                  "http://localhost:9027/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9046/sparql",
+                  "http://localhost:9046/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9075/sparql",
+                  "http://localhost:9075/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9063/sparql",
+                  "http://localhost:9063/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9046/sparql",
+                  "http://localhost:9046/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9036/sparql",
+                  "http://localhost:9036/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9041/sparql",
+                  "http://localhost:9041/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9018/sparql",
+                  "http://localhost:9018/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9028/sparql",
+                  "http://localhost:9028/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9067/sparql",
+                  "http://localhost:9067/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9042/sparql",
+                  "http://localhost:9042/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9079/sparql",
+                  "http://localhost:9079/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9006/sparql",
+                  "http://localhost:9006/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9076/sparql",
+                  "http://localhost:9076/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9062/sparql",
+                  "http://localhost:9062/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9005/sparql",
+                  "http://localhost:9005/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9035/sparql",
+                  "http://localhost:9035/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9066/sparql",
+                  "http://localhost:9066/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9078/sparql",
+                  "http://localhost:9078/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9031/sparql",
+                  "http://localhost:9031/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9037/sparql",
+                  "http://localhost:9037/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9043/sparql",
+                  "http://localhost:9043/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9080/sparql",
+                  "http://localhost:9080/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9073/sparql",
+                  "http://localhost:9073/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9010/sparql",
+                  "http://localhost:9010/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9036/sparql",
+                  "http://localhost:9036/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9029/sparql",
+                  "http://localhost:9029/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9032/sparql",
+                  "http://localhost:9032/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9015/sparql",
+                  "http://localhost:9015/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9039/sparql",
+                  "http://localhost:9039/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9053/sparql",
+                  "http://localhost:9053/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9045/sparql",
+                  "http://localhost:9045/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9039/sparql",
+                  "http://localhost:9039/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9070/sparql",
+                  "http://localhost:9070/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9005/sparql",
+                  "http://localhost:9005/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9038/sparql",
+                  "http://localhost:9038/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9050/sparql",
+                  "http://localhost:9050/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9033/sparql",
+                  "http://localhost:9033/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9009/sparql",
+                  "http://localhost:9009/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9004/sparql",
+                  "http://localhost:9004/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9072/sparql",
+                  "http://localhost:9072/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9026/sparql",
+                  "http://localhost:9026/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9047/sparql",
+                  "http://localhost:9047/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9019/sparql",
+                  "http://localhost:9019/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9032/sparql",
+                  "http://localhost:9032/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9011/sparql",
+                  "http://localhost:9011/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9040/sparql",
+                  "http://localhost:9040/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9065/sparql",
+                  "http://localhost:9065/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9021/sparql",
+                  "http://localhost:9021/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9025/sparql",
+                  "http://localhost:9025/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9045/sparql",
+                  "http://localhost:9045/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9034/sparql",
+                  "http://localhost:9034/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9071/sparql",
+                  "http://localhost:9071/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9023/sparql",
+                  "http://localhost:9023/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9054/sparql",
+                  "http://localhost:9054/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9034/sparql",
+                  "http://localhost:9034/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9080/sparql",
+                  "http://localhost:9080/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9037/sparql",
+                  "http://localhost:9037/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9027/sparql",
+                  "http://localhost:9027/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9055/sparql",
+                  "http://localhost:9055/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9071/sparql",
+                  "http://localhost:9071/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9012/sparql",
+                  "http://localhost:9012/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9049/sparql",
+                  "http://localhost:9049/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9074/sparql",
+                  "http://localhost:9074/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9063/sparql",
+                  "http://localhost:9063/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9052/sparql",
+                  "http://localhost:9052/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9023/sparql",
+                  "http://localhost:9023/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9011/sparql",
+                  "http://localhost:9011/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9024/sparql",
+                  "http://localhost:9024/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9003/sparql",
+                  "http://localhost:9003/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9026/sparql",
+                  "http://localhost:9026/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9053/sparql",
+                  "http://localhost:9053/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9022/sparql",
+                  "http://localhost:9022/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9069/sparql",
+                  "http://localhost:9069/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9043/sparql",
+                  "http://localhost:9043/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9033/sparql",
+                  "http://localhost:9033/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9068/sparql",
+                  "http://localhost:9068/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9020/sparql",
+                  "http://localhost:9020/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9025/sparql",
+                  "http://localhost:9025/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9028/sparql",
+                  "http://localhost:9028/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9077/sparql",
+                  "http://localhost:9077/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9001/sparql",
+                  "http://localhost:9001/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9062/sparql",
+                  "http://localhost:9062/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9016/sparql",
+                  "http://localhost:9016/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9001/sparql",
+                  "http://localhost:9001/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9047/sparql",
+                  "http://localhost:9047/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9035/sparql",
+                  "http://localhost:9035/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9017/sparql",
+                  "http://localhost:9017/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9009/sparql",
+                  "http://localhost:9009/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9006/sparql",
+                  "http://localhost:9006/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9059/sparql",
+                  "http://localhost:9059/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9074/sparql",
+                  "http://localhost:9074/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9002/sparql",
+                  "http://localhost:9002/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9079/sparql",
+                  "http://localhost:9079/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9051/sparql",
+                  "http://localhost:9051/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9076/sparql",
+                  "http://localhost:9076/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9042/sparql",
+                  "http://localhost:9042/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9019/sparql",
+                  "http://localhost:9019/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9017/sparql",
+                  "http://localhost:9017/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9058/sparql",
+                  "http://localhost:9058/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9058/sparql",
+                  "http://localhost:9058/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9056/sparql",
+                  "http://localhost:9056/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9066/sparql",
+                  "http://localhost:9066/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9052/sparql",
+                  "http://localhost:9052/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9057/sparql",
+                  "http://localhost:9057/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9015/sparql",
+                  "http://localhost:9015/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9057/sparql",
+                  "http://localhost:9057/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9067/sparql",
+                  "http://localhost:9067/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9065/sparql",
+                  "http://localhost:9065/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9051/sparql",
+                  "http://localhost:9051/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9064/sparql",
+                  "http://localhost:9064/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9007/sparql",
+                  "http://localhost:9007/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9031/sparql",
+                  "http://localhost:9031/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9008/sparql",
+                  "http://localhost:9008/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9072/sparql",
+                  "http://localhost:9072/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9078/sparql",
+                  "http://localhost:9078/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9041/sparql",
+                  "http://localhost:9041/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9038/sparql",
+                  "http://localhost:9038/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9040/sparql",
+                  "http://localhost:9040/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9008/sparql",
+                  "http://localhost:9008/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9018/sparql",
+                  "http://localhost:9018/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9022/sparql",
+                  "http://localhost:9022/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9016/sparql",
+                  "http://localhost:9016/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9059/sparql",
+                  "http://localhost:9059/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9030/sparql",
+                  "http://localhost:9030/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9055/sparql",
+                  "http://localhost:9055/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9010/sparql",
+                  "http://localhost:9010/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9060/sparql",
+                  "http://localhost:9060/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9004/sparql",
+                  "http://localhost:9004/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9068/sparql",
+                  "http://localhost:9068/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9048/sparql",
+                  "http://localhost:9048/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9075/sparql",
+                  "http://localhost:9075/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9030/sparql",
+                  "http://localhost:9030/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9064/sparql",
+                  "http://localhost:9064/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9061/sparql",
+                  "http://localhost:9061/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9050/sparql",
+                  "http://localhost:9050/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9020/sparql",
+                  "http://localhost:9020/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9069/sparql",
+                  "http://localhost:9069/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9014/sparql",
+                  "http://localhost:9014/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9007/sparql",
+                  "http://localhost:9007/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9054/sparql",
+                  "http://localhost:9054/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9077/sparql",
+                  "http://localhost:9077/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9060/sparql",
+                  "http://localhost:9060/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9070/sparql",
+                  "http://localhost:9070/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9048/sparql",
+                  "http://localhost:9048/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9029/sparql",
+                  "http://localhost:9029/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              },
+              {
+                "assignment": [
+                  "http://localhost:9013/sparql",
+                  "http://localhost:9013/sparql"
+                ],
+                "cause": "conditionTwo 0 1"
+              }
+            ],
+            "removedTotal": 160
+          }
+        ]
+      }
+    }
+  },
+  "runs": [
+    {
+      "executionTime": 2387.0616629999995,
+      "firstAnswerTime": 2297.3461479999996,
+      "answerTimes": [
+        2297.3461479999996,
+        2359.2479639999992,
+        2359.278240999999,
+        2370.978763
+      ],
+      "results": 4,
+      "answersDigest": "24be7e172dda32fac7878da792817a3c06e9e66b85650dc8f6dadc1b93f24265",
+      "requests": {
+        "http://localhost:9001/sparql": 10,
+        "http://localhost:9002/sparql": 10,
+        "http://localhost:9003/sparql": 10,
+        "http://localhost:9004/sparql": 10,
+        "http://localhost:9005/sparql": 10,
+        "http://localhost:9006/sparql": 10,
+        "http://localhost:9007/sparql": 10,
+        "http://localhost:9008/sparql": 10,
+        "http://localhost:9009/sparql": 10,
+        "http://localhost:9010/sparql": 10,
+        "http://localhost:9011/sparql": 10,
+        "http://localhost:9012/sparql": 10,
+        "http://localhost:9013/sparql": 13,
+        "http://localhost:9014/sparql": 12,
+        "http://localhost:9015/sparql": 12,
+        "http://localhost:9016/sparql": 12,
+        "http://localhost:9017/sparql": 10,
+        "http://localhost:9018/sparql": 10,
+        "http://localhost:9019/sparql": 10,
+        "http://localhost:9020/sparql": 10,
+        "http://localhost:9021/sparql": 13,
+        "http://localhost:9022/sparql": 12,
+        "http://localhost:9023/sparql": 12,
+        "http://localhost:9024/sparql": 12,
+        "http://localhost:9025/sparql": 12,
+        "http://localhost:9026/sparql": 13,
+        "http://localhost:9027/sparql": 12,
+        "http://localhost:9028/sparql": 12,
+        "http://localhost:9029/sparql": 10,
+        "http://localhost:9030/sparql": 10,
+        "http://localhost:9031/sparql": 10,
+        "http://localhost:9032/sparql": 10,
+        "http://localhost:9033/sparql": 10,
+        "http://localhost:9034/sparql": 10,
+        "http://localhost:9035/sparql": 10,
+        "http://localhost:9036/sparql": 10,
+        "http://localhost:9037/sparql": 10,
+        "http://localhost:9038/sparql": 10,
+        "http://localhost:9039/sparql": 10,
+        "http://localhost:9040/sparql": 10,
+        "http://localhost:9041/sparql": 10,
+        "http://localhost:9042/sparql": 10,
+        "http://localhost:9043/sparql": 10,
+        "http://localhost:9044/sparql": 10,
+        "http://localhost:9045/sparql": 10,
+        "http://localhost:9046/sparql": 10,
+        "http://localhost:9047/sparql": 10,
+        "http://localhost:9048/sparql": 10,
+        "http://localhost:9049/sparql": 10,
+        "http://localhost:9050/sparql": 10,
+        "http://localhost:9051/sparql": 10,
+        "http://localhost:9052/sparql": 10,
+        "http://localhost:9053/sparql": 10,
+        "http://localhost:9054/sparql": 10,
+        "http://localhost:9055/sparql": 10,
+        "http://localhost:9056/sparql": 10,
+        "http://localhost:9057/sparql": 10,
+        "http://localhost:9058/sparql": 10,
+        "http://localhost:9059/sparql": 10,
+        "http://localhost:9060/sparql": 10,
+        "http://localhost:9061/sparql": 10,
+        "http://localhost:9062/sparql": 10,
+        "http://localhost:9063/sparql": 10,
+        "http://localhost:9064/sparql": 10,
+        "http://localhost:9065/sparql": 10,
+        "http://localhost:9066/sparql": 10,
+        "http://localhost:9067/sparql": 10,
+        "http://localhost:9068/sparql": 10,
+        "http://localhost:9069/sparql": 10,
+        "http://localhost:9070/sparql": 10,
+        "http://localhost:9071/sparql": 10,
+        "http://localhost:9072/sparql": 10,
+        "http://localhost:9073/sparql": 10,
+        "http://localhost:9074/sparql": 10,
+        "http://localhost:9075/sparql": 10,
+        "http://localhost:9076/sparql": 10,
+        "http://localhost:9077/sparql": 10,
+        "http://localhost:9078/sparql": 10,
+        "http://localhost:9079/sparql": 10,
+        "http://localhost:9080/sparql": 10
+      },
+      "statistics": {
+        "strategy": "sass",
+        "plan": "assignments",
+        "planningTime": 245.41783699999996,
+        "patterns": 2,
+        "assignments": 320,
+        "patternSources": 160,
+        "selectedSources": {
+          "?localProduct <http://www.w3.org/2000/01/rdf-schema#label> ?label": [
+            "http://localhost:9001/sparql",
+            "http://localhost:9002/sparql",
+            "http://localhost:9003/sparql",
+            "http://localhost:9004/sparql",
+            "http://localhost:9005/sparql",
+            "http://localhost:9006/sparql",
+            "http://localhost:9007/sparql",
+            "http://localhost:9008/sparql",
+            "http://localhost:9009/sparql",
+            "http://localhost:9010/sparql",
+            "http://localhost:9011/sparql",
+            "http://localhost:9012/sparql",
+            "http://localhost:9013/sparql",
+            "http://localhost:9014/sparql",
+            "http://localhost:9015/sparql",
+            "http://localhost:9016/sparql",
+            "http://localhost:9017/sparql",
+            "http://localhost:9018/sparql",
+            "http://localhost:9019/sparql",
+            "http://localhost:9020/sparql",
+            "http://localhost:9021/sparql",
+            "http://localhost:9022/sparql",
+            "http://localhost:9023/sparql",
+            "http://localhost:9024/sparql",
+            "http://localhost:9025/sparql",
+            "http://localhost:9026/sparql",
+            "http://localhost:9027/sparql",
+            "http://localhost:9028/sparql",
+            "http://localhost:9029/sparql",
+            "http://localhost:9030/sparql",
+            "http://localhost:9031/sparql",
+            "http://localhost:9032/sparql",
+            "http://localhost:9033/sparql",
+            "http://localhost:9034/sparql",
+            "http://localhost:9035/sparql",
+            "http://localhost:9036/sparql",
+            "http://localhost:9037/sparql",
+            "http://localhost:9038/sparql",
+            "http://localhost:9039/sparql",
+            "http://localhost:9040/sparql",
+            "http://localhost:9041/sparql",
+            "http://localhost:9042/sparql",
+            "http://localhost:9043/sparql",
+            "http://localhost:9044/sparql",
+            "http://localhost:9045/sparql",
+            "http://localhost:9046/sparql",
+            "http://localhost:9047/sparql",
+            "http://localhost:9048/sparql",
+            "http://localhost:9049/sparql",
+            "http://localhost:9050/sparql",
+            "http://localhost:9051/sparql",
+            "http://localhost:9052/sparql",
+            "http://localhost:9053/sparql",
+            "http://localhost:9054/sparql",
+            "http://localhost:9055/sparql",
+            "http://localhost:9056/sparql",
+            "http://localhost:9057/sparql",
+            "http://localhost:9058/sparql",
+            "http://localhost:9059/sparql",
+            "http://localhost:9060/sparql",
+            "http://localhost:9061/sparql",
+            "http://localhost:9062/sparql",
+            "http://localhost:9063/sparql",
+            "http://localhost:9064/sparql",
+            "http://localhost:9065/sparql",
+            "http://localhost:9066/sparql",
+            "http://localhost:9067/sparql",
+            "http://localhost:9068/sparql",
+            "http://localhost:9069/sparql",
+            "http://localhost:9070/sparql",
+            "http://localhost:9071/sparql",
+            "http://localhost:9072/sparql",
+            "http://localhost:9073/sparql",
+            "http://localhost:9074/sparql",
+            "http://localhost:9075/sparql",
+            "http://localhost:9076/sparql",
+            "http://localhost:9077/sparql",
+            "http://localhost:9078/sparql",
+            "http://localhost:9079/sparql",
+            "http://localhost:9080/sparql"
+          ],
+          "?localProduct <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/Product>": [
+            "http://localhost:9001/sparql",
+            "http://localhost:9002/sparql",
+            "http://localhost:9003/sparql",
+            "http://localhost:9004/sparql",
+            "http://localhost:9005/sparql",
+            "http://localhost:9006/sparql",
+            "http://localhost:9007/sparql",
+            "http://localhost:9008/sparql",
+            "http://localhost:9009/sparql",
+            "http://localhost:9010/sparql",
+            "http://localhost:9011/sparql",
+            "http://localhost:9012/sparql",
+            "http://localhost:9013/sparql",
+            "http://localhost:9014/sparql",
+            "http://localhost:9015/sparql",
+            "http://localhost:9016/sparql",
+            "http://localhost:9017/sparql",
+            "http://localhost:9018/sparql",
+            "http://localhost:9019/sparql",
+            "http://localhost:9020/sparql",
+            "http://localhost:9021/sparql",
+            "http://localhost:9022/sparql",
+            "http://localhost:9023/sparql",
+            "http://localhost:9024/sparql",
+            "http://localhost:9025/sparql",
+            "http://localhost:9026/sparql",
+            "http://localhost:9027/sparql",
+            "http://localhost:9028/sparql",
+            "http://localhost:9029/sparql",
+            "http://localhost:9030/sparql",
+            "http://localhost:9031/sparql",
+            "http://localhost:9032/sparql",
+            "http://localhost:9033/sparql",
+            "http://localhost:9034/sparql",
+            "http://localhost:9035/sparql",
+            "http://localhost:9036/sparql",
+            "http://localhost:9037/sparql",
+            "http://localhost:9038/sparql",
+            "http://localhost:9039/sparql",
+            "http://localhost:9040/sparql",
+            "http://localhost:9041/sparql",
+            "http://localhost:9042/sparql",
+            "http://localhost:9043/sparql",
+            "http://localhost:9044/sparql",
+            "http://localhost:9045/sparql",
+            "http://localhost:9046/sparql",
+            "http://localhost:9047/sparql",
+            "http://localhost:9048/sparql",
+            "http://localhost:9049/sparql",
+            "http://localhost:9050/sparql",
+            "http://localhost:9051/sparql",
+            "http://localhost:9052/sparql",
+            "http://localhost:9053/sparql",
+            "http://localhost:9054/sparql",
+            "http://localhost:9055/sparql",
+            "http://localhost:9056/sparql",
+            "http://localhost:9057/sparql",
+            "http://localhost:9058/sparql",
+            "http://localhost:9059/sparql",
+            "http://localhost:9060/sparql",
+            "http://localhost:9061/sparql",
+            "http://localhost:9062/sparql",
+            "http://localhost:9063/sparql",
+            "http://localhost:9064/sparql",
+            "http://localhost:9065/sparql",
+            "http://localhost:9066/sparql",
+            "http://localhost:9067/sparql",
+            "http://localhost:9068/sparql",
+            "http://localhost:9069/sparql",
+            "http://localhost:9070/sparql",
+            "http://localhost:9071/sparql",
+            "http://localhost:9072/sparql",
+            "http://localhost:9073/sparql",
+            "http://localhost:9074/sparql",
+            "http://localhost:9075/sparql",
+            "http://localhost:9076/sparql",
+            "http://localhost:9077/sparql",
+            "http://localhost:9078/sparql",
+            "http://localhost:9079/sparql",
+            "http://localhost:9080/sparql"
+          ]
+        },
+        "askQueries": 80,
+        "askErrors": 0,
+        "s1Solutions": 2160,
+        "s1Assignments": 320,
+        "s2Solutions": 2160,
+        "s2Assignments": 320,
+        "s3Assignments": 320,
+        "s3RemovedSolutions": 0
+      }
+    }
+  ],
+  "beforeEach": {
+    "command": "/home/bryan-elliott-tam/Documents/phd/shape-federated/fedshop-federated-shape-experiments/work/path-targets/local/specialized/batch0/client/restart_endpoints.sh /home/bryan-elliott-tam/Documents/phd/shape-federated/fedshop-federated-shape-experiments/work/path-targets/local/specialized/batch0/client/inputs/endpoints.json unused",
+    "exit": 0,
+    "time": 20627.223635000002
+  }
+}
