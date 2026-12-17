@@ -1,0 +1,8 @@
+{
+  "error": "no output (exit null): \n<--- Last few GCs --->\n\n[1101735:0x6d16000]    84983 ms: Scavenge (interleaved) 12237.6 (12289.9) -> 12212.9 (12292.1) MB, pooled: 0 MB, 19.07 / 0.00 ms  (average mu = 0.243, current mu = 0.205) allocation failure; \n[1101735:0x6d16000]    87941 ms: Mark-Compact (reduce) 12239.3 (12292.4) -> 12214.4 (12240.4) MB, pooled: 0 MB, 133.20 / 0.00 ms  (+ 2441.4 ms in 417 steps since start of marking, biggest step 28.8 ms, walltime since start of marking 2639 ms) (average mu \nFATAL ERROR: Ineffective mark-compacts near heap limit Allocation failed - JavaScript heap out of memory\n----- Native stack trace -----\n\n 1: 0x744ae8 node::OOMErrorHandler(char const*, v8::OOMDetails const&) [/opt/node-v24.17.0-linux-x64/bin/node]\n 2: 0xc1a6f0  [/opt/node-v24.17.0-linux-x64/bin/node]\n 3: 0xc1a7df  [/opt/node-v24.17.0-linux-x64/bin/node]\n 4: 0xebdfe5  [/opt/node-v24.17.0-linux-x64/bin/node]\n 5: 0xebe012  [/opt/node-v24.17.0-linux-x64/bin/node]\n 6: 0xebe30a  [/opt/node-v24.17.0-linux-x64/bin/node]\n 7: 0xecf00a  [/opt/node-v24.17.0-linux-x64/bin/node]\n 8: 0xed33b0  [/opt/node-v24.17.0-linux-x64/bin/node]\n 9: 0x1965811  [/opt/node-v24.17.0-linux-x64/bin/node]\n",
+  "beforeEach": {
+    "command": "/users/brtamuge/fedshop/local/specialized/batch9/client/restart_endpoints.sh /users/brtamuge/fedshop/local/specialized/batch9/client/inputs/endpoints.json /users/brtamuge/.ssh/fedshop_node",
+    "exit": 0,
+    "time": 143131.684294
+  }
+}

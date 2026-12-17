@@ -48,17 +48,21 @@ awk -F'\t' -v p="$PLACEHOLDER" '{ print "s|<" $2 ">|<" p $1 ">|g" }' "$dir/endpo
 
 # 2. The shape index (shape-index.yml).
 manifest=$dir/shape-index-manifest.json
-python3 - "$dir/endpoints.tsv" "$shapes" "$EXPERIMENT" "$PLACEHOLDER" > "$manifest" <<'EOF'
+# TARGETS=0 leaves the targets out of the manifest: every shape then has an unknown target, its entities given by its
+# IRI stem alone. For the path targets (local/path_targets.py), whose selectors shex-to-summary does not read.
+python3 - "$dir/endpoints.tsv" "$shapes" "$EXPERIMENT" "$PLACEHOLDER" "${TARGETS:-1}" > "$manifest" <<'EOF'
 import json, os, sys
-endpoints, shapes, experiment, placeholder = sys.argv[1:]
+endpoints, shapes, experiment, placeholder, with_targets = sys.argv[1:]
 sources = [line.split('\t')[0] for line in open(endpoints) if line.strip()]
 # The ShExJ of the shapes when the generation wrote it (fedshop_node.sh), since the ShExC parser of shex-to-summary
 # does not finish on the largest documents; the ShExC otherwise.
 def shapes_of(s):
     shexj = f'{shapes}/{s}/{experiment}.shexj'
     return shexj if os.path.exists(shexj) else f'{shapes}/{s}/{experiment}.shex'
-print(json.dumps({'datasets': [{'name': s, 'endpoint': placeholder + s, 'shex': shapes_of(s),
-                                'targets': f'{shapes}/{s}/{experiment}.targets.json'} for s in sources]}, indent=2))
+def targets(s):
+    return {'targets': f'{shapes}/{s}/{experiment}.targets.json'} if with_targets == '1' else {}
+print(json.dumps({'datasets': [{'name': s, 'endpoint': placeholder + s, 'shex': shapes_of(s)} | targets(s)
+                               for s in sources]}, indent=2))
 EOF
 rm -rf "${index:?}/$EXPERIMENT"
 (cd "$TOOL" && bun lib/cli.ts shape-index --manifest "$manifest" --out "$index/$EXPERIMENT" \

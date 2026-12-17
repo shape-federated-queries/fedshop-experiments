@@ -19,7 +19,10 @@ WORK="${WORK:-$HERE/work/laptop}"
 SHAPES_TOOL="${SHAPES_TOOL:-$HERE/../shape-federation-experiments/large_rdf_bench_setup/script}"
 PARALLEL="${PARALLEL:-4}"
 FAMILY=authority
-PROFILE=baseline
+PROFILE="${PROFILE:-baseline}"
+# A folder of <source>.json targets files (of the family above) to use instead of discovering the authority targets,
+# for the path targets of local/path_targets.py.
+TARGETS_DIR="${TARGETS_DIR:-}"
 
 version=${1:?usage: local/shapes.sh <original|specialized|publisher> [batch]}
 batch=${2:-0}
@@ -45,12 +48,14 @@ EOF
 echo "generator at $commit"
 
 # One source: generate and verify, then read its exactness from its manifest.
-export SHAPES_TOOL out FAMILY PROFILE
+export SHAPES_TOOL out FAMILY PROFILE TARGETS_DIR
 shapes_one() {
   local source=$1 url=$2
   rm -rf "${out:?}/$source"
+  local given=()
+  if [ -n "$TARGETS_DIR" ]; then given=(--targets "$TARGETS_DIR/$source.json"); fi
   (cd "$SHAPES_TOOL" && uv run --frozen python src/cli.py --dataset "$source" --endpoint "$url" \
-    --config "$out/shapes.json" --out "$out" --families "$FAMILY") > "$out/$source.log" 2>&1
+    --config "$out/shapes.json" --out "$out" --families "$FAMILY" "${given[@]}") > "$out/$source.log" 2>&1
   local status=$?
   python3 - "$out/$source/manifest.json" "$source" "$status" "$FAMILY" "$PROFILE" <<'EOF'
 import json, sys

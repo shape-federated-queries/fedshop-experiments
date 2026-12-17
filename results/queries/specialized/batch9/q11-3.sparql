@@ -1,0 +1,10 @@
+PREFIX bsbm: <http://www4.wiwiss.fu-berlin.de/bizer/bsbm/v01/vocabulary/>
+
+
+SELECT DISTINCT ?property ?hasValue ?isValueOf WHERE {
+    # const <http://www.vendor0.fr/g1/Offer349>
+    <http://www.vendor0.fr/g1/Offer349> bsbm:product ?product . 
+    { <http://www.vendor0.fr/g1/Offer349> ?property ?hasValue }
+    UNION
+    { ?isValueOf ?property <http://www.vendor0.fr/g1/Offer349> }
+}

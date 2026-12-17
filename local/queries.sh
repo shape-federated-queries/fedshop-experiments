@@ -67,6 +67,8 @@ began=$(date +%s)
 # With DISK_STORE=1 (the wall), the store is built on disk: batch 9 does not fit in memory.
 store=()
 if [ "${DISK_STORE:-0}" = 1 ]; then rm -rf "$dir/gt-store" && store=(--store "$dir/gt-store"); fi
+# The disk store of batch 9 (1,005 sources) opens more files than the default soft limit of 1,024.
+ulimit -n "$(ulimit -Hn)"
 (cd "$MINI" && uv run --frozen python "$HERE/local/ground_truth.py" --endpoints "$dir/endpoints.tsv" \
   --data "$dir/qlever" --queries "$inputs/queries" --out "$truth" "${store[@]}") 2> "$truth/ground-truth.log" ||
   fail "ground truth, see $truth/ground-truth.log"
