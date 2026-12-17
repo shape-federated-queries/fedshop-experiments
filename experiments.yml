@@ -1,7 +1,7 @@
 # Run the FedShop experiments on the wall (files/run_experiments.sh): set up the client and the endpoint nodes, then
 # start the run detached on the client. Follow it with `make progress STEP=experiments`, fetch it with
 # `make experiments-results`. Run with `make experiments`; PAIRS=... restricts the (batch, version) pairs.
-#   client: uv and its Python 3.11, local/ and the scripts of the run, the mini benchmark's code, FedShop's published
+#   client: uv and its Python 3.11, local/ and the scripts of the run, FedShop's published
 #     answers, fedbench (the runner of large_rdf_bench_setup, as on the laptop), and a key that runs
 #     fedshop_node.sh on the nodes and nothing else
 #   endpoint nodes: fedshop_node.sh, authorized for that key with a forced command
@@ -71,39 +71,6 @@
       until: transfer is succeeded
       retries: 6
       delay: 20
-
-    - name: Ship the mini benchmark's tracked files and its git folder (queries.sh records its commit, clean)
-      ansible.builtin.shell:
-        cmd: >-
-          git ls-files -z | rsync -a --from0 --files-from=-
-          -e 'ssh {{ ansible_ssh_common_args }} -i {{ ansible_ssh_private_key_file }}'
-          ./ {{ ansible_user }}@{{ ansible_host }}:{{ mini_dir }}/ &&
-          rsync -a --delete -e 'ssh {{ ansible_ssh_common_args }} -i {{ ansible_ssh_private_key_file }}'
-          .git/ {{ ansible_user }}@{{ ansible_host }}:{{ mini_dir }}/.git/
-        chdir: "{{ mini_repo }}"
-      delegate_to: localhost
-      changed_when: true
-      register: transfer
-      until: transfer is succeeded
-      retries: 6
-      delay: 20
-
-    # The ground truth uses its queries module only (pyoxigraph, rdflib): pyrudof, which has no wheel for the node's
-    # glibc and would be built from Rust, and the development tools are left out; the run uses this environment as
-    # it is (UV_NO_SYNC in run_experiments.sh).
-    - name: Install its locked dependencies, but pyrudof and the development tools
-      ansible.builtin.command:
-        cmd: "{{ ansible_env.HOME }}/.local/bin/uv sync --frozen --no-dev --no-install-package pyrudof"
-        chdir: "{{ mini_dir }}"
-      changed_when: true
-
-    - name: Check that it is clean (queries.sh refuses otherwise)
-      ansible.builtin.command:
-        cmd: git status --porcelain
-        chdir: "{{ mini_dir }}"
-      register: mini_status
-      changed_when: false
-      failed_when: mini_status.stdout | length > 0
 
     - name: Create the folder of FedShop's published answers
       ansible.builtin.file:
@@ -226,7 +193,6 @@
           CLIENT_IP={{ ansible_all_ipv4_addresses | select('match', '^10\.') | first }}
           HTTP_PORT={{ experiments_http_port }}
           BENCH={{ lrb_client_dir }}
-          MINI={{ mini_dir }}
           PROFILE={{ experiments_profile }}
           REPETITIONS={{ experiments_repetitions }}
           TIMEOUT={{ experiments_timeout }}

@@ -62,14 +62,12 @@ experiments_http_port: 8180
 # On the endpoint nodes: fedshop_node.sh and its data (a folder per version and batch).
 node_dir: "{{ ansible_env.HOME }}/fedshop-node"
 # On the client: the key it runs fedshop_node.sh on the nodes with (authorized for nothing else), the LargeRDFBench
-# client (runner, Comunica, shex-to-summary, run_bench.sh) and the mini benchmark (the ground truth's code).
+# client (runner, Comunica, shex-to-summary, run_bench.sh).
 client_node_key: "{{ ansible_env.HOME }}/.ssh/fedshop_node"
 lrb_client_dir: "{{ ansible_env.HOME }}/bench"
-mini_dir: "{{ ansible_env.HOME }}/mini-largerdfbench"
 uv_version: 0.11.21
 # The repos next to this one on the laptop, whose code is shipped.
 lrb_repo: "{{ playbook_dir }}/../shape-federation-experiments/large_rdf_bench_setup"
-mini_repo: "{{ playbook_dir }}/../mini-largerdfbench-federated-shape-experiments"
 # FedShop's published answers (Zenodo record 7919872), which the ground truth of the original is checked against;
 # the MD5 of the copy whose answers matched every query of batch 0 (local/queries.sh).
 published_file: gen-model.zip

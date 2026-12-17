@@ -24,13 +24,11 @@ set -uo pipefail
 # shellcheck source=/dev/null
 source "$1"
 : "${FEDSHOP:?}" "${MARKERS:?}" "${PAIRS:?}" "${NODES:?}" "${NODE_KEY:?}" "${CLIENT_IP:?}" "${HTTP_PORT:?}"
-: "${BENCH:?}" "${MINI:?}" "${PROFILE:?}" "${REPETITIONS:?}" "${TIMEOUT:?}" "${NODE_HEAP_MB:?}"
+: "${BENCH:?}" "${PROFILE:?}" "${REPETITIONS:?}" "${TIMEOUT:?}" "${NODE_HEAP_MB:?}"
 : "${REFERENCE_ENGINES:?}" "${SHAPE_ENGINES:?}" "${PRODUCER_GROUPS:?}" "${PARALLEL:?}"
-export MINI WORK=$FEDSHOP SHEX_TO_SUMMARY=$BENCH/comunica/external/shex-to-summary EXPERIMENT=authority/$PROFILE DISK_STORE=1
+export WORK=$FEDSHOP SHEX_TO_SUMMARY=$BENCH/comunica/external/shex-to-summary EXPERIMENT=authority/$PROFILE DISK_STORE=1
 # uv, and a python3 of uv's Python 3.11 before the node's 3.8 (local/*.py use 3.9 annotations).
 export PATH=$FEDSHOP/bin/python:$HOME/.local/bin:$PATH
-# The mini benchmark's environment is installed by experiments.yml without pyrudof: uv run must not sync it.
-export UV_NO_SYNC=1
 read -r -a nodes <<< "$NODES"
 mkdir -p "$MARKERS"
 rm -f "$MARKERS/DONE" "$MARKERS/FAILED"

@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
 # The queries of one version of a FedShop batch and their ground truth, in the formats of the wall: fedbench reads
 # inputs/queries/<query>.sparql and checks the answers and the source selection against inputs/expected/<query>.json
-# (the ground truth of the mini benchmark). In work/laptop/local/<version>/batch<k>/:
+# (the format of the ground truth of the mini LargeRDFBench). In work/laptop/local/<version>/batch<k>/:
 #   inputs/queries/q01-0.sparql ... q12-9.sparql   FedShop's workload (template q01..q12, instance 0..9): unchanged
 #                                                   for original; for specialized and publisher, rewritten by the
 #                                                   reorganizer (fedshop-reorganize queries, MODEL.md)
 #   results/ground-truth/<query>.json, ground-truth.tsv, run.json
 #       the answers over the union of the sources and the relevant sources of every pattern, with the placeholders
-#       urn:dataset:<source> (local/ground_truth.py, with the code of the mini benchmark)
+#       urn:dataset:<source> (local/ground_truth.py)
 #   inputs/expected/<query>.json                    the ground truth bound to the endpoints (inputs/bind.sed)
 #   results/ground-truth/published.txt (original)   the same answers as FedShop's published results
 #   results/ground-truth/versions.txt (the others)  the original answers under the mapping of MODEL.md (the ground
@@ -17,7 +17,6 @@ set -uo pipefail
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 WORK="${WORK:-$HERE/work/laptop}"
-MINI="${MINI:-$HERE/../mini-largerdfbench-federated-shape-experiments}"
 QUERIES_TOTAL=120
 
 version=${1:?usage: local/queries.sh <original|specialized|publisher> [batch]}
@@ -28,7 +27,6 @@ truth=$dir/results/ground-truth
 fail() { echo "failed: $1" >&2; exit 1; }
 case "$version" in original | specialized | publisher) ;; *) fail "unknown version $version" ;; esac
 [ -f "$inputs/bind.sed" ] || fail "no $inputs/bind.sed: run local/summaries.sh $version $batch"
-[ -z "$(git -C "$MINI" status --porcelain)" ] || fail "$MINI has uncommitted changes"
 
 # 1. The workload, split: every query follows a line "==> .../q<NN>/instance_<K>/injected.sparql <==".
 rm -rf "$inputs/queries" && mkdir -p "$inputs/queries"
@@ -58,10 +56,13 @@ count=$(ls "$inputs/queries" | wc -l)
 
 # 2. The ground truth, with placeholders.
 rm -rf "$truth" && mkdir -p "$truth"
-python3 - "$truth/run.json" "$(git -C "$MINI" rev-parse HEAD)" "$(date -Is)" <<'EOF'
-import json, sys
-path, commit, started = sys.argv[1:]
-json.dump({'started': started, 'minibench_commit': commit}, open(path, 'w'), indent=2)
+# The code of the ground truth, by the SHA-256 of its files.
+python3 - "$truth/run.json" "$(date -Is)" "$HERE/local/ground_truth.py" <<'EOF'
+import hashlib, json, sys
+from pathlib import Path
+path, started, *code = sys.argv[1:]
+sha = {Path(f).name: hashlib.sha256(Path(f).read_bytes()).hexdigest() for f in code}
+json.dump({'started': started, 'code_sha256': sha}, open(path, 'w'), indent=2)
 EOF
 began=$(date +%s)
 # With DISK_STORE=1 (the wall), the store is built on disk: batch 9 does not fit in memory.
@@ -69,8 +70,8 @@ store=()
 if [ "${DISK_STORE:-0}" = 1 ]; then rm -rf "$dir/gt-store" && store=(--store "$dir/gt-store"); fi
 # The disk store of batch 9 (1,005 sources) opens more files than the default soft limit of 1,024.
 ulimit -n "$(ulimit -Hn)"
-(cd "$MINI" && uv run --frozen python "$HERE/local/ground_truth.py" --endpoints "$dir/endpoints.tsv" \
-  --data "$dir/qlever" --queries "$inputs/queries" --out "$truth" "${store[@]}") 2> "$truth/ground-truth.log" ||
+uv run --frozen --script "$HERE/local/ground_truth.py" --endpoints "$dir/endpoints.tsv" \
+  --data "$dir/qlever" --queries "$inputs/queries" --out "$truth" "${store[@]}" 2> "$truth/ground-truth.log" ||
   fail "ground truth, see $truth/ground-truth.log"
 echo "ground truth of $count queries in $(($(date +%s) - began)) s: $truth/ground-truth.tsv"
 
